@@ -1,5 +1,5 @@
 {
-  "olusturma": "2026-12-21T12:17:46.343Z",
+  "olusturma": "2026-12-21T19:15:11.136Z",
   "not": "Automatic. 'degisim' is against the previous business day where 'oncekiGun' is given, otherwise against the previous run or 24 hours; see 'degisimTuru'.",
   "kalemler": {
     "us2y": {
@@ -35,15 +35,6 @@
       "degisim": -0.01,
       "degisimTuru": "points vs previous business day"
     },
-    "fed_faiz": {
-      "ad": "Effective federal funds rate",
-      "deger": 4.14,
-      "birim": "%",
-      "kaynak": "Federal Reserve Bank of New York",
-      "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
-      "gun": "2026-12-17",
-      "hedefAralik": "4.00–4.25%"
-    },
     "us_enflasyon": {
       "ad": "US inflation, 12 months (CPI)",
       "deger": 3.7,
@@ -54,35 +45,110 @@
     },
     "btc": {
       "ad": "Bitcoin",
-      "deger": 44986,
+      "deger": 44816,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "zaman": "2026-12-21T12:17:46.343Z",
-      "degisim": -3.11,
+      "zaman": "2026-12-21T19:15:11.136Z",
+      "degisim": -4.32,
       "degisimTuru": "% over 24 hours",
       "ikinciKaynak": {
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/bitcoin",
-        "deger": 44987.34,
-        "farkYuzde": 0
+        "deger": 44751.12,
+        "farkYuzde": -0.14
       }
     },
     "eth": {
       "ad": "Ethereum",
-      "deger": 1490.68,
+      "deger": 1478.56,
       "birim": "$",
       "kaynak": "CoinGecko",
       "url": "https://www.coingecko.com/en/coins/ethereum",
-      "zaman": "2026-12-21T12:17:46.343Z",
-      "degisim": -3.86,
+      "zaman": "2026-12-21T19:15:11.136Z",
+      "degisim": -4.68,
       "degisimTuru": "% over 24 hours",
       "ikinciKaynak": {
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/ethereum",
-        "deger": 1491.01,
-        "farkYuzde": 0.02
+        "deger": 1476.75,
+        "farkYuzde": -0.12
       }
+    },
+    "eurusd": {
+      "ad": "Euro in dollars",
+      "deger": 1.0707,
+      "birim": "$",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": 0.03,
+      "degisimTuru": "% vs previous business day"
+    },
+    "gbpusd": {
+      "ad": "Pound in dollars",
+      "deger": 1.2786,
+      "birim": "$",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": -0.09,
+      "degisimTuru": "% vs previous business day"
+    },
+    "usdjpy": {
+      "ad": "Dollar in yen",
+      "deger": 161.62,
+      "birim": "",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": 0.07,
+      "degisimTuru": "% vs previous business day"
+    },
+    "usdcny": {
+      "ad": "Dollar in yuan",
+      "deger": 6.7042,
+      "birim": "",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": 0.01,
+      "degisimTuru": "% vs previous business day"
+    },
+    "usdinr": {
+      "ad": "Dollar in rupees",
+      "deger": 92.38,
+      "birim": "",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": 0.08,
+      "degisimTuru": "% vs previous business day"
+    },
+    "usdchf": {
+      "ad": "Dollar in Swiss francs",
+      "deger": 0.8664,
+      "birim": "",
+      "kaynak": "European Central Bank reference rates (via Frankfurter)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "gun": "2026-12-21",
+      "oncekiGun": "2026-12-18",
+      "degisim": -0.2,
+      "degisimTuru": "% vs previous business day"
+    },
+    "fed_faiz": {
+      "ad": "Effective federal funds rate",
+      "deger": 4.14,
+      "birim": "%",
+      "kaynak": "Federal Reserve Bank of New York",
+      "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+      "gun": "2026-12-18",
+      "hedefAralik": "4.00–4.25%"
     },
     "us_issizlik": {
       "ad": "US unemployment rate",
@@ -92,44 +158,16 @@
       "url": "https://www.bls.gov/cps/",
       "donem": "November 2026"
     },
-    "silver": {
-      "ad": "Silver, per ounce",
-      "deger": 42.693,
-      "birim": "$",
-      "kaynak": "gold-api.com",
-      "url": "https://gold-api.com",
-      "zaman": "2026-12-21T12:17:33Z",
-      "degisim": -0.5,
-      "degisimTuru": "% over about 24 hours",
-      "izler": [
-        {
-          "zaman": "2026-12-20T10:23:00Z",
-          "deger": 42.906502
-        },
-        {
-          "zaman": "2026-12-20T15:20:31Z",
-          "deger": 42.906502
-        },
-        {
-          "zaman": "2026-12-21T12:17:33Z",
-          "deger": 42.693001
-        }
-      ]
-    },
     "gold": {
       "ad": "Gold, per ounce",
-      "deger": 3643.0701,
+      "deger": 3620.5801,
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2026-12-21T12:17:34Z",
-      "degisim": -0.4,
+      "zaman": "2026-12-21T19:15:05Z",
+      "degisim": -1.02,
       "degisimTuru": "% over about 24 hours",
       "izler": [
-        {
-          "zaman": "2026-12-20T10:23:01Z",
-          "deger": 3657.75
-        },
         {
           "zaman": "2026-12-20T15:20:31Z",
           "deger": 3657.75
@@ -137,83 +175,51 @@
         {
           "zaman": "2026-12-21T12:17:34Z",
           "deger": 3643.070068
+        },
+        {
+          "zaman": "2026-12-21T19:15:05Z",
+          "deger": 3620.580078
         }
       ],
       "ikinciKaynak": {
         "ad": "CoinGecko (PAX Gold, one token per ounce)",
         "url": "https://www.coingecko.com/en/coins/pax-gold",
-        "deger": 3616.26,
-        "farkYuzde": -0.74
+        "deger": 3598.78,
+        "farkYuzde": -0.6
       }
     },
-    "eurusd": {
-      "ad": "Euro in dollars",
-      "deger": 1.0704,
+    "silver": {
+      "ad": "Silver, per ounce",
+      "deger": 42.1315,
       "birim": "$",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": -0.07,
-      "degisimTuru": "% vs previous business day"
+      "kaynak": "gold-api.com",
+      "url": "https://gold-api.com",
+      "zaman": "2026-12-21T19:15:04Z",
+      "degisim": -1.81,
+      "degisimTuru": "% over about 24 hours",
+      "izler": [
+        {
+          "zaman": "2026-12-20T15:20:31Z",
+          "deger": 42.906502
+        },
+        {
+          "zaman": "2026-12-21T12:17:33Z",
+          "deger": 42.693001
+        },
+        {
+          "zaman": "2026-12-21T19:15:04Z",
+          "deger": 42.1315
+        }
+      ]
     },
-    "gbpusd": {
-      "ad": "Pound in dollars",
-      "deger": 1.2797,
-      "birim": "$",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": 0.17,
-      "degisimTuru": "% vs previous business day"
-    },
-    "usdjpy": {
-      "ad": "Dollar in yen",
-      "deger": 161.5,
-      "birim": "",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": 0.19,
-      "degisimTuru": "% vs previous business day"
-    },
-    "usdcny": {
-      "ad": "Dollar in yuan",
-      "deger": 6.7038,
-      "birim": "",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": -0.02,
-      "degisimTuru": "% vs previous business day"
-    },
-    "usdinr": {
-      "ad": "Dollar in rupees",
-      "deger": 92.31,
-      "birim": "",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": 0.01,
-      "degisimTuru": "% vs previous business day"
-    },
-    "usdchf": {
-      "ad": "Dollar in Swiss francs",
-      "deger": 0.8682,
-      "birim": "",
-      "kaynak": "European Central Bank reference rates (via Frankfurter)",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-      "gun": "2026-12-18",
-      "oncekiGun": "2026-12-17",
-      "degisim": -0.03,
-      "degisimTuru": "% vs previous business day"
+    "ecb_faiz": {
+      "ad": "ECB deposit facility rate",
+      "deger": 2.5,
+      "birim": "%",
+      "kaynak": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "gun": "2026-12-21"
     }
   },
-  "hatalar": [
-    "ECB: The operation was aborted due to timeout"
-  ]
+  "hatalar": []
 }

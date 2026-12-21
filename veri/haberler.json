@@ -1,7 +1,698 @@
 {
- "olusturma": "2026-12-21T12:18:11.734Z",
+ "olusturma": "2026-12-21T19:15:20.247Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "How wealthy investors use stock market volatility to save on taxes",
+   "ozet": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
+   "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "tarih": "2026-12-21T19:09:18.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "ozet": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "tarih": "2026-12-21T19:03:33.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Christmas tree indicator points to cautious consumer spending",
+   "ozet": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "tarih": "2026-12-21T18:50:52.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "ozet": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "tarih": "2026-12-21T18:45:08.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Will Benjamin Netanyahu be able to make a comeback?",
+   "ozet": "Israel’s former prime minister calls on supporters to demonstrate.",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+   "tarih": "2026-12-21T18:41:17.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "ozet": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "tarih": "2026-12-21T18:37:32.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "ozet": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "tarih": "2026-12-21T18:27:13.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "ozet": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "tarih": "2026-12-21T18:26:21.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Anthropic revises Claude Constitution to curb AI agent misuse",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
+   "tarih": "2026-12-21T18:21:38.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "Another AI employee leaves Google over frontier pacing concerns",
+   "ozet": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "tarih": "2026-12-21T18:13:37.000Z"
+  },
+  {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "Anthropic shares fall over 7% as Nasdaq 100 debut triggers profit booking",
+   "ozet": "Anthropic shares fell 7.14% to $144 on Monday as investors booked profits following a 33% rally over six sessions ahead of the company's inclusion in the Nasdaq 100. Growing concerns around AI monetisation, competition and the sustainability of infrastructure spending also weighed on sentiment, despite broadly positive analyst recommendations.",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-fall-over-7-as-nasdaq-100-debut-triggers-profit-booking/articleshow/136931254.cms",
+   "tarih": "2026-12-21T18:10:11.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "ozet": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "tarih": "2026-12-21T18:05:35.000Z"
+  },
+  {
+   "kaynak": "ABC Australia Business",
+   "bolge": "Oceania",
+   "baslik": "China vows 'resolute measures' if US tightens AI chip export laws",
+   "ozet": "The US House is set to vote on three bills that, if passed into law, would dramatically restrict chip exports to both China and many of the US's allies.",
+   "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340",
+   "tarih": "2026-12-21T18:01:45.000Z"
+  },
+  {
+   "kaynak": "ABC Australia Business",
+   "bolge": "Oceania",
+   "baslik": "Collapsed sunscreen maker Wild Child facing $20m in creditor claims",
+   "ozet": "The manufacturer at the centre of Australia's sunscreen recalls may have been trading while insolvent for more than a year before it collapsed.",
+   "url": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
+   "tarih": "2026-12-21T18:00:00.000Z"
+  },
+  {
+   "kaynak": "BBC Middle East",
+   "bolge": "Middle East",
+   "baslik": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
+   "ozet": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
+   "url": "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T17:52:08.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+   "ozet": "Auction houses posted record sales this year, as a surge in millionaires and billionaires boosted demand for everything from whisky to dinosaur fossils.",
+   "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+   "tarih": "2026-12-21T17:51:04.000Z"
+  },
+  {
+   "kaynak": "France 24 Business",
+   "bolge": "Europe",
+   "baslik": "ECB warns people to keep emergency cash at home as cyberattacks surge",
+   "ozet": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
+   "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+   "tarih": "2026-12-21T17:50:09.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "Proton takes on Google Translate with a privacy-focused translation service",
+   "ozet": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "tarih": "2026-12-21T17:42:29.000Z"
+  },
+  {
+   "kaynak": "BBC Middle East",
+   "bolge": "Middle East",
+   "baslik": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "ozet": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T17:38:19.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+   "ozet": "Microsoft's experimental Search can now calculate, convert units, launch VPNs, and more",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+   "tarih": "2026-12-21T17:33:00.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Sudan gold mine collapse kills at least 30 people",
+   "ozet": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+   "tarih": "2026-12-21T17:32:06.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
+   "tarih": "2026-12-21T17:23:39.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Russia accused of involvement in deadly Serbia factory blasts",
+   "ozet": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+   "tarih": "2026-12-21T17:08:05.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Rory Stewart: The United States may no longer be on our side",
+   "ozet": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+   "tarih": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "Earendil releases Pi Roam, an open source agentic operating system",
+   "ozet": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "tarih": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/att-invest-75-million-in-cybersecurity-efforts-resolve-us-probe-6730356",
+   "tarih": "2026-12-21T16:53:07.000Z"
+  },
+  {
+   "kaynak": "US SEC",
+   "bolge": "North America",
+   "resmi": true,
+   "baslik": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "ozet": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "tarih": "2026-12-21T16:52:41.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+   "ozet": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+   "tarih": "2026-12-21T16:51:09.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "France’s foreign minister briefly visits Gaza",
+   "ozet": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+   "tarih": "2026-12-21T16:47:53.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "ozet": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "tarih": "2026-12-21T16:42:11.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Jim Cramer's list of stocks to buy — and names to trim — right now",
+   "ozet": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+   "tarih": "2026-12-21T16:41:33.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Capital One to buy Cars.com for about $993 million",
+   "ozet": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "tarih": "2026-12-21T16:36:03.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+   "ozet": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+   "tarih": "2026-12-21T16:31:00.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Sony pulls bid for Japanese lens maker Tamron, Nikkei reports",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/sony-pulls-bid-japanese-lens-maker-tamron-nikkei-reports-6730311",
+   "tarih": "2026-12-21T16:19:45.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Spain's traffic authority says services hit by cyberattack",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
+   "tarih": "2026-12-21T16:13:32.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Serbian police arrest former PM and eight others over corruption",
+   "ozet": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+   "tarih": "2026-12-21T16:08:26.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "ozet": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "tarih": "2026-12-21T16:08:03.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Is UK PM Andy Burnham on track to end homelessness?",
+   "ozet": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+   "tarih": "2026-12-21T16:04:15.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "ozet": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "tarih": "2026-12-21T16:02:38.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "At least three killed after Israel shells UNRWA building in Gaza",
+   "ozet": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+   "tarih": "2026-12-21T16:01:21.000Z"
+  },
+  {
+   "kaynak": "IEEE Spectrum AI",
+   "bolge": "Global",
+   "baslik": "The Top 6 Tech Policy Stories of 2026",
+   "ozet": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so",
+   "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+   "tarih": "2026-12-21T16:00:02.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+   "ozet": "SPONSORED FEATURE: The era of all-in-one suites and ‘cloud-first’ mandates is passing. Enterprises are decoupling storage arrays to regain flexibility and cost control, says Nutanix.",
+   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+   "tarih": "2026-12-21T16:00:00.000Z"
+  },
+  {
+   "kaynak": "BBC Business",
+   "bolge": "Global",
+   "baslik": "China vows measures against US laws to restrict AI chip exports",
+   "ozet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T15:54:41.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "ozet": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "tarih": "2026-12-21T15:53:48.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+   "ozet": "Government faces uphill struggle to fulfil PM's pledge to get rough sleepers off the streets in time for Christmas.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+   "tarih": "2026-12-21T15:49:22.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "ozet": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "tarih": "2026-12-21T15:48:12.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+   "ozet": "The last resort if all else fails to cure your 99% hang. Sounds familiar...",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+   "tarih": "2026-12-21T15:39:00.000Z"
+  },
+  {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "Kamath Associates-backed Nazara Tech promoters sell 93 lakh shares worth Rs 350 crore in bulk deals",
+   "ozet": "Nazara Technologies promoter Nitish Mittersain and Mitter Infotech sold shares worth nearly Rs 350 crore through bulk deals. Despite promoter stake sales, the stock gained 6.34% to Rs 393.20, taking its 2026 returns to 39%.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/kamath-associates-backed-nazara-tech-promoters-sell-93-lakh-shares-worth-rs-350-crore-in-bulk-deals/articleshow/136927052.cms",
+   "tarih": "2026-12-21T15:27:53.000Z"
+  },
+  {
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
+   "baslik": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+   "ozet": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+   "tarih": "2026-12-21T15:16:25.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "ozet": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "tarih": "2026-12-21T15:09:00.000Z"
+  },
+  {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "GQG sells stake worth Rs 6,702 crore in Adani Enterprises via bulk deals",
+   "ozet": "GQG Partners sold a 2.27% stake in Adani Enterprises worth Rs 6,702 crore through bulk deals at an 8.5% discount. The exit triggered a sharp stock decline, with shares falling nearly 5% amid continued correction.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-sells-stake-worth-rs-6702-crore-in-adani-enterprises-via-bulk-deals/articleshow/136926658.cms",
+   "tarih": "2026-12-21T15:08:15.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "ozet": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "tarih": "2026-12-21T15:00:00.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "ozet": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+   "tarih": "2026-12-21T14:56:40.000Z"
+  },
+  {
+   "kaynak": "BBC Business",
+   "bolge": "Global",
+   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "ozet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T14:53:39.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "ozet": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "tarih": "2026-12-21T14:52:36.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Amazon partners with AI assistant Instinct in rare opening to outside agents",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/amazon-partners-ai-assistant-instinct-in-rare-opening-outside-agents-6730161",
+   "tarih": "2026-12-21T14:48:21.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+   "ozet": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+   "tarih": "2026-12-21T14:37:49.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "ozet": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "tarih": "2026-12-21T14:34:22.000Z"
+  },
+  {
+   "kaynak": "TechCrunch",
+   "bolge": "Global",
+   "baslik": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "ozet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "tarih": "2026-12-21T14:34:10.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Royal College of Surgeons scrubs IT systems after cyberattack",
+   "ozet": "Trainee doctors face weeks without access to training records as assessments are postponed",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
+   "tarih": "2026-12-21T14:28:00.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+   "ozet": "We asked job seekers of the internet about the worst advice they're hearing to get hired. The responses poured in.",
+   "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+   "tarih": "2026-12-21T14:15:01.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "US wireless carriers' JV names AST as first satellite partner",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/us-wireless-carriers-jv-names-ast-first-satellite-partner-6730066",
+   "tarih": "2026-12-21T14:03:44.000Z"
+  },
+  {
+   "kaynak": "BBC Middle East",
+   "bolge": "Middle East",
+   "baslik": "Hormuz ship attacks reach new weekly record",
+   "ozet": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T14:02:10.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Football match in Benin halted after swarm of bees invades pitch",
+   "ozet": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+   "tarih": "2026-12-21T14:01:14.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Duke signs jersey patch deal with AI startup Serval",
+   "ozet": "The Duke men's basketball team has signed its first jersey patch sponsorship deal with artificial intelligence company Serval.",
+   "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
+   "tarih": "2026-12-21T14:00:02.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "Instinct is the first AI agent given access to Amazon listings",
+   "ozet": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "tarih": "2026-12-21T14:00:00.000Z"
+  },
+  {
+   "kaynak": "US EIA",
+   "bolge": "Global",
+   "resmi": true,
+   "baslik": "EU natural gas storage levels are the lowest since 2012",
+   "ozet": "EU natural gas inventories are the lowest they've been at this time of year since 2012. Slow injection rates during the refill season are contributing to the low inventories, with EU-wide storage beginning the winter season about 75% full as of October 31 compared with 81% at the same time in 2025, according to data from Gas Infrastructure Europe.",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "tarih": "2026-12-21T14:00:00.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/egyptian-archaeologists-find-sarcophagi-linked-prince-who-restored-ancient-monuments-6730071",
+   "tarih": "2026-12-21T13:59:54.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "South Africa: Festive Electricity Demand Will Be Met - Eskom",
+   "ozet": "[SAnews.gov.za] Eskom will head into the holiday period backed by a markedly more resilient power grid, thanks to consistent gains at power stations and Koeberg Unit 2 coming back online.",
+   "url": "https://allafrica.com/stories/202612210608.html",
+   "tarih": "2026-12-21T13:58:25.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-go-script-6730046",
+   "tarih": "2026-12-21T13:54:51.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/openai-anthropic-float-selling-access-unreleased-models-in-multi-million-dollar-deals-axios-reports-6730036",
+   "tarih": "2026-12-21T13:51:07.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "ozet": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "tarih": "2026-12-21T13:40:58.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "South Africa: South African Airways Is Running Out of Runway",
+   "ozet": "[Daily Maverick] Escalating financial and operational distress at South African Airways is threatening 3,400 jobs and risking the airline's further deterioration. What is needed is greater transparency on the carrier's cash position, guaranteed delays and a move away from historic colossal state bailouts.",
+   "url": "https://allafrica.com/stories/202612210603.html",
+   "tarih": "2026-12-21T13:40:53.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "ESA BepiColombo suffers sunshield attachment issues",
+   "ozet": "There's nothing worse than that guest who won't take the hint",
+   "url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
+   "tarih": "2026-12-21T13:35:00.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+   "ozet": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+   "tarih": "2026-12-21T13:24:24.000Z"
+  },
+  {
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
+   "baslik": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "ozet": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "tarih": "2026-12-21T13:15:01.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+   "ozet": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+   "tarih": "2026-12-21T13:13:56.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Dollar falls as market awaits inflation data, minutes later this week",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+   "tarih": "2026-12-21T12:53:31.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+   "ozet": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
+   "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+   "tarih": "2026-12-21T12:49:40.000Z"
+  },
+  {
+   "kaynak": "BBC Latin America",
+   "bolge": "Latin America",
+   "baslik": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "ozet": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-21T12:47:35.000Z"
+  },
+  {
+   "kaynak": "Bank of England",
+   "bolge": "Europe",
+   "resmi": true,
+   "baslik": "Minutes of the Money Market Committee meeting – December 2026",
+   "ozet": "The Money Markets Committee is a forum for market participants and authorities to discuss the UK unsecured deposits and funding market and securities lending and repo markets.",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+   "tarih": "2026-12-21T12:38:39.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+   "ozet": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+   "tarih": "2026-12-21T12:32:00.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "ozet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "tarih": "2026-12-21T12:26:24.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "ozet": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+   "tarih": "2026-12-21T12:13:02.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "French FM enters Gaza, calls on Israel to lift blockade",
+   "ozet": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+   "tarih": "2026-12-21T12:12:28.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "North Korea’s growing nuclear and missile arsenal, visualised",
+   "ozet": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+   "tarih": "2026-12-21T12:12:28.000Z"
+  },
   {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
@@ -75,28 +766,12 @@
    "tarih": "2026-12-21T11:27:56.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-   "ozet": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-   "tarih": "2026-12-21T11:25:43.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: Customs Restricts Patrol to Designated Points",
    "ozet": "[Daily Trust] The Nigeria Customs Service (NCS) has ordered a restriction of Operation Whirlwind patrols to designated corridors, particularly along the Zone C axis, in a move aimed at preventing unnecessary delays to legitimate petroleum tanker movements and possible disruptions to fuel supply across the country.",
    "url": "https://allafrica.com/stories/202612210472.html",
    "tarih": "2026-12-21T11:22:32.000Z"
-  },
-  {
-   "kaynak": "BBC Business",
-   "bolge": "Global",
-   "baslik": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "ozet": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-21T11:21:05.000Z"
   },
   {
    "kaynak": "Channel NewsAsia Business",
@@ -118,7 +793,7 @@
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation",
-   "ozet": "[SNA] Khartoum, (SUNA) - The Sudanese Civil Aviation Authority and the Egyptian Civil Aviation Authority on Sunday, signed a memorandum of understanding (MoU) on technical cooperation aimed at supporting efforts to rehabilitate and develop Sudan's civil aviation sector and strengthen its technical, operational and regulatory capabilities in accordance with international standards.",
+   "ozet": "[SNA] Khartoum, (SUNA) -- The Sudanese Civil Aviation Authority and the Egyptian Civil Aviation Authority on Sunday, signed a memorandum of understanding (MoU) on technical cooperation aimed at supporting efforts to rehabilitate and develop Sudan's civil aviation sector and strengthen its technical, operational and regulatory capabilities in accordance with international standards.",
    "url": "https://allafrica.com/stories/202612210455.html",
    "tarih": "2026-12-21T11:13:27.000Z"
   },
@@ -167,26 +842,10 @@
   {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
-   "baslik": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "baslik": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
    "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
+   "url": "https://www.channelnewsasia.com/business/anthropic-slumps-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
    "tarih": "2026-12-21T10:57:55.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "ozet": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "tarih": "2026-12-21T10:55:35.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-   "ozet": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
-   "tarih": "2026-12-21T10:51:04.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -213,28 +872,12 @@
    "tarih": "2026-12-21T10:43:28.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-   "ozet": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
-   "tarih": "2026-12-21T10:43:05.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: Ibadan Teaching Hospital's N15.7bn Off-Mandate Projects",
    "ozet": "[Daily Trust] The University College Hospital (UCH), Ibadan, Oyo State, is in the eye of the storm after recording 29 transactions totalling N15.7 billion in one day for projects ranging from rural road construction and classroom blocks to markets, maternity homes, healthcare facilities and skills acquisition centres across different parts of the country.",
    "url": "https://allafrica.com/stories/202612210398.html",
    "tarih": "2026-12-21T10:40:52.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Thai authorities rescue 240 people, probe suspected trafficking network",
-   "ozet": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
-   "tarih": "2026-12-21T10:35:35.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -253,6 +896,14 @@
    "tarih": "2026-12-21T10:34:00.000Z"
   },
   {
+   "kaynak": "Economic Times India",
+   "bolge": "Asia",
+   "baslik": "Will potential easing of airport slot rules weigh on IndiGo shares? Jefferies decodes",
+   "ozet": "Jefferies sees India's proposed airport slot allocation changes as negative for IndiGo sentiment, citing regulatory uncertainty around its competitive edge, but retains a Buy call with a Rs 5,650 target price.",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/will-potential-easing-of-airport-slot-rules-weigh-on-indigo-shares-jefferies-decodes/articleshow/136918794.cms",
+   "tarih": "2026-12-21T10:30:36.000Z"
+  },
+  {
    "kaynak": "CNBC Top News",
    "bolge": "North America",
    "baslik": "Higher yields are only half the story. Why bond pros see more upside in 2027",
@@ -267,22 +918,6 @@
    "ozet": "[Vanguard] Abuja -- President Bola Ahmed Tinubu has commissioned a N10 billion multipurpose regional research laboratory at Bayero University, Kano (BUK), in a move aimed at strengthening Nigeria's research capacity, promoting scientific innovation and reducing dependence on foreign laboratory services.",
    "url": "https://allafrica.com/stories/202612210380.html",
    "tarih": "2026-12-21T10:26:48.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "New Zealand end 15-year wait for Test win over Australia in dramatic style",
-   "ozet": "New Zealand end 15 years of trans-Tasman torment to beat ⁠an injury-hit Australia by 77 runs in ⁠a thrilling Test.",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/new-zealand-australia-second-test-adelaide-fisher-ravindra-rae-cricket?traffic_source=rss",
-   "tarih": "2026-12-21T10:24:48.000Z"
-  },
-  {
-   "kaynak": "BBC Business",
-   "bolge": "Global",
-   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "ozet": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-21T10:22:56.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -309,14 +944,6 @@
    "tarih": "2026-12-21T10:16:11.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
-   "ozet": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
-   "tarih": "2026-12-21T10:14:05.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: INEC Promotes 5,022 Staff Members",
@@ -331,22 +958,6 @@
    "ozet": "[Nyasa Times] The CCAP Synod of Livingstonia says the President should address Malawians over fuel, drug and forex shortages, and warns against spreading false claims about his health.",
    "url": "https://allafrica.com/stories/202612210356.html",
    "tarih": "2026-12-21T10:11:46.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
-   "ozet": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
-   "tarih": "2026-12-21T10:11:01.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-   "ozet": "Egypt Culture Ministry says 'the passing of an artist of Mohamed Mounir's stature represents a great loss to the arts.'",
-   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-   "tarih": "2026-12-21T10:09:12.000Z"
   },
   {
    "kaynak": "AllAfrica Business",
@@ -379,22 +990,6 @@
    "ozet": "",
    "url": "https://www.channelnewsasia.com/business/analysisbank-japans-rate-hike-push-faces-political-test-in-2027-6729471",
    "tarih": "2026-12-21T09:47:56.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
-   "ozet": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-   "tarih": "2026-12-21T09:47:43.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
-   "ozet": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
-   "tarih": "2026-12-21T09:35:31.000Z"
   },
   {
    "kaynak": "The Register",
@@ -437,22 +1032,6 @@
    "tarih": "2026-12-21T09:13:46.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
-   "ozet": "Al Jazeera Sport picks five takeaways from Arsenal's 3-2 win that leaves Man United rooted to the bottom of the table.",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
-   "tarih": "2026-12-21T09:11:46.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Gaza at a crossroads: Can Palestinians move beyond survival?",
-   "ozet": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel's new leaders offer little hope.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
-   "tarih": "2026-12-21T09:02:05.000Z"
-  },
-  {
    "kaynak": "BBC Asia",
    "bolge": "Asia",
    "baslik": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
@@ -477,44 +1056,12 @@
    "tarih": "2026-12-21T08:37:53.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "ozet": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "tarih": "2026-12-21T08:37:50.000Z"
-  },
-  {
    "kaynak": "The Register",
    "bolge": "Global",
    "baslik": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
    "ozet": "Another reader played God with floppies",
    "url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
    "tarih": "2026-12-21T08:35:00.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Probe into Beirut blast arrests former military officials",
-   "ozet": "Judge leading probe into 2020 port explosion orders several former senior military officials detained.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-   "tarih": "2026-12-21T08:28:59.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "ozet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "tarih": "2026-12-21T08:28:12.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-   "ozet": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-   "tarih": "2026-12-21T08:24:17.000Z"
   },
   {
    "kaynak": "Channel NewsAsia Business",
@@ -525,36 +1072,12 @@
    "tarih": "2026-12-21T08:20:41.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
+   "kaynak": "Economic Times India",
    "bolge": "Asia",
-   "baslik": "Hong Kong banking regulator forms group to tackle quantum computing risks",
-   "ozet": "Hong Kong is preparing its banks for a future in which quantum computers could crack the security systems protecting customers' money and personal data.",
-   "url": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
-   "tarih": "2026-12-21T08:14:00.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Iran’s security establishment is taking over rationing and losing cover",
-   "ozet": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-   "tarih": "2026-12-21T08:03:43.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "China confirms three MERS cases to WHO",
-   "ozet": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-   "tarih": "2026-12-21T07:58:16.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "How Israel turned Jordan’s water scarcity into political dependency",
-   "ozet": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-   "tarih": "2026-12-21T07:58:14.000Z"
+   "baslik": "Global bond issuance set to hit record $22 trillion in 2027 as AI boom fuels borrowing",
+   "ozet": "Global government and corporate bond issuance is projected to hit a record $22 trillion in 2027 as fiscal deficits and AI investments drive borrowing, potentially keeping interest rates elevated and increasing risks for weaker borrowers.",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-bond-issuance-set-to-hit-record-22-trillion-in-2027-as-ai-boom-fuels-borrowing/articleshow/136914959.cms",
+   "tarih": "2026-12-21T07:52:19.000Z"
   },
   {
    "kaynak": "BBC Asia",
@@ -573,30 +1096,6 @@
    "tarih": "2026-12-21T07:24:57.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Philippine central bank governor sees 2027 recovery, rate pause hinges on inflation",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/philippine-central-bank-governor-sees-2027-recovery-rate-pause-hinges-inflation-6729236",
-   "tarih": "2026-12-21T07:24:14.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Investors sue Australian data centre developer NextDC over 42% share price crash",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-6729231",
-   "tarih": "2026-12-21T07:23:32.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-   "ozet": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
-   "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-   "tarih": "2026-12-21T07:22:50.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: Tinubu Commissions N10bn Tetfund Research Laboratory At Buk As FG Deepens Education Investment",
@@ -613,14 +1112,6 @@
    "tarih": "2026-12-21T07:16:14.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/boj-raise-rates-20-next-year-then-pause-ex-central-bank-policymaker-says-6729211",
-   "tarih": "2026-12-21T07:13:04.000Z"
-  },
-  {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
    "baslik": "Nigeria: AI, Cybersecurity Risks Driving Demand for New Financial Sector Skills - CBN",
@@ -631,50 +1122,10 @@
   {
    "kaynak": "AllAfrica Business",
    "bolge": "Africa",
-   "baslik": "Nigeria: Harmattan - Airlines Face Losses, Brand Damage Over Flight Disruptions",
-   "ozet": "[Vanguard] Following the inclement weather across the country, domestic airlines are lamenting its impact on their operations, saying the disruptions and the accompanying consequences for their finances and brand image were unquantifiable.",
-   "url": "https://allafrica.com/stories/202612210182.html",
-   "tarih": "2026-12-21T07:12:30.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Imperial Brands considers sweetened $38 billion takeover bid",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/imperial-brands-considers-sweetened-38-billion-takeover-bid-6729216",
-   "tarih": "2026-12-21T07:11:21.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
    "baslik": "Africa: All of Africa Today - December 21, 2026",
    "ozet": "[allAfrica]",
    "url": "https://allafrica.com/stories/202612210176.html",
    "tarih": "2026-12-21T06:56:01.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Malaysia’s PM under pressure after coalition partner quits",
-   "ozet": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-   "tarih": "2026-12-21T06:39:41.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "South Korean stock stabilisation fund is in operation, market watchdog chief says",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/south-korean-stock-stabilisation-fund-in-operation-market-watchdog-chief-says-6729136",
-   "tarih": "2026-12-21T06:31:18.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "ozet": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
-   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "tarih": "2026-12-21T06:15:49.000Z"
   },
   {
    "kaynak": "BBC Africa",
@@ -685,30 +1136,6 @@
    "tarih": "2026-12-21T06:10:07.000Z"
   },
   {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "LCC Projects shares rally 9% after bagging Rs 565 crore orders from Adani Cement and Ambuja Cements",
-   "ozet": "LCC Projects shares rallied 9% after securing Rs 565 crore contracts from Adani Cement Industries and Ambuja Cements for civil construction, equipment erection and commissioning work in Maharashtra, with execution scheduled over 14 months.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/lcc-projects-shares-rally-9-after-bagging-rs-565-crore-orders-from-adani-cement-and-ambuja-cements/articleshow/136912310.cms",
-   "tarih": "2026-12-21T06:06:17.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-   "ozet": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-   "tarih": "2026-12-21T06:05:33.000Z"
-  },
-  {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "Belrise Industries shares surge 8% on Rs 898 crore deal to acquire Spanish aerostructures manufacturer",
-   "ozet": "Belrise Industries shares surged after the company announced its largest-ever acquisition, agreeing to buy Spanish aerostructures manufacturer AE Group (Aercal) for €90.82 million (around Rs 898 crore). The acquisition will be made through its wholly owned step-down subsidiary, Belrise UK Holdings, which will acquire 100% of Audeline Investments from European investment platform CAPZA.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/belrise-industries-shares-surge-8-on-rs-898-crore-deal-to-acquire-spanish-aerostructures-manufacturer/articleshow/136911982.cms",
-   "tarih": "2026-12-21T06:01:33.000Z"
-  },
-  {
    "kaynak": "BBC Business",
    "bolge": "Global",
    "baslik": "Controversial park homes fee could be scrapped",
@@ -717,12 +1144,12 @@
    "tarih": "2026-12-21T05:59:06.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
+   "kaynak": "Economic Times India",
    "bolge": "Asia",
-   "baslik": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076",
-   "tarih": "2026-12-21T05:52:28.000Z"
+   "baslik": "Top 10 AI stocks of 2026: Micron more than doubles investors’ money; AMD, Marvell follow",
+   "ozet": "Despite a significant correction in AI stocks, several technology companies delivered strong 2026 returns, with Micron leading at 111%, followed by AMD and Marvell Technology. However, rising interest rates, market volatility and monetary tightening pose challenges, potentially pressuring technology valuations and investor sentiment across the broader artificial intelligence sector.",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/top-10-ai-stocks-of-2026-micron-more-than-doubles-investors-money-amd-marvell-follow/articleshow/136911824.cms",
+   "tarih": "2026-12-21T05:52:04.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -733,60 +1160,12 @@
    "tarih": "2026-12-21T05:49:49.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Judge gets emotional freeing man wrongly jailed for 16 years",
-   "ozet": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-   "tarih": "2026-12-21T05:39:29.000Z"
-  },
-  {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares",
-   "ozet": "NSE shares fell after the expiry of a three-month lock-in period made 19 million shares, or 0.8% of its equity worth $538 million, eligible for trading. The decline followed a rally of over 16% across nine consecutive sessions. However, the lock-in expiry does not mean all eligible shares will be sold, as a significant portion remains with promoter groups.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-shares-fall-after-9-day-rally-as-ipo-shareholder-lock-in-expiry-frees-19-million-shares/articleshow/136911590.cms",
-   "tarih": "2026-12-21T05:38:26.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/microsofts-nadella-warns-ai-making-cyberattacks-easier-urges-cheaper-defences-6729046",
-   "tarih": "2026-12-21T05:36:48.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Analysis:Another record wave of borrowing could shake global markets in 2027",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/analysisanother-record-wave-borrowing-could-shake-global-markets-in-2027-6729051",
-   "tarih": "2026-12-21T05:33:58.000Z"
-  },
-  {
    "kaynak": "BBC Africa",
    "bolge": "Africa",
    "baslik": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
    "ozet": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-21T05:29:11.000Z"
-  },
-  {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "Bank of Maharashtra shares sink 6% after Rs 93-crore cyber fraud; all funds recovered",
-   "ozet": "Bank of Maharashtra shares fell over 6% after cyber attackers siphoned off Rs 92.54 crore through 1,113 fraudulent transactions. The breach affected accounts belonging to the BCCI and Maharashtra government. The public sector lender has since restored the entire amount, with preliminary findings indicating no material operational impact.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-maharashtra-shares-sink-6-after-rs-93-crore-cyber-fraud-all-funds-recovered/articleshow/136911197.cms",
-   "tarih": "2026-12-21T05:28:01.000Z"
-  },
-  {
-   "kaynak": "Economic Times India",
-   "bolge": "Asia",
-   "baslik": "OYO shares jump 6%, extend rally to trade 20% above IPO price. Should you continue to hold or book profits?",
-   "ozet": "Oravel Stays, OYO’s parent company, shares surged 6%, trading nearly 20% above their IPO price. Despite strong revenue and profitability growth, investors remain cautious about competition, valuation and substantial debt. International markets contribute most revenue, while future growth depends on hotel expansion, operational efficiency and successful integration of acquired brands.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-jump-6-extend-rally-to-trade-20-above-ipo-price-should-you-continue-to-hold-or-book-profits/articleshow/136911092.cms",
-   "tarih": "2026-12-21T05:17:15.000Z"
   },
   {
    "kaynak": "BBC Asia",
@@ -797,36 +1176,12 @@
    "tarih": "2026-12-21T05:06:46.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "ozet": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "tarih": "2026-12-21T05:04:04.000Z"
-  },
-  {
    "kaynak": "BBC Asia",
    "bolge": "Asia",
    "baslik": "Thai police launch trafficking probe as 240 foreigners found on islands",
    "ozet": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
    "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-21T04:56:57.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "South Korea's Kakao Pay partners with Coinbase on won-backed stablecoin initiative",
-   "ozet": "The partnership comes as South Korea moves towards establishing rules for the issuance of digital currencies pegged to the Korean won.",
-   "url": "https://www.channelnewsasia.com/business/south-korea-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001",
-   "tarih": "2026-12-21T04:47:00.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Nigeria: First Lady, Oluremi Tinubu Defends Fuel Subsidy Removal Says Move Earned Nigeria Global Recognition",
-   "ozet": "[This Day] Wife of the President, Senator Oluremi Tinubu on Sunday rose in stout defence of the fuel subsidy removed by her husband, President Bola Tinubu, on his inauguration on May 29, 2023.",
-   "url": "https://allafrica.com/stories/202612210063.html",
-   "tarih": "2026-12-21T04:44:25.000Z"
   },
   {
    "kaynak": "ABC Australia Business",
@@ -837,24 +1192,8 @@
    "tarih": "2026-12-21T04:18:53.000Z"
   },
   {
-   "kaynak": "Economic Times India",
+   "kaynak": "CNBC Asia",
    "bolge": "Asia",
-   "baslik": "Patanjali Foods shares slide 5% as Rs 965-crore buyback put on hold amid share price volatility",
-   "ozet": "Investors reacted to Patanjali Foods' decision to suspend its Rs 965-crore buyback, sending shares lower on Monday. The board cited volatility and a weakening share price as reasons to pause the plan. After a review, it will revisit the terms and seek approval for revisions. The proposal covered up to 2.41 crore shares at Rs 400 each, excluded promoters and marked the company's first buyback since its 2022 reorganisation.",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-in-focus-as-rs-965-crore-buyback-put-on-hold-amid-share-price-volatility/articleshow/136909983.cms",
-   "tarih": "2026-12-21T04:06:08.000Z"
-  },
-  {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "South Korea says central bank move will not undermine BOK's creditworthiness or independence",
-   "ozet": "South Korea's central bank could face the first strike in its 76-year history over a possible move out of Seoul.",
-   "url": "https://www.channelnewsasia.com/business/south-korea-central-bank-relocation-creditworthiness-independence-6728931",
-   "tarih": "2026-12-21T03:51:00.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
    "baslik": "Nvidia customer Megaspeed could face further action in Singapore",
    "ozet": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
    "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
@@ -984,6 +1323,15 @@
    "tarih": "2026-12-21T00:00:00.000Z"
   },
   {
+   "kaynak": "WTO",
+   "bolge": "Global",
+   "resmi": true,
+   "baslik": "WTO and OECD issue updated reference bilateral dataset on trade in services",
+   "ozet": "The WTO and the Organisation for Economic Co-operation and Development (OECD) have released updated data on bilateral trade in services, covering over 200 economies from 2005 to 2025. The Balanced Trade in Services (BaTIS) dataset, available on the WTO Global Services Trade Data Hub, provides insights into trade in 26 services sectors, as well as digitally deliverable services, total commercial services and other breakdowns. Interactive data visualizations allow users to customize the informatio",
+   "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
+   "tarih": "2026-12-21T00:00:00.000Z"
+  },
+  {
    "kaynak": "Bank of Japan",
    "bolge": "Asia",
    "resmi": true,
@@ -991,14 +1339,6 @@
    "ozet": "",
    "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
    "tarih": "2026-12-20T23:50:00.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "ozet": "There are meaningless technical indicators, and there are meaningful ones.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "tarih": "2026-12-20T23:45:53.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -1057,8 +1397,8 @@
    "tarih": "2026-12-20T20:06:25.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
    "baslik": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "ozet": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -1097,8 +1437,8 @@
    "tarih": "2026-12-20T19:53:19.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
    "baslik": "Anthropic to block Claude from being used to pretrain new AI models",
    "ozet": "Anthropic has also been closely associated with the AI safety movement since its founding.",
    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -1161,14 +1501,6 @@
    "tarih": "2026-12-20T17:05:00.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-   "ozet": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-   "tarih": "2026-12-20T16:30:02.000Z"
-  },
-  {
    "kaynak": "BBC Middle East",
    "bolge": "Middle East",
    "baslik": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
@@ -1215,30 +1547,6 @@
    "ozet": "Sluggish builds or garbage-collected chaos",
    "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
    "tarih": "2026-12-20T13:30:00.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "ozet": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "tarih": "2026-12-20T13:08:38.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Running shoes are booming. Wall Street isn't sold",
-   "ozet": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "tarih": "2026-12-20T13:00:01.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "ozet": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-   "tarih": "2026-12-20T13:00:01.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -1497,8 +1805,8 @@
    "tarih": "2026-12-19T15:00:00.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
    "baslik": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "ozet": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -1577,14 +1885,6 @@
    "tarih": "2026-12-19T12:37:28.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "ozet": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "tarih": "2026-12-19T12:00:01.000Z"
-  },
-  {
    "kaynak": "The Register",
    "bolge": "Global",
    "baslik": "Never-before-seen cyberweapon used in US water system attacks",
@@ -1641,8 +1941,8 @@
    "tarih": "2026-12-19T06:39:30.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
    "baslik": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "ozet": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
@@ -1663,14 +1963,6 @@
    "ozet": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
    "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-19T03:10:23.000Z"
-  },
-  {
-   "kaynak": "TechCrunch",
-   "bolge": "Global",
-   "baslik": "Cybersecurity leaders are not alright",
-   "ozet": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-   "tarih": "2026-12-19T02:45:00.000Z"
   },
   {
    "kaynak": "ABC Australia Business",
@@ -1705,14 +1997,6 @@
    "tarih": "2026-12-19T01:13:58.000Z"
   },
   {
-   "kaynak": "TechCrunch",
-   "bolge": "Global",
-   "baslik": "What Colossal didn’t say about its dire wolves",
-   "ozet": "The dire wolf story is coming apart.",
-   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-   "tarih": "2026-12-19T01:10:18.000Z"
-  },
-  {
    "kaynak": "BBC Technology",
    "bolge": "Global",
    "baslik": "Tech Now",
@@ -1745,20 +2029,12 @@
    "tarih": "2026-12-19T00:01:55.000Z"
   },
   {
-   "kaynak": "TechCrunch",
+   "kaynak": "TechCrunch AI",
    "bolge": "Global",
    "baslik": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "ozet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "tarih": "2026-12-18T23:43:27.000Z"
-  },
-  {
-   "kaynak": "ABC Australia Business",
-   "bolge": "Oceania",
-   "baslik": "What a drought-prone US state wants Australians to know about data centres",
-   "ozet": "The deep south in the United States and rural Queensland have a lot in common, including becoming sought-after destinations for data centre developers.",
-   "url": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
-   "tarih": "2026-12-18T23:31:44.000Z"
   },
   {
    "kaynak": "The Verge AI",
@@ -1801,23 +2077,7 @@
    "tarih": "2026-12-18T22:37:33.000Z"
   },
   {
-   "kaynak": "ABC Australia Business",
-   "bolge": "Oceania",
-   "baslik": "Kmart, Officeworks latest to reveal customer data breach via third party",
-   "ozet": "Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.",
-   "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
-   "tarih": "2026-12-18T22:35:45.000Z"
-  },
-  {
-   "kaynak": "TechCrunch",
-   "bolge": "Global",
-   "baslik": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-   "ozet": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-   "tarih": "2026-12-18T22:30:13.000Z"
-  },
-  {
-   "kaynak": "TechCrunch",
+   "kaynak": "TechCrunch AI",
    "bolge": "Global",
    "baslik": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
    "ozet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
@@ -1849,8 +2109,8 @@
    "tarih": "2026-12-18T21:27:34.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
    "baslik": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
    "ozet": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
@@ -1882,7 +2142,7 @@
    "tarih": "2026-12-18T21:12:39.000Z"
   },
   {
-   "kaynak": "TechCrunch",
+   "kaynak": "TechCrunch AI",
    "bolge": "Global",
    "baslik": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
    "ozet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
@@ -1922,14 +2182,6 @@
    "tarih": "2026-12-18T19:54:20.000Z"
   },
   {
-   "kaynak": "TechCrunch",
-   "bolge": "Global",
-   "baslik": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-   "ozet": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-   "tarih": "2026-12-18T19:29:10.000Z"
-  },
-  {
    "kaynak": "CNBC Technology",
    "bolge": "Global",
    "baslik": "Amazon signs deal with rival Zipline to boost drone deliveries",
@@ -1944,259 +2196,6 @@
    "ozet": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
    "tarih": "2026-12-18T19:20:57.000Z"
-  },
-  {
-   "kaynak": "BBC Technology",
-   "bolge": "Global",
-   "baslik": "007 will return - James Bond game sequel revealed to be in the works",
-   "ozet": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T18:08:57.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-   "ozet": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-   "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
-   "tarih": "2026-12-18T18:06:04.000Z"
-  },
-  {
-   "kaynak": "Ars Technica",
-   "bolge": "Global",
-   "baslik": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "ozet": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "tarih": "2026-12-18T17:23:52.000Z"
-  },
-  {
-   "kaynak": "CNBC Finance",
-   "bolge": "Global",
-   "baslik": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "ozet": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "tarih": "2026-12-18T17:11:02.000Z"
-  },
-  {
-   "kaynak": "TechCrunch",
-   "bolge": "Global",
-   "baslik": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "ozet": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "tarih": "2026-12-18T17:04:15.000Z"
-  },
-  {
-   "kaynak": "BBC Latin America",
-   "bolge": "Latin America",
-   "baslik": "At least 21 killed by mudslide in Peruvian Andes",
-   "ozet": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T17:01:26.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-   "ozet": "The EFF wants to know",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-   "tarih": "2026-12-18T16:55:00.000Z"
-  },
-  {
-   "kaynak": "BBC Business",
-   "bolge": "Global",
-   "baslik": "We have never seen this many cyber-attacks. This is why they're happening",
-   "ozet": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T16:25:48.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-   "ozet": "AI biz enlists scientists to test hundreds of unproven theories about the natural world",
-   "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-   "tarih": "2026-12-18T16:23:46.000Z"
-  },
-  {
-   "kaynak": "TechCrunch AI",
-   "bolge": "Global",
-   "baslik": "OpenAI adds live video chat to ChatGPT",
-   "ozet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "tarih": "2026-12-18T16:00:00.000Z"
-  },
-  {
-   "kaynak": "NPR Business",
-   "bolge": "North America",
-   "baslik": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "ozet": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "tarih": "2026-12-18T15:52:14.000Z"
-  },
-  {
-   "kaynak": "CNBC Technology",
-   "bolge": "Global",
-   "baslik": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-   "ozet": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-   "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-   "tarih": "2026-12-18T15:30:19.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "UK responds after Argentine MP tears British flag in Congress",
-   "ozet": "The British embassy in Buenos Aires described as \"inappropriate and offensive\" the action of Argentine congressman Aldo Leiva, who tore up a United Kingdom flag during the debate on the National Sovereignty Defence bill.",
-   "url": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-18T15:27:00.000Z"
-  },
-  {
-   "kaynak": "BBC Technology",
-   "bolge": "Global",
-   "baslik": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "ozet": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T15:20:54.000Z"
-  },
-  {
-   "kaynak": "CNBC Personal Finance",
-   "bolge": "North America",
-   "baslik": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "ozet": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
-   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-   "tarih": "2026-12-18T15:08:54.000Z"
-  },
-  {
-   "kaynak": "US Bureau of Labor Statistics",
-   "bolge": "North America",
-   "resmi": true,
-   "baslik": "Major Economic Indicators Latest Numbers",
-   "ozet": "Consumer Price Index (CPI): -0.1% in Nov 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: -0.1%(p) in Nov 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr of 2026 News Release Historical Data Productivity: +4.9%(r) in 3rd Qtr of 2026 N",
-   "url": "https://www.bls.gov/bls/",
-   "tarih": "2026-12-18T15:02:04.000Z"
-  },
-  {
-   "kaynak": "MercoPress",
-   "bolge": "Latin America",
-   "baslik": "Why the UN may be without a secretary-general on 1 January",
-   "ozet": "A standoff among the major powers threatens to leave the United Nations without a secretary-general from 1 January, when António Guterres's term expires.",
-   "url": "https://en.mercopress.com/2026/12/18/why-the-un-may-be-without-a-secretary-general-on-1-january?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "tarih": "2026-12-18T14:46:00.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "ozet": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "tarih": "2026-12-18T14:27:00.000Z"
-  },
-  {
-   "kaynak": "US EIA",
-   "bolge": "Global",
-   "resmi": true,
-   "baslik": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
-   "ozet": "U.S. nuclear power plant operators plan to add about 1,049 megawatts of nuclear capacity additions through planned uprates by 2034, according to reports filed to us in our latest Preliminary Monthly Electric Generator Inventory (EIA-860M). The electrical output of the nuclear power plant fleet can increase from either new plants or uprates to operating plants. Uprates generally involve physically modifying the plant to increase its generating capacity.",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-   "tarih": "2026-12-18T14:00:00.000Z"
-  },
-  {
-   "kaynak": "European Central Bank",
-   "bolge": "Europe",
-   "resmi": true,
-   "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "ozet": "",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "tarih": "2026-12-18T14:00:00.000Z"
-  },
-  {
-   "kaynak": "US SEC",
-   "bolge": "North America",
-   "resmi": true,
-   "baslik": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-   "ozet": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-   "tarih": "2026-12-18T13:50:00.000Z"
-  },
-  {
-   "kaynak": "CNBC Technology",
-   "bolge": "Global",
-   "baslik": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-   "ozet": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
-   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "tarih": "2026-12-18T13:49:13.000Z"
-  },
-  {
-   "kaynak": "US Bureau of Economic Analysis",
-   "bolge": "North America",
-   "resmi": true,
-   "baslik": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-   "ozet": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by the U.S. Bureau of Economic Analysis. The revised second-quarter deficit was $260.0 billion. The third-quarter deficit was 4.4 percent of current-dollar gross domestic product, up from 3.2 percent in the second quarter. The U.S. net international investment position, the difference",
-   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
-   "tarih": "2026-12-18T13:30:00.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-   "ozet": "Not much Christmas cheer for staff at chipmaker's datacenter business",
-   "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-   "tarih": "2026-12-18T13:29:00.000Z"
-  },
-  {
-   "kaynak": "CNBC Technology",
-   "bolge": "Global",
-   "baslik": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-   "ozet": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-   "tarih": "2026-12-18T13:24:32.000Z"
-  },
-  {
-   "kaynak": "CNBC Personal Finance",
-   "bolge": "North America",
-   "baslik": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-   "ozet": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
-   "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
-   "tarih": "2026-12-18T13:15:02.000Z"
-  },
-  {
-   "kaynak": "The Verge AI",
-   "bolge": "Global",
-   "baslik": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "ozet": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "tarih": "2026-12-18T13:00:03.000Z"
-  },
-  {
-   "kaynak": "BBC Africa",
-   "bolge": "Africa",
-   "baslik": "Arrests after nearly six million Kenyan coins stolen in UK",
-   "ozet": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
-   "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T12:46:04.000Z"
-  },
-  {
-   "kaynak": "CNBC Europe",
-   "bolge": "Europe",
-   "baslik": "How managers can coach their teams as AI changes the job",
-   "ozet": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-   "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-   "tarih": "2026-12-18T12:36:59.000Z"
-  },
-  {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "'Techflation' will swallow much of next year's IT budget increases",
-   "ozet": "IDC reckons higher prices will absorb 40% of extra spending among firms planning significant rises",
-   "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-   "tarih": "2026-12-18T12:29:00.000Z"
-  },
-  {
-   "kaynak": "BBC Business",
-   "bolge": "Global",
-   "baslik": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "ozet": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-18T12:20:42.000Z"
   }
  ],
  "kaynaklar": [
@@ -2213,42 +2212,42 @@
   {
    "ad": "CNBC Finance",
    "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
-   "haber": 4
+   "haber": 3
   },
   {
    "ad": "CNBC Asia",
    "url": "https://www.cnbc.com/id/19832390/device/rss/rss.html",
-   "haber": 1
+   "haber": 2
   },
   {
    "ad": "CNBC Europe",
    "url": "https://www.cnbc.com/id/19794221/device/rss/rss.html",
-   "haber": 1
+   "haber": 0
   },
   {
    "ad": "CNBC Technology",
    "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "haber": 10
+   "haber": 14
   },
   {
    "ad": "CNBC Personal Finance",
    "url": "https://www.cnbc.com/id/21324812/device/rss/rss.html",
-   "haber": 2
+   "haber": 0
   },
   {
    "ad": "NPR Business",
    "url": "https://feeds.npr.org/1006/rss.xml",
-   "haber": 7
+   "haber": 6
   },
   {
    "ad": "BBC Business",
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "haber": 17
+   "haber": 15
   },
   {
    "ad": "BBC Technology",
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-   "haber": 4
+   "haber": 2
   },
   {
    "ad": "BBC Asia",
@@ -2258,7 +2257,7 @@
   {
    "ad": "BBC Africa",
    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-   "haber": 8
+   "haber": 7
   },
   {
    "ad": "BBC Latin America",
@@ -2268,7 +2267,7 @@
   {
    "ad": "BBC Middle East",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-   "haber": 6
+   "haber": 9
   },
   {
    "ad": "DW Business",
@@ -2278,7 +2277,7 @@
   {
    "ad": "France 24 Business",
    "url": "https://www.france24.com/en/business-tech/rss",
-   "haber": 2
+   "haber": 3
   },
   {
    "ad": "Al Jazeera",
@@ -2308,7 +2307,7 @@
   {
    "ad": "MercoPress",
    "url": "https://en.mercopress.com/rss/",
-   "haber": 10
+   "haber": 8
   },
   {
    "ad": "AllAfrica Business",
@@ -2323,22 +2322,22 @@
   {
    "ad": "TechCrunch AI",
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-   "haber": 1
+   "haber": 3
   },
   {
    "ad": "The Verge AI",
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-   "haber": 9
+   "haber": 10
   },
   {
    "ad": "Ars Technica",
    "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
-   "haber": 2
+   "haber": 1
   },
   {
    "ad": "IEEE Spectrum AI",
    "url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
-   "haber": 1
+   "haber": 2
   },
   {
    "ad": "Rest of World",
@@ -2348,7 +2347,7 @@
   {
    "ad": "The Register",
    "url": "https://www.theregister.com/headlines.atom",
-   "haber": 15
+   "haber": 16
   },
   {
    "ad": "Federal Reserve",
@@ -2358,12 +2357,12 @@
   {
    "ad": "US Bureau of Economic Analysis",
    "url": "https://apps.bea.gov/rss/rss.xml",
-   "haber": 1
+   "haber": 0
   },
   {
    "ad": "US Bureau of Labor Statistics",
    "url": "https://www.bls.gov/feed/bls_latest.rss",
-   "haber": 1
+   "haber": 0
   },
   {
    "ad": "US SEC",
@@ -2383,12 +2382,12 @@
   {
    "ad": "European Central Bank",
    "url": "https://www.ecb.europa.eu/rss/press.html",
-   "haber": 4
+   "haber": 3
   },
   {
    "ad": "Bank of England",
    "url": "https://www.bankofengland.co.uk/rss/news",
-   "haber": 0
+   "haber": 1
   },
   {
    "ad": "Bank of Japan",
@@ -2408,7 +2407,7 @@
   {
    "ad": "WTO",
    "url": "https://www.wto.org/library/rss/latest_news_e.xml",
-   "haber": 0
+   "haber": 1
   }
  ],
  "hatalar": []
