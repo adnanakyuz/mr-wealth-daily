@@ -1,7 +1,183 @@
 {
- "olusturma": "2026-12-23T10:03:02.392Z",
+ "olusturma": "2026-12-23T11:47:52.309Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "ozet": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "tarih": "2026-12-23T11:40:56.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "China fines two Japanese firms over gallium exports",
+   "ozet": "The companies, Shin-Etsu (Changting) Technology and Ganzhou Santoku Rare Earth Industries, circumvented China's export control measures and exported large quantities of gallium, the commerce ministry said in a statement on Wednesday (Dec 23).",
+   "url": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
+   "tarih": "2026-12-23T11:32:28.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Nigeria: Airlines Threaten Nationwide Ban On Unruly Passengers",
+   "ozet": "[Daily Trust] Lagos -- Airline operators in Nigeria have threatened to impose an industry-wide ban on passengers involved in violent, unruly and disruptive behaviour at airports, warning that offenders will no longer be allowed to fly with any of their member airlines.",
+   "url": "https://allafrica.com/stories/202612230334.html",
+   "tarih": "2026-12-23T11:23:44.000Z"
+  },
+  {
+   "kaynak": "BBC Africa",
+   "bolge": "Africa",
+   "baslik": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "ozet": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-23T11:09:01.000Z"
+  },
+  {
+   "kaynak": "CNBC Technology",
+   "bolge": "Global",
+   "baslik": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+   "ozet": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "tarih": "2026-12-23T11:06:44.000Z"
+  },
+  {
+   "kaynak": "Channel NewsAsia Business",
+   "bolge": "Asia",
+   "baslik": "Canada's banks bolster cyberattack defenses as government tells consumers to keep cash on hand",
+   "ozet": "",
+   "url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
+   "tarih": "2026-12-23T11:01:35.000Z"
+  },
+  {
+   "kaynak": "Rest of World",
+   "bolge": "Global",
+   "baslik": "How grassroots workers are taking back AI power",
+   "ozet": "Workers from Brazil to Kenya are building ethical, cooperatively owned AI infrastructure to challenge Big Tech dominance, one local model at a time.",
+   "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "tarih": "2026-12-23T11:00:00.000Z"
+  },
+  {
+   "kaynak": "BBC Middle East",
+   "bolge": "Middle East",
+   "baslik": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "ozet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-23T10:59:03.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Nigeria: Ai Hoaxes Imitate Nigerian Newspapers Ahead of Elections",
+   "ozet": "[Vanguard] AI-generated images masquerading as newspaper front pages are flooding Nigerian social media, fuelling disinformation ahead of January's general elections by using establishment media's bona fides to bolster fake news.",
+   "url": "https://allafrica.com/stories/202612230290.html",
+   "tarih": "2026-12-23T10:51:54.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Ghana: Pres Mahama Hails Azumah Mine Project · Calls for Greater Local Participation in Mining",
+   "ozet": "[Ghanaian Times] PRESIDENT John Dramani Mahama has called for greater participation by indigenous companies in Ghana's mining sector, saying local firms now have the technology, skilled personnel and financial capacity to develop and operate world-class mines.",
+   "url": "https://allafrica.com/stories/202612230281.html",
+   "tarih": "2026-12-23T10:40:29.000Z"
+  },
+  {
+   "kaynak": "The Verge AI",
+   "bolge": "Global",
+   "baslik": "This $99 phone has a vibe-codable OS",
+   "ozet": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "tarih": "2026-12-23T10:39:56.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Israeli attacks kill at least five people in Gaza",
+   "ozet": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "tarih": "2026-12-23T10:39:05.000Z"
+  },
+  {
+   "kaynak": "BBC Business",
+   "bolge": "Global",
+   "baslik": "Pet owners given more information on vet costs as reforms kick in",
+   "ozet": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-23T10:39:00.000Z"
+  },
+  {
+   "kaynak": "The Register",
+   "bolge": "Global",
+   "baslik": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
+   "ozet": "The next in our series of festive database solutions for Christmas present delivery",
+   "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
+   "tarih": "2026-12-23T10:35:00.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Tanzania: Where Tanzania's Debt Goes",
+   "ozet": "[Daily News] Tanzania -- PUBLIC borrowing is measured not only by how much a country owes, but also by how effectively the money is used and the economic and social returns it generates.",
+   "url": "https://allafrica.com/stories/202612230270.html",
+   "tarih": "2026-12-23T10:28:40.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+   "ozet": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+   "tarih": "2026-12-23T10:27:45.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+   "ozet": "The airport becomes a second hub for international flights from Lebanon.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+   "tarih": "2026-12-23T10:26:58.000Z"
+  },
+  {
+   "kaynak": "BBC Latin America",
+   "bolge": "Latin America",
+   "baslik": "Dozens killed in second deadly mudslide in Peru in a week",
+   "ozet": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-23T10:18:51.000Z"
+  },
+  {
+   "kaynak": "AllAfrica Business",
+   "bolge": "Africa",
+   "baslik": "Rwanda: KCB Group PLC Completes Acquisition of Pesapal Stake",
+   "ozet": "[New Times] KCB Group Plc has announced the completion of its acquisition of a stake in Pesapal Limited following receipt of all requisite regulatory approvals and fulfilment of conditions.",
+   "url": "https://allafrica.com/stories/202612230240.html",
+   "tarih": "2026-12-23T10:18:29.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "Are the US and Israel shifting strategy in the war on Iran?",
+   "ozet": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+   "tarih": "2026-12-23T10:07:28.000Z"
+  },
+  {
+   "kaynak": "Al Jazeera",
+   "bolge": "Middle East",
+   "baslik": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+   "ozet": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+   "tarih": "2026-12-23T10:06:54.000Z"
+  },
+  {
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Treasury yields are little changed ahead of PCE inflation data",
+   "ozet": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "tarih": "2026-12-23T10:06:04.000Z"
+  },
   {
    "kaynak": "BBC Business",
    "bolge": "Global",
@@ -17,14 +193,6 @@
    "ozet": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
    "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
    "tarih": "2026-12-23T09:44:20.000Z"
-  },
-  {
-   "kaynak": "BBC Africa",
-   "bolge": "Africa",
-   "baslik": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "ozet": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-23T09:34:19.000Z"
   },
   {
    "kaynak": "The Register",
@@ -101,15 +269,15 @@
   {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
-   "baslik": "US FCC clears sale of Telecom Italia's subsea unit",
+   "baslik": "US regulator approves TIM's Sparkle sale to Italian state-led consortium",
    "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841",
+   "url": "https://www.channelnewsasia.com/business/us-regulator-approves-tims-sparkle-sale-italian-state-led-consortium-6733841",
    "tarih": "2026-12-23T08:19:35.000Z"
   },
   {
    "kaynak": "BBC Asia",
    "bolge": "Asia",
-   "baslik": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "baslik": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
    "ozet": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
    "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-23T08:04:26.000Z"
@@ -411,14 +579,6 @@
    "tarih": "2026-12-23T05:03:32.000Z"
   },
   {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Nigeria: Lagos State to Deepen Ties With CIS On Financial Inclusion, Innovative Financing",
-   "ozet": "[Leadership] Following his investiture as a Fellow of the Chartered Institute of Stockbrokers (CIS), Lagos State Governor, Babajide Sanwo-Olu, has promised to facilitate greater exposure for personnel of the Lagos State Debt Management Office (DMO) to the Institute's expertise in financial inclusion and innovative financing.",
-   "url": "https://allafrica.com/stories/202612230056.html",
-   "tarih": "2026-12-23T05:03:31.000Z"
-  },
-  {
    "kaynak": "ABC Australia Business",
    "bolge": "Oceania",
    "baslik": "WA to buy back multi-billion-dollar freight rail network from private hands",
@@ -563,14 +723,6 @@
    "tarih": "2026-12-23T02:55:49.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-   "ozet": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "tarih": "2026-12-23T02:55:23.000Z"
-  },
-  {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
    "baslik": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
@@ -595,22 +747,6 @@
    "tarih": "2026-12-23T01:54:07.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-   "ozet": "US president says there is no immediate plan for military action against Iran after meeting Israel's new prime minister.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-   "tarih": "2026-12-23T01:49:45.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Anti-Eisenkot government protests in Israel",
-   "ozet": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-   "tarih": "2026-12-23T01:48:47.000Z"
-  },
-  {
    "kaynak": "Channel NewsAsia Business",
    "bolge": "Asia",
    "baslik": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
@@ -627,28 +763,12 @@
    "tarih": "2026-12-23T01:23:36.000Z"
   },
   {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Eisenkot thanks ‘best friend of Israel’ Trump",
-   "ozet": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-   "tarih": "2026-12-23T01:20:45.000Z"
-  },
-  {
    "kaynak": "BBC Asia",
    "bolge": "Asia",
    "baslik": "India-Bangladesh tensions simmer as Hasina signals bid to return",
    "ozet": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
    "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-23T01:18:57.000Z"
-  },
-  {
-   "kaynak": "Al Jazeera",
-   "bolge": "Middle East",
-   "baslik": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-   "ozet": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "tarih": "2026-12-23T01:08:42.000Z"
   },
   {
    "kaynak": "BBC Latin America",
@@ -675,8 +795,8 @@
    "tarih": "2026-12-23T00:19:59.000Z"
   },
   {
-   "kaynak": "CNBC Technology",
-   "bolge": "Global",
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
    "baslik": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
    "ozet": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
    "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
@@ -705,14 +825,6 @@
    "ozet": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
    "tarih": "2026-12-22T23:56:51.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Cramer's lightning round: Buy IBM",
-   "ozet": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-   "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-   "tarih": "2026-12-22T23:55:01.000Z"
   },
   {
    "kaynak": "Bank of Japan",
@@ -803,14 +915,6 @@
    "ozet": "A fictional scenario tests international experts on how to handle an AI emergency.",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-22T22:30:00.000Z"
-  },
-  {
-   "kaynak": "BBC Middle East",
-   "bolge": "Middle East",
-   "baslik": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "ozet": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-22T22:17:03.000Z"
   },
   {
    "kaynak": "NPR Business",
@@ -927,14 +1031,6 @@
   {
    "kaynak": "CNBC Top News",
    "bolge": "North America",
-   "baslik": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "ozet": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "tarih": "2026-12-22T20:17:23.000Z"
-  },
-  {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
    "baslik": "Starbucks is once again betting on its social media buzz to draw consumers in",
    "ozet": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
    "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
@@ -1013,14 +1109,6 @@
    "tarih": "2026-12-22T19:20:23.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711",
-   "tarih": "2026-12-22T19:02:32.000Z"
-  },
-  {
    "kaynak": "CNBC Top News",
    "bolge": "North America",
    "baslik": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
@@ -1035,14 +1123,6 @@
    "ozet": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
    "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-22T18:28:47.000Z"
-  },
-  {
-   "kaynak": "BBC Latin America",
-   "bolge": "Latin America",
-   "baslik": "At least 23 killed in second deadly mudslide in Peru",
-   "ozet": "It comes just five days after at least 25 people were killed in another landslide in the country.",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-22T18:26:43.000Z"
   },
   {
    "kaynak": "CNBC Top News",
@@ -1101,14 +1181,6 @@
    "tarih": "2026-12-22T17:52:32.000Z"
   },
   {
-   "kaynak": "Channel NewsAsia Business",
-   "bolge": "Asia",
-   "baslik": "Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
-   "ozet": "",
-   "url": "https://www.channelnewsasia.com/business/exclusive-italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-6732621",
-   "tarih": "2026-12-22T17:41:14.000Z"
-  },
-  {
    "kaynak": "BBC Africa",
    "bolge": "Africa",
    "baslik": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
@@ -1117,8 +1189,8 @@
    "tarih": "2026-12-22T17:38:10.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
+   "kaynak": "CNBC Europe",
+   "bolge": "Europe",
    "baslik": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
    "ozet": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
    "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
@@ -1504,28 +1576,12 @@
    "tarih": "2026-12-22T11:26:00.000Z"
   },
   {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Ghana: ICU Demands Living Wage for Workers in 2027",
-   "ozet": "[Ghanaian Times] THE Industrial and Commercial Workers' Union (ICU-Ghana) has called on the government and employers to adopt and implement a Living Wage in 2027 to ensure that workers receive fair compensation for their contributions to national development.",
-   "url": "https://allafrica.com/stories/202612220280.html",
-   "tarih": "2026-12-22T11:18:45.000Z"
-  },
-  {
    "kaynak": "NPR Business",
    "bolge": "North America",
    "baslik": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
    "ozet": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
    "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
    "tarih": "2026-12-22T11:00:00.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Nigeria: Nigeria Produces 40 Percent of Shea Nuts, Earns 1 Percent Market",
-   "ozet": "[Daily Trust] Makurdi -- At least 350,000 tonnes of shea nuts are produced annually in Nigeria, accounting for about 40 per cent of global output, yet the country captures only one per cent of the estimated $6.5 billion global market, an expert, Prof. Felix Ugese, has said.",
-   "url": "https://allafrica.com/stories/202612220247.html",
-   "tarih": "2026-12-22T10:50:25.000Z"
   },
   {
    "kaynak": "The Verge AI",
@@ -1550,22 +1606,6 @@
    "ozet": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "tarih": "2026-12-22T10:32:49.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Ethiopia: IMF Reaches Financing Agreements With Ethiopia, Including New Climate Facility",
-   "ozet": "[Addis Standard] Addis Abeba -- The International Monetary Fund (IMF) and Ethiopian authorities have reached staff-level agreements on the sixth review of the country's Extended Credit Facility (ECF) program, which could unlock approximately $205 million, and a new 18-month Resilience and Sustainability Facility (RSF) arrangement worth about $599 million, bringing the total proposed financing to approximately $804 million.",
-   "url": "https://allafrica.com/stories/202612220221.html",
-   "tarih": "2026-12-22T10:20:59.000Z"
-  },
-  {
-   "kaynak": "AllAfrica Business",
-   "bolge": "Africa",
-   "baslik": "Malawi: Farmers Still Waiting As Mbilizi's FISP Stumbles Over Unpaid Suppliers",
-   "ozet": "[Nyasa Times] The 2026/27 Farm Inputs Subsidy Programme (FISP) is meant to put fertiliser in the hands of farmers before the planting season. Instead, suppliers say the fertiliser is ready and waiting, while farmers cannot get it. That gap is the central failure of the programme this season, and it sits squarely with the ministry responsible for delivering it.",
-   "url": "https://allafrica.com/stories/202612220213.html",
-   "tarih": "2026-12-22T10:17:17.000Z"
   },
   {
    "kaynak": "BBC Business",
@@ -2248,14 +2288,6 @@
    "tarih": "2026-12-21T14:34:10.000Z"
   },
   {
-   "kaynak": "The Register",
-   "bolge": "Global",
-   "baslik": "Royal College of Surgeons scrubs IT systems after cyberattack",
-   "ozet": "Trainee doctors face weeks without access to training records as assessments are postponed",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-   "tarih": "2026-12-21T14:28:00.000Z"
-  },
-  {
    "kaynak": "BBC Middle East",
    "bolge": "Middle East",
    "baslik": "Hormuz ship attacks reach new weekly record",
@@ -2461,14 +2493,6 @@
    "tarih": "2026-12-21T03:20:39.000Z"
   },
   {
-   "kaynak": "The Verge AI",
-   "bolge": "Global",
-   "baslik": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "ozet": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "tarih": "2026-12-21T02:03:04.000Z"
-  },
-  {
    "kaynak": "Bank of Japan",
    "bolge": "Asia",
    "resmi": true,
@@ -2632,14 +2656,6 @@
    "ozet": "New legislation in New York City could upend the package delivery industry but is expected to provide stronger protections for workers.",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
    "tarih": "2026-12-20T12:02:55.000Z"
-  },
-  {
-   "kaynak": "BBC Middle East",
-   "bolge": "Middle East",
-   "baslik": "Jordan executes three men over deadly church shooting",
-   "ozet": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "tarih": "2026-12-20T11:32:25.000Z"
   }
  ],
  "kaynaklar": [
@@ -2666,7 +2682,7 @@
   {
    "ad": "CNBC Europe",
    "url": "https://www.cnbc.com/id/19794221/device/rss/rss.html",
-   "haber": 2
+   "haber": 3
   },
   {
    "ad": "CNBC Technology",
@@ -2686,7 +2702,7 @@
   {
    "ad": "BBC Business",
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
-   "haber": 23
+   "haber": 24
   },
   {
    "ad": "BBC Technology",
@@ -2711,7 +2727,7 @@
   {
    "ad": "BBC Middle East",
    "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-   "haber": 14
+   "haber": 13
   },
   {
    "ad": "DW Business",
@@ -2786,7 +2802,7 @@
   {
    "ad": "Rest of World",
    "url": "https://restofworld.org/feed/latest",
-   "haber": 1
+   "haber": 2
   },
   {
    "ad": "The Register",
