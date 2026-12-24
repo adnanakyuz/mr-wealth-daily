@@ -75,7 +75,7 @@ function render(d) {
   // Two-minute briefing
   const s0 = el("section", { class: "page two", id: "s-two" });
   const fx = arr(d.duzeltmeler);
-  s0.append(el("h2", { text: "Everything you need, in two minutes" }), fx.length ? el("div", { class: "fixes", role: "note" }, el("h3", { text: fx.length > 1 ? "Corrections" : "Correction" }), fx.map((x) => el("p", { text: str(x.metin) }))) : null, el("p", { class: "open", text: str(d.gununOzeti) }),
+  s0.append(el("h2", { text: "Everything you need, in two minutes" }), fx.length ? el("div", { class: "fixes", role: "note" }, el("h3", { text: fx.length > 1 ? "Corrections" : "Correction" }), fx.map((x) => el("p", { text: str(x.metin) }))) : "", el("p", { class: "open", text: str(d.gununOzeti) }),
     el("ul", null, arr(d.ikiDakika).map((x) => el("li", null, el("a", { href: "#s-" + x.git, title: "Read more: " + BOLUM_ADI[x.git], text: str(x.konu) }), str(x.metin)))));
   P.append(s0);
 
