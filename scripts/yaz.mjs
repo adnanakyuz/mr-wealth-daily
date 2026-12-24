@@ -69,11 +69,11 @@ await topluca(RESMI_SAYFALAR, async ([no, ad, url, bas]) => {
 
 // ---------- 2. Gemini ----------
 let cagri = 0;
-const bitmis = new Set();
+const bitmis = new Set(), yogun = {}; // günlük hakkı biten ya da üst üste yoğun çıkan model bu çalışmada bir daha denenmez
 async function gemini(ad, istek) {
   for (const model of MODELLER) {
     for (let deneme = 1; deneme <= 3 && !bitmis.has(model); deneme++) {
-      if (++cagri > 24) throw new Error("çağrı sınırı aşıldı");
+      if (++cagri > 45) throw new Error("çağrı sınırı aşıldı");
       let r, j;
       try {
         r = await fetch(`${TABAN}/models/${model}:generateContent`, {
@@ -100,7 +100,10 @@ async function gemini(ad, istek) {
         const gunluk = JSON.stringify(j.error.details || "").includes("PerDay");
         if (gunluk || !(sn <= 65) || deneme === 3) { bitmis.add(model); break; }
         await bekle(sn * 1000 + 1500);
-      } else if (r.status >= 500) await bekle(15000 * deneme);
+      } else if (r.status >= 500) {
+        if ((yogun[model] = (yogun[model] || 0) + 1) >= 3 && model !== MODELLER.at(-1)) { bitmis.add(model); break; }
+        await bekle(10000 * deneme);
+      }
       else break;
     }
   }
