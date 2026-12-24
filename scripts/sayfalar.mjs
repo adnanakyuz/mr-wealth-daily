@@ -29,7 +29,7 @@ const sayfa = ({ baslik, aciklama, yol, govde }) => `<!DOCTYPE html>
 <link rel="alternate" type="application/rss+xml" title="Mr. Wealth Daily" href="${SITE}feed.xml"><link rel="icon" href="${SITE}ikonlar/ikon-192.png">
 <link href="${SITE}yazi/yazi.css" rel="stylesheet"><style>${CSS}</style></head>
 <body><main><header><a href="${SITE}">Mr. Wealth Daily</a></header>${govde}
-<p class="d">Not investment advice. For information and education only. Mr. Wealth Daily is written with the help of AI and checked against public sources. <a href="${SITE}#about">About this paper and corrections</a>.</p></main></body></html>
+<p class="d">Not investment advice. For information and education only. Mr. Wealth Daily is written by AI and checked by a program against public sources. <a href="${SITE}#about">About this paper and corrections</a>.</p></main></body></html>
 `;
 
 const idx = await oku("sayilar/index.json"), sayilar = [];

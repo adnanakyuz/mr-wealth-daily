@@ -1,0 +1,75 @@
+# Günün sayısı: veriyi çek, Gemini'ye yazdır, denetle, yayınla. Claude kullanım hakkından yemez.
+# GitHub'ın saatli görevleri gecikebildiği ve Gemini bazen yoğun olduğu için sabaha birkaç deneme kondu.
+# Sayı çıktıysa sonraki denemeler hemen biter. Denetimden geçmeyen sayı yazılmaz, sitede önceki kalır.
+# Anahtar: Settings > Secrets and variables > Actions > GEMINI_API_KEY (yalnızca "Sayıyı yaz" adımı görür).
+name: Gazeteyi yaz
+
+on:
+  schedule:
+    - cron: "11 9 * * *"
+    - cron: "41 10 * * *"
+    - cron: "17 12 * * *"
+    - cron: "47 14 * * *"
+    - cron: "13 18 * * *"
+  # Deneme: gemini- ile başlayan dalda sayı yazılır ama yayınlanmaz; çıktı "deneme-sayisi" dosyasında kalır.
+  push:
+    branches: ["gemini-**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: gazete
+  cancel-in-progress: false
+
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Bugünün sayısı var mı?
+        id: bak
+        run: |
+          GUN=$(TZ=America/New_York date +%F)
+          echo "gun=$GUN" >> "$GITHUB_OUTPUT"
+          if [ -f "sayilar/$GUN.json" ]; then echo "$GUN sayısı zaten çıkmış."; else echo "yaz=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Taze veri
+        if: steps.bak.outputs.yaz
+        run: |
+          node scripts/rakamlar.mjs & a=$!
+          node scripts/haberler.mjs & b=$!
+          node scripts/gecmis.mjs || true
+          wait $a; wait $b
+      - name: Sayıyı yaz
+        if: steps.bak.outputs.yaz
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/yaz.mjs "${{ steps.bak.outputs.gun }}"
+      - name: Deneme sayısını sakla
+        if: steps.bak.outputs.yaz && github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: deneme-sayisi
+          path: |
+            sayilar/
+            veri/rakamlar.json
+      - name: Kaydet ve yayını başlat
+        if: steps.bak.outputs.yaz && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GUN: ${{ steps.bak.outputs.gun }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "sayilar/$GUN.json" sayilar/index.json veri/rakamlar.json veri/haberler.json veri/gecmis.json
+          git commit -m "Issue $(node -p "require('./sayilar/$GUN.json').sayi"), $GUN"
+          git pull --rebase -X theirs origin main
+          node scripts/dogrula.mjs "$GUN"
+          git push origin HEAD:main
+          gh workflow run yayinla.yml --ref main

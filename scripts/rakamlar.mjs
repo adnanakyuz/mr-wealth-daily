@@ -6,7 +6,8 @@
 //   ABD Hazinesi   günlük getiri eğrisi (2, 10, 30 yıl)      NY Fed   efektif faiz ve Fed hedef aralığı
 //   ECB            mevduat faizi                              BLS      ABD enflasyonu ve işsizliği
 //   Frankfurter    ECB referans kurları (iş günleri)          CoinGecko  Bitcoin, Ethereum
-//   gold-api.com   ons altın ve gümüş (anlık)
+//   gold-api.com   ons altın ve gümüş (anlık)              FRED     S&P 500, Nasdaq, Dow, Nikkei, Brent kapanışları
+//   Bank of England ve Bank of Canada   politika faizleri
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { hazineSerisi } from "./hazine.mjs";
 
@@ -70,6 +71,23 @@ await Promise.all([
     const j = await getir("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true");
     for (const [k, id, ad] of [["btc", "bitcoin", "Bitcoin"], ["eth", "ethereum", "Ethereum"]])
       ekle(k, ad, j[id].usd, "$", "CoinGecko", `https://www.coingecko.com/en/coins/${id}`, { zaman, degisim: yuvarla(j[id].usd_24h_change, 2), degisimTuru: "% over 24 hours" });
+  }),
+  // FRED (St. Louis Fed): borsa kapanışları ve Brent. Resmî site olduğu için tek kaynak yeter. Brent birkaç gün geriden gelir.
+  ...[["sp500", "SP500", "S&P 500", ""], ["nasdaq", "NASDAQCOM", "Nasdaq", ""], ["dow", "DJIA", "Dow Jones", ""], ["nikkei", "NIKKEI225", "Nikkei 225, Japan", ""], ["brent", "DCOILBRENTEU", "Brent crude, per barrel", "$"]].map(([k, seri, ad, birim]) => dene(ad, async () => {
+    const bas = new Date(Date.now() - 20 * 864e5).toISOString().slice(0, 10);
+    const s = (await getir(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${seri}&cosd=${bas}`, "text")).trim().split(/\r?\n/).slice(1).map((x) => x.split(",")).filter(([g, v]) => /^\d{4}-\d{2}-\d{2}$/.test(g) && Number(v) > 0);
+    if (s.length < 2) throw new Error("yeterli gün yok");
+    const [gun, v] = s.at(-1), [oncekiGun, o] = s.at(-2);
+    ekle(k, ad, Number(v), birim, "FRED, Federal Reserve Bank of St. Louis", `https://fred.stlouisfed.org/series/${seri}`, { gun, oncekiGun, degisim: yuzde(Number(v), Number(o)), degisimTuru: "% vs previous business day" });
+  })),
+  dene("Bank of England", async () => {
+    const g = new Date(Date.now() - 15 * 864e5), ay = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][g.getUTCMonth()];
+    const s = (await getir(`https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=${String(g.getUTCDate()).padStart(2, "0")}/${ay}/${g.getUTCFullYear()}&Dateto=now&SeriesCodes=IUDBEDR&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N`, "text")).trim().split(/\r?\n/).at(-1).split(",");
+    ekle("boe_faiz", "Bank Rate", Number(s[1]), "%", "Bank of England", "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate", { gun: new Date(s[0] + " UTC").toISOString().slice(0, 10) });
+  }),
+  dene("Bank of Canada", async () => {
+    const o = (await getir("https://www.bankofcanada.ca/valet/observations/V39079/json?recent=1")).observations[0];
+    ekle("boc_faiz", "Overnight rate target", Number(o.V39079.v), "%", "Bank of Canada", "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/", { gun: o.d });
   }),
   ...[["gold", "XAU", "Gold, per ounce"], ["silver", "XAG", "Silver, per ounce"]].map(([k, kod, ad]) => dene(ad, async () => {
     const x = await getir(`https://api.gold-api.com/price/${kod}`);

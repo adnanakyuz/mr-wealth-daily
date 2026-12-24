@@ -9,17 +9,20 @@ A free daily money paper in plain English, covering the whole world. New issue e
 | Saat (Türkiye) | Ne olur | Kim yapar |
 |---|---|---|
 | 07.37 – 12.23 | Kur, altın, kripto, faiz ve dünya haberleri çekilir (birkaç kez denenir, çünkü GitHub gecikebiliyor) | GitHub |
-| 13.00 | Claude araştırır, her rakamı iki kaynaktan doğrular, sayıyı yazar. Veri gelmemişse kendisi ister | Claude (bulutta, bilgisayar kapalı olabilir) |
-| ~13.15 | Sayı denetimden geçer. Hatalı, tek kaynaklı ya da tavsiye gibi duran bir şey varsa yayınlanmaz | GitHub |
-| ~13.20 | Gazete yayında | GitHub Pages |
+| 12.11'den sonra | Taze veri çekilir, Gemini sayıyı yazar, program her rakamı kaynağında arar. Olmazsa gün içinde 4 kez daha denenir | GitHub + Gemini ücretsiz katmanı (bilgisayar kapalı olabilir) |
+| Hemen ardından | Sayı denetimden geçer. Hatalı, tek kaynaklı ya da tavsiye gibi duran bir şey varsa yayınlanmaz | GitHub |
+| Birkaç dakika sonra | Gazete yayında | GitHub Pages |
 
-Saat 13.00, New York'ta sabah 05.00 demek: Amerika uyandığında gazete hazır olur. Aylık maliyet 0.
+GitHub saatli işleri geciktirebilir; yine de Amerika uyandığında gazetenin hazır olması hedeflenir. Aylık maliyet 0. Claude kullanım hakkından yemez.
+
+Gemini anahtarı GitHub'da gizli durur: Settings > Secrets and variables > Actions > `GEMINI_API_KEY`. Dosyalara ya da sohbete asla yazılmaz.
 
 ## Dosyalar
 
 | Dosya | Ne işe yarar |
 |---|---|
-| `PROMPT.md` | Claude'un sabah talimatı: içerik, üslup, doğruluk kuralları |
+| `scripts/yaz.mjs` | Sayıyı Gemini'ye yazdıran program ve doğruluk denetimleri |
+| `PROMPT.md` | Üslup ve içerik kuralları (Gemini üslup bölümünü buradan okur) |
 | `sema.js`, `scripts/dogrula.mjs` | Denetleyici. Kurala uymayan sayı yayınlanmaz |
 | `mufredat.json` | Daily Lesson sırası: 120 ders, kolaydan zora |
 | `karikatur/stok.json` | Önceden çizilmiş kara mizah karikatürleri. Her gün biri kullanılır |
@@ -28,6 +31,6 @@ Saat 13.00, New York'ta sabah 05.00 demek: Amerika uyandığında gazete hazır 
 | `veri/`, `scripts/` | Otomatik çekilen rakamlar, haberler ve bunları çeken programlar |
 | `.github/workflows/` | GitHub'ın sabah işleri |
 
-Veri kaynakları ücretsizdir ve anahtar istemez: ABD Hazinesi, New York Fed, ECB, BLS, Frankfurter, CoinGecko, Coinbase, gold-api.com, 36 haber akışı.
+Veri kaynakları ücretsizdir ve anahtar istemez: ABD Hazinesi, New York Fed, ECB, BLS, Frankfurter, CoinGecko, Coinbase, gold-api.com, FRED, İngiltere ve Kanada merkez bankaları, yaklaşık 60 haber akışı.
 
 Denemek için: bu klasörde `py -m http.server 8770`, sonra http://127.0.0.1:8770/

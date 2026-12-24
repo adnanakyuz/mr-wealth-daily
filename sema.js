@@ -43,7 +43,7 @@ const RESMI = /(^|\.)(gov|gov\.[a-z]{2}|gouv\.fr|gc\.ca|go\.jp|go\.kr|gob\.[a-z]
 const sunucu = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 export const resmiMi = (u) => RESMI.test(sunucu(u));
 // bbc.co.uk gibi iki parçalı uzantılarda üç parçaya bakılır.
-const alanAdi = (u) => { const p = sunucu(u).split("."); return p.slice(/^(co|com|org|net|ac)$/.test(p.at(-2)) ? -3 : -2).join("."); };
+export const alanAdi = (u) => { const p = sunucu(u).split("."); return p.slice(/^(co|com|org|net|ac)$/.test(p.at(-2)) ? -3 : -2).join("."); };
 
 const GUNLER = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const AYLAR = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
