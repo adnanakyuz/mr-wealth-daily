@@ -9,11 +9,11 @@ A free daily money paper in plain English, covering the whole world. New issue e
 | Saat (Türkiye) | Ne olur | Kim yapar |
 |---|---|---|
 | 07.37 – 12.23 | Kur, altın, kripto, faiz ve dünya haberleri çekilir (birkaç kez denenir, çünkü GitHub gecikebiliyor) | GitHub |
-| 12.11'den sonra | Taze veri çekilir, Gemini sayıyı yazar, program her rakamı kaynağında arar. Olmazsa gün içinde 4 kez daha denenir | GitHub + Gemini ücretsiz katmanı (bilgisayar kapalı olabilir) |
+| 14.25 | Taze veri çekilir, Gemini sayıyı yazar, program her rakamı kaynağında arar. Olmazsa sonraki denemeler yazar | GitHub + Gemini ücretsiz katmanı (bilgisayar kapalı olabilir) |
 | Hemen ardından | Sayı denetimden geçer. Hatalı, tek kaynaklı ya da tavsiye gibi duran bir şey varsa yayınlanmaz | GitHub |
-| Birkaç dakika sonra | Gazete yayında | GitHub Pages |
+| 15.00 civarı | Gazete yayında | GitHub Pages |
 
-GitHub saatli işleri geciktirebilir; yine de Amerika uyandığında gazetenin hazır olması hedeflenir. Aylık maliyet 0. Claude kullanım hakkından yemez.
+GitHub saatli işleri saatlerce geciktirebildiği için iş geceden başlatılır ve sabahı bekler; yine de bazı günler geç kalabilir. Hedef New York'ta sabah 07.00: Türkiye'de kışın 15.00, yazın 14.00. Aylık maliyet 0. Claude kullanım hakkından yemez.
 
 Gemini anahtarı GitHub'da gizli durur: Settings > Secrets and variables > Actions > `GEMINI_API_KEY`. Dosyalara ya da sohbete asla yazılmaz.
 
