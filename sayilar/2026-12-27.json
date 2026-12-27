@@ -3,77 +3,77 @@
   "tarihMetni": "Sunday, 27 December 2026",
   "sayi": 5,
   "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
-  "gununOzeti": "Global markets face fresh economic and geopolitical shifts as central banks debate monetary policy, retail activity slows in Britain, and military movements near Cuba raise regional commerce concerns. American business owners should watch how these developments influence borrowing costs, supply chains, and energy prices.",
+  "gununOzeti": "Global markets face rising geopolitical tension in the Middle East and fresh tech trade restrictions. Federal Reserve minutes may clarify borrowing costs while alternative trade corridors take shape.",
   "ikiDakika": [
     {
-      "konu": "Federal Reserve Minutes",
-      "metin": "The Federal Reserve plans to release its December meeting minutes on Wednesday. Central bank officials voted unanimously to raise the benchmark rate, and financial markets anticipate another increase in January. Higher rates make loans and business credit lines more expensive.",
-      "git": "front"
-    },
-    {
-      "konu": "British Retail Footfall",
-      "metin": "Shopper footfall across British retail destinations fell 11 percent on Boxing Day compared with last year. High street shopping saw the steepest decline at 15.5 percent due to heavy rain and tight household budgets. Lower spending abroad could dampen sales for American consumer brands.",
+      "konu": "US Rate Path",
+      "metin": "The Federal Reserve will release minutes from its December meeting on Wednesday. Policymakers raised rates as inflation stayed above 3%. Higher rates could raise borrowing costs for American consumers.",
       "git": "world"
     },
     {
-      "konu": "Argentine Inflation",
-      "metin": "President Javier Milei stated that consumer prices rose 1.5 percent in November, marking the smallest monthly increase of the year. Official data show Argentina remains in a technical recession as unemployment reached 8.3 percent.",
+      "konu": "Middle East Tension",
+      "metin": "Israel launched airstrikes in eastern Lebanon following the death of a Hezbollah commander. Regional instability could disrupt oil shipments and push energy prices higher.",
       "git": "world"
     },
     {
-      "konu": "AI Chip Export Controls",
-      "metin": "Stricter export curbs may raise procurement costs and disrupt supply chains for firms buying computing hardware.",
+      "konu": "Chip Export Restrictions",
+      "metin": "President Donald Trump plans to sign a bill restricting advanced computer chip sales to China. Beijing warned the move could cause global supply chain disruption.",
       "git": "tech"
     },
     {
-      "konu": "SK hynix Production",
-      "metin": "South Korea's SK hynix announced it has begun mass production of eight-layer HBM4E memory chips ahead of schedule. The product improves power efficiency by more than 20 percent compared to HBM4. Faster chips could lower operating expenses for companies running cloud workloads.",
+      "konu": "AI Payment Attacks",
+      "metin": "Hackers using artificial intelligence breached corporate settlement accounts at over 50 Chinese payment firms. Intruders altered code to perform unauthorized bank transfers.",
       "git": "tech"
     },
     {
-      "konu": "Military Moves Off Cuba",
-      "metin": "Naval ship USS Hershel Woody Williams was spotted roughly 7.5 miles off Cuba's Playa Covarrubias beach on Christmas Eve. Maritime shipping routes and regional air travel could face heightened security screenings or routing adjustments if naval operations broaden.",
+      "konu": "Overland Trade Route",
+      "metin": "Turkey and Iraq agreed to construct a 1,200-kilometer rail and highway corridor. The route aims to bypass sea chokepoints and link the Gulf to Europe.",
       "git": "file"
     },
     {
       "konu": "Ukrainian Energy Strikes",
-      "metin": "Russian missile and drone attacks struck energy infrastructure across Ukraine, cutting power in Kyiv and five regions. Authorities reported at least 10 people killed and 36 injured. Extensive damage to European energy networks could keep European demand for imported natural gas elevated.",
+      "metin": "Russian drone and missile attacks damaged Ukrainian energy facilities overnight. Power outages affected Kyiv and five regions, raising pressure on European energy supplies.",
+      "git": "world"
+    },
+    {
+      "konu": "Argentine Inflation",
+      "metin": "Consumer prices in Argentina rose 1.5% in November, marking the smallest monthly gain of the year. Slower inflation in South America could lower import costs for US firms.",
       "git": "world"
     }
   ],
   "manset": {
-    "ustBaslik": "Military Deployments",
-    "baslik": "Military movements off Cuba introduce friction into Caribbean transport corridors",
-    "spot": "Cruise passengers spotted the naval ship USS Hershel Woody Williams roughly 7.5 miles off Cuba's Playa Covarrubias beach on Christmas Eve.",
+    "ustBaslik": "MONETARY POLICY",
+    "baslik": "Federal Reserve Prepares Meeting Minutes Release Following December Rate Hike",
+    "spot": "Policymakers voted unanimously to raise the benchmark interest rate as inflation remains above 3% and employers cut jobs.",
     "ozet": [
-      "The expeditionary sea base functions to launch aircraft and stage troops near shore without a friendly land port.",
-      "Air Force aerial-refueling tankers landed at military installations in Florida on Friday and Saturday.",
-      "Insurance underwriters may reassess risk premiums for maritime freight traversing the Caribbean basin."
+      "The Federal Reserve will release minutes from its December policy meeting on Wednesday.",
+      "Employers cut 6,000 jobs in November while inflation remained above the central bank's target.",
+      "Higher benchmark interest rates could increase mortgage, credit card, and commercial loan costs."
     ]
   },
   "ikinciMansetler": [
     {
-      "ustBaslik": "Monetary Policy",
-      "baslik": "Federal Reserve Prepares to Release December Meeting Minutes",
-      "spot": "Central bank officials voted unanimously at that meeting to raise the benchmark rate, and financial markets anticipate another rate increase in January."
+      "ustBaslik": "GEOPOLITICS",
+      "baslik": "Israel Escalates Lebanon Strikes Following Death of Senior Hezbollah Leader",
+      "spot": "Lebanese President Joseph Aoun called the strikes a dangerous breach of sovereignty as tension threatens regional energy transit."
     },
     {
-      "ustBaslik": "Technology",
-      "baslik": "United States prepares tighter limits on artificial intelligence chip exports",
-      "spot": "Global trade in chips and gear that power artificial intelligence reached nearly $4.2 trillion last year."
+      "ustBaslik": "INFRASTRUCTURE",
+      "baslik": "Turkey and Iraq Agree on Rail Corridor to Bypass Sea Chokepoints",
+      "spot": "The 1,200-kilometer Development Road will link the Gulf to Europe using designated crude oil sales to fund construction."
     }
   ],
   "gununRakami": {
-    "rakam": "$4.2 trillion",
-    "metin": "Global trade in chips and gear that power artificial intelligence reached nearly $4.2 trillion last year.",
-    "git": "tech",
+    "rakam": "$26 billion",
+    "metin": "The value of a Damascus reconstruction contract won by a consortium from Qatar, Egypt, and Turkey.",
+    "git": "world",
     "kaynak": {
-      "ad": "CBS Technology",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+      "ad": "The National, UAE",
+      "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
     },
     "ikinciKaynak": {
-      "ad": "BBC Business",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      "ad": "Enab Baladi, Syria",
+      "url": "https://english.enabbaladi.net/archives/2026/12/damascus-gate-26-billion-proposal-to-rebuild-jobar-and-qaboun/"
     }
   },
   "piyasalar": [
@@ -87,7 +87,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/SP500"
       },
-      "neden": "Wednesday, 23 December. A rising benchmark index affects broad stock portfolios and retirement assets held by American households."
+      "neden": "Wednesday, 23 December. Higher equity market levels support the value of retirement savings and investment portfolios for American families."
     },
     {
       "ad": "Nasdaq",
@@ -99,7 +99,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
-      "neden": "Thursday, 24 December. Gains across technology shares influence investment balances and valuations for software and hardware companies."
+      "neden": "Thursday, 24 December. Gains in technology equities elevate valuations for growth-focused investment funds held by household investors."
     },
     {
       "ad": "Nikkei 225, Japan",
@@ -111,7 +111,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/NIKKEI225"
       },
-      "neden": "Friday, 25 December. A softer Japanese market dampens foreign equity returns in diversified portfolios and signals caution across Asian export manufacturing."
+      "neden": "Friday, 25 December. Lower Japanese share prices reduce asset values for American investors holding international equity funds in their savings."
     },
     {
       "ad": "Brent crude, per barrel",
@@ -123,7 +123,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       },
-      "neden": "Tuesday, 22 December. Elevated crude costs can quickly lift prices at the gas pump, raising weekly driving expenses for commuters and delivery fleets."
+      "neden": "Tuesday, 22 December. Increases in crude oil prices raise refining expenses, which can lead to higher gasoline prices at retail stations."
     },
     {
       "ad": "Gold, per ounce",
@@ -139,12 +139,12 @@
         "ad": "CoinGecko (PAX Gold, one token per ounce)",
         "url": "https://www.coingecko.com/en/coins/pax-gold"
       },
-      "neden": "Expectations of additional Federal Reserve interest rate hikes and a firm dollar have weighed on demand for non-yielding bullion."
+      "neden": "Persistent U.S. inflation and expectations of another Federal Reserve interest rate hike have limited the appeal of non-yielding gold."
     },
     {
       "ad": "Bitcoin",
-      "deger": "$49,735",
-      "degisim": "0.96%",
+      "deger": "$50,037",
+      "degisim": "1.6%",
       "yon": "up",
       "anahtar": "btc",
       "kaynak": {
@@ -155,12 +155,12 @@
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/bitcoin"
       },
-      "neden": "Price movements in premier digital assets influence available liquidity for crypto investors and determine capital reserves at fintech platforms."
+      "neden": "Rising digital currency prices increase the total dollar value of cryptocurrency holdings in investor portfolios."
     },
     {
       "ad": "Ethereum",
-      "deger": "$1,593",
-      "degisim": "1.3%",
+      "deger": "$1,598",
+      "degisim": "1.6%",
       "yon": "up",
       "anahtar": "eth",
       "kaynak": {
@@ -171,7 +171,7 @@
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/ethereum"
       },
-      "neden": "Shifts in network token valuations alter transaction costs and funding conditions for decentralized finance applications and software startups."
+      "neden": "Price gains in major tokens expand digital asset valuations for individual cryptocurrency holders."
     },
     {
       "ad": "US 10-year yield",
@@ -183,7 +183,7 @@
         "ad": "US Department of the Treasury",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
       },
-      "neden": "Thursday, 24 December. Higher long-term Treasury yields increase thirty-year fixed mortgage rates, making home purchases and commercial refinancing more expensive."
+      "neden": "Thursday, 24 December. Higher benchmark Treasury yields push up long-term borrowing costs, raising interest rates for new residential home mortgages."
     },
     {
       "ad": "Euro in dollars",
@@ -195,7 +195,7 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 24 December. A firmer euro makes trips to Europe and imports of European specialty equipment slightly more expensive for dollar holders."
+      "neden": "Thursday, 24 December. A slightly stronger euro increases travel costs in Europe for American tourists while making US export products more competitive."
     },
     {
       "ad": "Dollar in yen",
@@ -207,7 +207,7 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 24 December. A stronger dollar relative to the yen reduces the landed cost of Japanese automobiles and imported consumer electronics for American buyers."
+      "neden": "Thursday, 24 December. A stronger dollar against the yen increases purchasing power for Americans travelling to Japan and lowers the cost of Japanese imported goods."
     },
     {
       "ad": "Dollar in rupees",
@@ -219,146 +219,162 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 24 December. A rising dollar increases the buying power of American businesses contracting software development and call center services in India."
+      "neden": "Thursday, 24 December. A higher dollar relative to the Indian rupee reduces the dollar cost of products imported from India and lowers travel costs."
     }
   ],
   "faiz": [
     {
       "kurum": "US Federal Reserve",
       "mevcut": "4.00–4.25%",
-      "beklenti": "The Federal Reserve raised its target range by a quarter point to 4.00%–4.25% in December, with markets pricing high odds of another increase in January."
+      "beklenti": "The Federal Reserve raised its rate to 4.00–4.25% in December and signaled possible further hikes ahead. Higher rates raise borrowing costs on credit cards and mortgages to cool inflation."
     },
     {
       "kurum": "European Central Bank",
       "mevcut": "2.75%",
-      "beklenti": "The benchmark rate keeps borrowing costs moderate across the eurozone, maintaining low financing expenses for businesses while limiting deposit returns."
+      "beklenti": "The European Central Bank maintains its benchmark rate at 2.75%. This setting keeps financing costs steady for European businesses while inflation moves toward target levels."
     },
     {
       "kurum": "Bank of England",
       "mevcut": "4.00%",
-      "beklenti": "The Bank of England held its benchmark rate at 4.00% in December after an earlier hike, with policymakers scheduled to meet again on February 4, 2027."
+      "beklenti": "The Bank of England kept its Bank Rate at 4.00% in December. This decision maintains elevated borrowing costs for UK loans while providing steady returns for depositors."
     },
     {
       "kurum": "Bank of Canada",
       "mevcut": "2.75%",
-      "beklenti": "The policy rate provides stable borrowing costs for Canadian mortgages while setting modest yields on commercial bank deposits."
+      "beklenti": "The Bank of Canada holds its policy rate at 2.75%. Stable Canadian interest rates provide predictable credit conditions for cross-border North American commerce."
     }
   ],
   "beklentiler": [
     {
-      "konu": "Gold",
+      "konu": "Gold Price",
       "yon": "yukari",
       "vade": "2027",
-      "ozet": "Gold prices are expected to average $4,200 an ounce in 2027.",
-      "neden": "A weaker dollar and an eventual reversal in U.S. monetary policy could support a precious metals recovery.",
-      "kimDiyor": "ING, in December 2026",
+      "ozet": "ING projects gold to average $4,200 an ounce in 2027 as monetary policy shifts.",
+      "neden": "A weaker dollar and an eventual reversal in U.S. monetary policy are expected to support recovery.",
+      "kimDiyor": "ING (in Hurriyet Daily News, Dec 24, 2026)",
       "kaynak": {
         "ad": "Hurriyet Daily News Economy",
         "url": "https://www.hurriyetdailynews.com/analysts-see-2027-rebound-as-gold-heads-for-worst-year-since-2013-231033"
       }
     },
     {
-      "konu": "US Interest Rates",
+      "konu": "Euro Area Economic Growth",
       "yon": "yukari",
-      "vade": "2027",
-      "ozet": "The Federal Reserve is projected to deliver at least two interest rate increases in 2027.",
-      "neden": "Persistent inflation, robust consumer demand, and rapid artificial intelligence investments keep price pressures elevated.",
-      "kimDiyor": "Fitch Ratings, in December 2026",
-      "kaynak": {
-        "ad": "Anadolu Agency Economy",
-        "url": "https://www.aa.com.tr/en/economy/persistent-inflation-keeps-fed-on-track-for-further-rate-hikes-in-2027/4171606"
-      }
-    },
-    {
-      "konu": "Eurozone Economic Growth",
-      "yon": "yatay",
       "vade": "2027-2029",
-      "ozet": "Real gross domestic product in the euro area is projected to grow by 1.4% each year.",
-      "neden": "Artificial intelligence investments and government spending on defense and infrastructure are expected to offset energy shocks and tighter financing.",
-      "kimDiyor": "European Central Bank, on 17 December 2026",
+      "ozet": "Euro area real GDP is projected to grow by 1.4% each year over 2027-2029.",
+      "neden": "AI investment and government spending on defence and infrastructure will support growth.",
+      "kimDiyor": "Eurosystem and ECB staff (December 2026)",
       "kaynak": {
         "ad": "European Central Bank",
         "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
       }
     },
     {
-      "konu": "China Economic Growth",
-      "yon": "asagi",
-      "vade": "2027",
-      "ozet": "Economic growth in China is forecast to slow to 4.3% in 2027 from an anticipated 4.5%.",
-      "neden": "Slower export growth and ongoing weakness in the real estate sector continue to restrain economic activity.",
-      "kimDiyor": "World Bank, in December 2026",
+      "konu": "US Interest Rates",
+      "yon": "yukari",
+      "vade": "January 2027",
+      "ozet": "Wall Street expects the Federal Reserve to raise its benchmark rate again in January.",
+      "neden": "Inflation remains stubbornly above the central bank's 2% target rate.",
+      "kimDiyor": "Wall Street financial analysts (December 2026)",
       "kaynak": {
-        "ad": "Fortune",
-        "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/"
+        "ad": "ABC News Business",
+        "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
       }
     },
     {
-      "konu": "Argentina Inflation",
+      "konu": "UK Retail Spending",
       "yon": "asagi",
+      "vade": "2026",
+      "ozet": "Barclays projects UK Boxing Day retail spending to drop from £3.6 billion to about £3 billion.",
+      "neden": "Tighter household budgets and rising energy bills force consumers to limit spending.",
+      "kimDiyor": "Barclays research survey (December 2026)",
+      "kaynak": {
+        "ad": "The Independent Business",
+        "url": "https://www.independent.co.uk/news/business/oxford-street-barclays-press-association-b3108693.html"
+      }
+    },
+    {
+      "konu": "Argentina Economic Growth",
+      "yon": "yukari",
       "vade": "2027",
-      "ozet": "Annual inflation in Argentina is projected to fall to 23.2% in 2027.",
-      "neden": "Drastic fiscal austerity measures and tight budgetary controls continue to cool consumer price increases.",
-      "kimDiyor": "Analysts surveyed by the Central Bank of Argentina, in December 2026",
+      "ozet": "The Argentine budget approved by Congress forecasts GDP growth of 4% in 2027.",
+      "neden": "Falling inflation and economic recovery following drastic fiscal austerity.",
+      "kimDiyor": "Argentine Congress budget (December 2026)",
       "kaynak": {
         "ad": "Buenos Aires Times",
         "url": "https://batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml"
       }
     },
     {
-      "konu": "Syria Reconstruction Cost",
-      "yon": "yukari",
-      "vade": "Long-term",
-      "ozet": "Total rebuilding costs for Syria are estimated at about $216 billion.",
-      "neden": "Nearly 14 years of civil war caused extensive destruction to housing, public facilities, and commercial infrastructure.",
-      "kimDiyor": "World Bank, in 2025",
+      "konu": "Argentina Inflation Rate",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Central Bank survey analysts forecast Argentina's annual inflation rate to slow to 23.2% in 2027.",
+      "neden": "Continued implementation of fiscal austerity measures and currency stabilization policies.",
+      "kimDiyor": "Central Bank of Argentina survey analysts (December 2026)",
       "kaynak": {
-        "ad": "The National, UAE",
-        "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
+        "ad": "Buenos Aires Times",
+        "url": "https://batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml"
       }
     }
   ],
   "dosya": {
     "ustBaslik": "One story, start to finish",
-    "baslik": "Military movements off Cuba and the risks for regional commerce",
+    "baslik": "Turkey and Iraq agree on rail corridor to bypass sea chokepoints",
     "paragraflar": [
-      "Tensions between Washington and Havana escalated sharply over the holiday weekend. Cruise passengers spotted the naval ship USS Hershel 'Woody' Williams roughly 7.5 miles off Cuba's Playa Covarrubias beach on Christmas Eve. The vessel functions as an expeditionary sea base designed to launch aircraft and stage troops near shore without a friendly land port. More than a dozen Air Force aerial-refueling tankers also landed at military installations in Florida on Friday and Saturday.",
-      "The military deployments follow a sustained economic squeeze on the communist-run island nation. In January, Washington cut off Venezuelan oil shipments to Cuba after American forces captured Venezuelan President Nicolás Maduro. That energy disruption triggered rolling blackouts across Cuba and aggravated severe shortages of food and medicine. On Saturday, the Dominican Republic announced it seized 70,000 gallons of diesel headed to Cuba with assistance from American inspectors.",
-      "Political rhetoric has grown increasingly pointed in Washington. United Nations Ambassador Mike Waltz posted a video stating that Cuba's regime is shaky and diplomatically isolated. President Donald Trump told reporters he would review options and make a decision over the coming weeks, while noting that Cuba lacks the oil resources that Venezuela possessed. Cuban President Miguel Díaz-Canel said his nation will not surrender in the face of what he called the latent danger of aggression.",
-      "The geopolitical standoff introduces friction into Caribbean transport corridors. Maritime shipping routes and regional air travel could face heightened security screenings or routing adjustments if naval operations broaden. American lawmakers have also raised legal objections. Representative Gregory Meeks said Democrats plan to introduce legislation to block funding for unauthorized military action, while Senator Bill Cassidy noted Congress should approve any preemptive strike absent an imminent threat.",
-      "For American business owners, heightened military posturing near major southern sea lanes can influence logistics planning. While direct trade with Cuba remains heavily restricted, insurance underwriters may reassess risk premiums for maritime freight traversing the Caribbean basin. Any sustained confrontation could lead to higher transport costs on regional supply links, making contingency shipping routes prudent to consider."
+      "Turkey and Iraq have agreed on terms to fund and construct the Development Road. The initiative plans a 1,200-kilometer railway and highway corridor. It will run from Iraq's Grand Faw Port on the Gulf to the Turkish border at Ovakoy. From there, freight will connect into European transport networks. Turkish Transport Minister Abdulkadir Uraloglu announced the memorandum following talks with Iraqi officials.",
+      "The financing framework relies entirely on energy sales. Iraq will deposit revenue from designated crude oil sales into dedicated accounts at a Turkish state-owned bank. These funds will pay contractors directly. Uraloglu stated this structure allows Iraq to construct critical infrastructure without taking on fresh sovereign debt or interest expenses. Turkish contractors or joint ventures led by them are slated to handle the railway construction.",
+      "Middle Eastern maritime routes face persistent security risks. Conflicts around the Red Sea and the Strait of Hormuz have delayed container traffic and raised insurance rates. Academic expert Arzu Al noted that shipment delays force manufacturers worldwide to hold larger buffer inventories. That stockpiling ties up company working capital in warehouses. The overland corridor offers an alternate path between the Gulf and European markets.",
+      "The commercial stakes are substantial for regional trade. Uraloglu estimated the project could contribute $61.5 billion to the Turkish economy over ten years. He said it could support an average of 71,000 direct and indirect jobs each year. Turkey also aims to produce the trains that run along the corridor. Both countries plan to begin preliminary construction work in January or February 2027.",
+      "Significant formal hurdles remain before construction starts. Turkish President Recep Tayyip Erdogan and Iraqi Prime Minister Ali al-Zaidi must sign the final pact during a planned visit to Iraq early next year. The agreement will also need approval from parliaments in both Baghdad and Ankara. Security along the route and customs coordination will determine whether the corridor delivers predictable transit times."
     ],
     "kutular": [
       {
-        "baslik": "What is an expeditionary sea base?",
-        "metin": "An expeditionary sea base is a specialized naval vessel that acts as a mobile staging platform. It can launch aircraft, support small boat operations, and hold troops and military equipment near foreign shores without requiring access to a local land base or harbor."
+        "baslik": "What is the Development Road?",
+        "metin": "It is a planned 1,200-kilometer road and rail route. It connects the Persian Gulf to Europe through Iraq and Turkey. The corridor aims to bypass vulnerable sea lanes."
       }
     ]
   },
   "gundem": [
     {
-      "bolge": "North America",
-      "harita": "US",
-      "etiket": "Monetary Policy",
-      "baslik": "Federal Reserve Prepares to Release December Meeting Minutes",
-      "metin": "The Federal Reserve plans to release the minutes from its December meeting on Wednesday. Central bank officials voted unanimously at that meeting to raise the benchmark rate. Financial markets anticipate another rate increase in January.",
-      "etki": "Higher interest rates make consumer loans, mortgages and business credit lines more expensive. If borrowing costs rise further, company spending and household demand could soften.",
+      "bolge": "Middle East",
+      "harita": "LB",
+      "etiket": "Geopolitics",
+      "baslik": "Israel Escalates Lebanon Strikes Following Death of Senior Hezbollah Leader",
+      "metin": "Israel launched airstrikes in eastern Lebanon's Bekaa region on Sunday. The strikes followed the killing of Hezbollah military commander Mohammad Ali Sharaf near Beirut. Lebanese President Joseph Aoun called the attacks a dangerous escalation and sovereignty breach. Israeli Defense Minister Avigdor Lieberman said Israel would act on all fronts to stop threats.",
+      "etki": "Heightened conflict in the Middle East could disrupt regional oil transport. If shipping lanes face risk, crude prices may rise. Higher energy costs could increase gas prices for American drivers.",
       "kaynak": {
-        "ad": "US Federal Reserve",
-        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        "ad": "Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/"
       },
       "ikinciKaynak": {
-        "ad": "ABC News Business",
-        "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
+        "ad": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "UA",
+      "etiket": "Energy",
+      "baslik": "Russian Strikes Hit Ukrainian Energy Facilities and Leave Multiple Oblasts Without Power",
+      "metin": "Russian forces launched missile and drone attacks targeting Ukraine's energy network overnight. The strikes left residents in Kyiv and five regions without electricity. Ukrainian President Volodymyr Zelenskyy reported deaths and injuries across the country. He urged international partners to strengthen Ukraine's air defenses.",
+      "etki": "Damage to European energy facilities could tighten global fuel supplies. Higher wholesale energy costs may increase heating bills for American households.",
+      "kaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378"
+      },
+      "ikinciKaynak": {
+        "ad": "The Kyiv Independent",
+        "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
       }
     },
     {
       "bolge": "Latin America",
       "harita": "AR",
       "etiket": "Inflation",
-      "baslik": "Argentine President Predicts Gradual End to High Inflation",
-      "metin": "President Javier Milei stated that inflation is falling and nearing an inevitable end. Consumer prices rose 1.5% in November, marking the smallest monthly increase of the year. Official data show Argentina remains in a technical recession as unemployment reached 8.3%.",
-      "etki": "Shifts in South American economic stability may affect overseas demand for American farm machinery and manufactured goods. A recovering regional market could also reduce volatility in emerging market mutual funds.",
+      "baslik": "Argentine President Milei Predicts End of Inflation Following Austerity Measures",
+      "metin": "Argentine President Javier Milei declared that inflation is nearing its end in a Christmas message. Consumer prices rose 1.5% in November, marking the smallest monthly increase of the year. However, cumulative inflation reached 28.3% through November, exceeding earlier official targets.",
+      "etki": "Falling inflation in South America could stabilize regional trade markets. Stable exchange rates may lower import costs for US businesses buying South American goods.",
       "kaynak": {
         "ad": "Buenos Aires Times",
         "url": "https://batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml"
@@ -369,109 +385,93 @@
       }
     },
     {
-      "bolge": "Europe",
-      "harita": "GB",
-      "etiket": "Retail",
-      "baslik": "British Boxing Day Retail Footfall Drops 11% Amid Stormy Weather",
-      "metin": "Shopper footfall across British retail destinations fell 11% on Boxing Day compared with last year. High street shopping saw the steepest decline at 15.5%, while retail parks fell 10.8%. Heavy rain and tight household budgets kept many shoppers at home.",
-      "etki": "Lower spending in Britain could dampen sales for American retailers and consumer brands with overseas stores. Softer retail demand abroad may also weigh on corporate earnings in multinational equity funds.",
+      "bolge": "Asia",
+      "harita": "IN",
+      "etiket": "Weather",
+      "baslik": "Record Snowfall and Avalanches Cause Deaths and Disrupt Transport in Kashmir",
+      "metin": "Heavy snowfall and avalanches struck Kashmir, causing deaths and widespread disruption. All flights at Srinagar International Airport were cancelled as snow accumulated on runways. Landslides also closed the main national highway, leaving many travellers stranded.",
+      "etki": "Severe winter weather can interrupt Asian transit routes and supply chains. Temporary logistics delays may cause slight price increases for imported retail goods in North America.",
       "kaynak": {
-        "ad": "The Independent Business",
-        "url": "https://www.independent.co.uk/news/business/oxford-street-barclays-press-association-b3108693.html"
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/asia-pacific/avalanche-and-landslides-kills-ten-in-kashmir-amid-heavy-snowfall/4172430"
       },
       "ikinciKaynak": {
-        "ad": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+        "ad": "Mint",
+        "url": "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html"
       }
     },
     {
       "bolge": "Africa",
       "harita": "NG",
-      "etiket": "Aid Crisis",
-      "baslik": "Deadly Crowd Crushes at Nigerian Holiday Distributions Claim Dozens",
-      "metin": "Crushes at charity and food giveaway gatherings killed at least 39 people over two days in Nigeria. At least 21 people died on Saturday at the Bauchi state government house while waiting for food and gifts. Another 19 people died on Friday in Calabar amid rising food prices.",
-      "etki": "Humanitarian strain and acute food shortages in major African economies could increase pressure on international aid budgets. Instability in key commodity-exporting regions may also create sudden swings in shipping and energy markets.",
+      "etiket": "Economy",
+      "baslik": "Crowd Crushes During Nigerian Holiday Food Distributions Highlight Growing Economic Strain",
+      "metin": "Crowd crush incidents at holiday gift distributions in Nigeria killed at least 39 people. Tragedies occurred in Bauchi State and Calabar during Christmas events. Human rights groups linked the deaths to severe poverty and rising food costs.",
+      "etki": "Food shortages and price spikes in developing markets reflect wider agricultural pressure. Global supply disruptions could keep grocery costs elevated for American shoppers.",
       "kaynak": {
-        "ad": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
-      },
-      "ikinciKaynak": {
         "ad": "BBC Africa",
         "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-      }
-    },
-    {
-      "bolge": "Asia",
-      "harita": "BD",
-      "etiket": "Diplomacy",
-      "baslik": "Bangladesh Warns Ousted Prime Minister Faces Arrest on Arrival",
-      "metin": "Dhaka officials warned that ousted Prime Minister Sheikh Hasina faces immediate arrest if she returns from India on Monday. The government notified Indian authorities that she may only return through formal extradition. Security forces reinforced border checkpoints to prevent unauthorized crossings.",
-      "etki": "Political disruption in South Asia could disrupt textile supply chains that supply American clothing retailers. Slower port operations in the region may lift freight costs and lengthen product delivery schedules.",
-      "kaynak": {
+      },
+      "ikinciKaynak": {
         "ad": "Punch Business, Nigeria",
-        "url": "https://punchng.com/bangladesh-prosecutor-vows-to-arrest-ex-pm-hasina-on-return-from-exile/?utm_source=rss.punchng.com&utm_medium=web"
-      },
-      "ikinciKaynak": {
-        "ad": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/en/asia-pacific/bangladesh-tells-india-hasina-can-return-only-through-extradition-report/4172289"
-      }
-    },
-    {
-      "bolge": "Middle East",
-      "harita": "LB",
-      "etiket": "Aviation",
-      "baslik": "Flights Resume at Beirut Airport After Protesters Clear Roadblocks",
-      "metin": "Lebanese aviation authorities resumed flights at Beirut airport on Sunday after access roads were cleared. Demonstrators had dumped debris and set tires on fire, preventing airport staff and passengers from reaching terminals. Protests were paused to allow supporters to attend a commander's funeral following an Israeli airstrike.",
-      "etki": "Prolonged unrest in the Middle East could lift regional aviation insurance and disrupt flight corridors. Greater conflict risks may also drive crude oil prices higher, which could increase retail gasoline bills for American households.",
-      "kaynak": {
-        "ad": "BBC Middle East",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-      },
-      "ikinciKaynak": {
-        "ad": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286"
+        "url": "https://punchng.com/stampede-warning-signs-what-to-watch-for-how-to-stay-safe/?utm_source=rss.punchng.com&utm_medium=web"
       }
     },
     {
       "bolge": "Latin America",
-      "harita": "PY",
-      "etiket": "Natural Disaster",
-      "baslik": "Paraguay Declares Climate Emergency as El Nino Floods Displace Thousands",
-      "metin": "Paraguayan authorities declared a 120-day nationwide climate catastrophe after severe storms and flooding. More than 50,000 people have been evacuated since early December. Brazil dispatched a specialized humanitarian team of 38 military firefighters with boats and drones to assist.",
-      "etki": "Damaged transport routes and flooded fields in South American farming regions could interrupt grain transport. Shifting global crop supplies may affect commodity prices paid by American food producers and feedlots.",
+      "harita": "CU",
+      "etiket": "Defense",
+      "baslik": "US Warship Sighted Near Cuba as Washington Considers Options in the Caribbean",
+      "metin": "A US Navy warship was sighted off the coast of Cuba on Christmas Eve. Washington is evaluating military options regarding the island's political leadership. Cuban President Miguel Díaz-Canel stated his country would not surrender to aggression.",
+      "etki": "Military tension in the Caribbean could raise security costs for maritime freight. Higher shipping expenses may lead to increased prices for imported consumer goods.",
       "kaynak": {
-        "ad": "MercoPress",
-        "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        "ad": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
       },
       "ikinciKaynak": {
-        "ad": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/en/turkiye/turkiye-extends-condolences-to-paraguay-over-deadly-floods/4172284"
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
       }
     },
     {
-      "bolge": "Europe",
-      "harita": "UA",
-      "etiket": "Energy",
-      "baslik": "Russian Strikes Damage Ukrainian Power Stations and Disrupt Electricity",
-      "metin": "Russian missile and drone attacks struck energy infrastructure across Ukraine, cutting power in Kyiv and five regions. Authorities reported at least 10 people killed and 36 injured over the past day. Heavy strikes damaged utility lines and residential buildings during freezing winter weather.",
-      "etki": "Extensive damage to European energy networks could keep European demand for imported natural gas elevated. Higher export demand could support domestic natural gas prices and raise winter heating bills for American homeowners.",
+      "bolge": "Middle East",
+      "harita": "SY",
+      "etiket": "Real Estate",
+      "baslik": "Regional Consortium Wins $26 Billion Contract to Rebuild Damascus Gateway Project",
+      "metin": "A consortium from Qatar, Egypt, and Turkey agreed to build the $26 billion Damascus Gateway project. The 10-year development will construct housing, commercial properties, and public facilities. The site will require up to 300,000 workers by its second year.",
+      "etki": "Large international construction projects consume substantial global building supplies. High demand for steel and raw materials could raise commercial construction costs in the United States.",
       "kaynak": {
-        "ad": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-4-killed-12-injured-in-russian-strikes-on-ukraine/4172378"
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
       },
       "ikinciKaynak": {
-        "ad": "The Kyiv Independent",
-        "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+        "ad": "Enab Baladi, Syria",
+        "url": "https://english.enabbaladi.net/archives/2026/12/damascus-gate-26-billion-proposal-to-rebuild-jobar-and-qaboun/"
+      }
+    },
+    {
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Monetary Policy",
+      "baslik": "Federal Reserve Prepares Meeting Minutes Release Following December Interest Rate Hike",
+      "metin": "The Federal Reserve will release minutes from its December meeting on Wednesday. Policymakers voted unanimously to raise the benchmark interest rate. Stubborn inflation above 3% continues while employers cut 6,000 jobs in November.",
+      "etki": "Higher Federal Reserve interest rates make borrowing more expensive. American families may face higher mortgage rates, credit card costs, and commercial loan rates.",
+      "kaynak": {
+        "ad": "ABC News Business",
+        "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
+      },
+      "ikinciKaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060"
       }
     }
   ],
   "teknoloji": [
     {
       "bolge": "North America",
-      "etiket": "AI",
-      "baslik": "United States prepares tighter limits on artificial intelligence chip exports",
-      "metin": "President Donald Trump stated that he plans to sign a bill passed by Congress to tighten export controls on advanced computer chips. The legislation introduces stricter licensing rules, tracking mandates, and curbs on chipmaking equipment. China's Commerce Ministry warned that the measure would cause disruption in international supply chains and pledged countermeasures. Global trade in chips and gear that power artificial intelligence reached nearly $4.2 trillion last year.",
-      "neden": "Stricter export curbs may disrupt hardware supply chains and raise procurement costs for American firms buying advanced computing hardware.",
+      "etiket": "AI Chips",
+      "baslik": "President Trump prepares to sign export bill curbing chip sales to China",
+      "metin": "President Donald Trump said he will sign a bill passed by Congress to restrict advanced computer chip exports to China. China's Commerce Ministry warned the measure will cause massive disruption and chaos in global supply chains. Beijing stated it would take resolute countermeasures to defend its interests. Trump told the Wall Street Journal that the legislation would likely trigger a large-scale trade war.",
+      "neden": "New trade friction could disrupt tech hardware deliveries and lift electronics costs for American firms.",
       "kaynak": {
         "ad": "CBS Technology",
         "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
@@ -483,10 +483,10 @@
     },
     {
       "bolge": "Asia",
-      "etiket": "AI",
-      "baslik": "SK hynix starts early production of next-generation memory chips",
-      "metin": "South Korea's SK hynix announced it has begun mass production of eight-layer HBM4E memory chips ahead of schedule. The company stated the move responds to customer demand for 32-gigabyte units that balance memory capacity, bandwidth, and power efficiency. The chipmaker said the product improves power efficiency by more than 20 percent compared to HBM4. Analyst M.S. Song at Omdia stated the production appears aimed at supplying commercial samples to customers rather than large-volume shipments.",
-      "neden": "Faster and more power-efficient memory chips could lower operating expenses for companies running data-heavy software and cloud workloads.",
+      "etiket": "AI Hardware",
+      "baslik": "SK Hynix starts mass production of eight-layer HBM4E memory chips",
+      "metin": "South Korea's SK Hynix announced the start of mass production for eight-layer HBM4E memory chips for artificial intelligence accelerators. The supplier said the new chips improve power efficiency by more than 20% over prior models. Omdia analyst M.S. Song noted the early production appears aimed at commercial validation samples for customers rather than large shipments.",
+      "neden": "Greater power efficiency in AI hardware can eventually slow rising hosting and compute bills for business software.",
       "kaynak": {
         "ad": "The Korea Times Business",
         "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e?utm_source=rss"
@@ -498,10 +498,10 @@
     },
     {
       "bolge": "Asia",
-      "etiket": "AI",
-      "baslik": "Hackers use artificial intelligence tools to breach Chinese payment networks",
-      "metin": "Hackers breached settlement accounts at more than 50 third-party payment providers in China, according to financial news outlet Caixin. The attackers used artificial intelligence tools to alter corporate code and send unauthorized transfer orders to banks. At least one company lost millions of yuan in the incident. Chinese financial regulators warned institutions on Friday to bolster their cybersecurity defenses.",
-      "neden": "Automated cyber intrusions into payment pipelines show the need for business owners to audit software links connecting corporate accounts to commercial banks.",
+      "etiket": "AI Security",
+      "baslik": "AI-assisted cyberattacks compromise over 50 Chinese payment providers",
+      "metin": "Hackers using artificial intelligence breached corporate settlement accounts at more than 50 third-party payment firms in China, Caixin reported. The intruders altered internal software code to issue unauthorized bank transfers, causing millions of yuan in losses at one firm. Chinese financial regulators directed payment institutions to tighten digital safeguards.",
+      "neden": "Automated attacks can bypass standard payment filters, making secondary confirmation on large company transfers essential.",
       "kaynak": {
         "ad": "Channel NewsAsia Business",
         "url": "https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096"
@@ -513,25 +513,25 @@
     },
     {
       "bolge": "Europe",
-      "etiket": "AI",
-      "baslik": "Swiss private bank outlines potential market shocks for 2027",
-      "metin": "Swiss private bank Syz Group published its annual list of surprise scenarios that could disrupt financial markets in 2027. The list includes an artificial intelligence cyberattack that takes a major central bank's payment network offline for a full business day. The bank also imagined mainstream adoption of oral GLP-1 weight-loss drugs reducing demand for packaged foods and sugary drinks. Chief Investment Officer Charles-Henry Monchau emphasized that these scenarios are hypothetical possibilities rather than firm forecasts.",
-      "neden": "Stress-testing payment channels and supplier dependencies protects cash flow if critical financial infrastructure faces sudden operational delays.",
+      "etiket": "AI & Banking",
+      "baslik": "Swiss bank Syz Group outlines potential 2027 market shocks",
+      "metin": "Swiss private bank Syz Group released ten hypothetical market scenarios for 2027. Its top medium-probability scenario models an AI-driven cyberattack shutting down a major central bank payment system for a full business day. Chief investment officer Charles-Henry Monchau said the disruption would force emergency cash injections into the financial system.",
+      "neden": "Severe central payment outages could temporarily delay payroll batches and halt merchant settlement processing.",
       "kaynak": {
-        "ad": "Mint",
-        "url": "https://www.livemint.com/news/world/india-topping-stock-markets-ubs-moving-to-miami-10-swiss-bank-predictions-that-could-shake-global-markets-in-2027-11798366028259.html"
-      },
-      "ikinciKaynak": {
         "ad": "CNBC Top News",
         "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      },
+      "ikinciKaynak": {
+        "ad": "Mint",
+        "url": "https://www.livemint.com/news/world/india-topping-stock-markets-ubs-moving-to-miami-10-swiss-bank-predictions-that-could-shake-global-markets-in-2027-11798366028259.html"
       }
     },
     {
       "bolge": "North America",
       "etiket": "Cybersecurity",
-      "baslik": "Coinbase patches platform bug after corporate cash theft",
-      "metin": "Cryptocurrency exchange Coinbase reported that intruders exploited a software flaw to take what it called a small amount of corporate cash. Chief Security Officer Jeff Lunglhofer stated that customer funds were not affected and the platform vulnerability has been patched. The company confirmed the intrusion following an unverified social media post claiming that around US$80 million was withdrawn. Coinbase stated it is pursuing those responsible and working to recover the funds.",
-      "neden": "Even established digital platforms can suffer software flaws, making dual-custody authorization essential for corporate treasury balances.",
+      "baslik": "Coinbase reports corporate cash theft following software bug exploit",
+      "metin": "Coinbase said hackers exploited a platform bug to steal an undisclosed amount of corporate cash. The cryptocurrency exchange stated customer funds were unaffected and the underlying flaw has been repaired. Chief security officer Jeff Lunglhofer stated the company is working to recover the stolen assets.",
+      "neden": "Platform bugs at financial vendors can create settlement friction and require extra accounting verification for business balances.",
       "kaynak": {
         "ad": "Straits Times Business",
         "url": "https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash"
@@ -543,13 +543,13 @@
     },
     {
       "bolge": "Oceania",
-      "etiket": "Cybersecurity",
-      "baslik": "Electrolux warns 18,000 customers of payment data theft in Australia",
-      "metin": "Swedish appliance manufacturer Electrolux Group said around 18,000 customers may be affected by a cyber incident on five Australian online storefronts. The company stated an unauthorized script placed through a third-party supplier collected buyer information between September 1 and December 25. Compromised records may include names, addresses, phone numbers, and credit card numbers. Electrolux removed the script on Saturday and advised customers to review bank statements for unauthorized charges.",
-      "neden": "Third-party digital checkout tools can expose customer payment details, creating direct reputational and operational liabilities for merchant operations.",
+      "etiket": "Data Breach",
+      "baslik": "Electrolux reports cyberattack affecting 18,000 customers in Australia",
+      "metin": "Swedish appliance maker Electrolux Group said about 18,000 customers in Australia may have had payment card data stolen. A malicious script placed through a third-party supplier collected buyer information between September and late December. The company stated the malicious code has been removed and customer notifications have begun.",
+      "neden": "Supplier data leaks can expose corporate purchasing cards to fraudulent charges and disputed invoices.",
       "kaynak": {
-        "ad": "Channel NewsAsia Business",
-        "url": "https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151"
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/tech/some-18k-customers-impacted-in-electrolux-cyberattack-in-australia"
       },
       "ikinciKaynak": {
         "ad": "ABC Australia Business",
@@ -562,26 +562,26 @@
     "id": "what-inflation-does-to-cash",
     "seviye": 1,
     "baslik": "What inflation does to cash",
-    "ozet": "Inflation quietly reduces the purchasing power of money over time, meaning cash left idle buys fewer goods and services each year. Understanding this erosion helps protect long-term savings and purchasing power.",
+    "ozet": "Cash feels safe because its nominal face value does not drop, but rising prices steadily erode what those dollars can buy.",
     "paragraflar": [
-      "Inflation is the general rise in prices across an economy over time. When prices go up, each unit of currency buys a smaller percentage of a good or service. Cash held in a drawer or a zero-interest account loses real value steadily.",
-      "Money is a store of value only if its purchasing power remains stable. Persistent inflation means that yesterday's savings face diminished buying capacity tomorrow. For business owners and households alike, this dynamic makes keeping all reserves in uninvested cash costly.",
-      "Taxes and local pension rules differ by country, so always check the local rule when it matters for your planning."
+      "Cash gives a feeling of safety. A hundred-dollar bill remains a hundred-dollar bill next year. The number printed on the paper does not change. That visual stability is comforting during uncertain economic times.",
+      "The danger to cash is quiet. It comes from rising prices for everyday goods and services. When prices rise across an economy, each dollar buys a little bit less. Your cash balance sits still while the cost of living moves ahead of it.",
+      "Over many years, this loss of purchasing power can quietly erode your wealth. Cash in a drawer loses ground every single day. Tax and pension rules differ by country. Check your local rules when planning long-term retirement savings."
     ],
     "ornek": {
       "baslik": "An example",
-      "metin": "Say you hold 4,200 dollars in cash. If annual inflation runs at ten percent, that money loses 420 dollars of purchasing power in a year, leaving you with the equivalent of 3,780 dollars in goods. If you spend 3,160 dollars of it on basic operating supplies, your remaining nominal cash is 1,040 dollars, but its real value is even lower."
+      "metin": "Say you keep $10,000 in cash in a safe at home. A standard cart of groceries costs $1,000 today. That cash buys 10 carts. A few years pass and living costs rise. The same cart of groceries now costs $1,250. Your $10,000 can only buy 8 carts. You lost the purchasing power of 2 carts even though your cash balance never changed."
     },
-    "bugun": "Review your cash reserves to see if idle funds are losing purchasing power to inflation.",
+    "bugun": "Check your bank balances to see how much cash sits in accounts earning zero interest.",
     "kaynak": {
       "ad": "US Consumer Financial Protection Bureau",
       "url": "https://www.consumerfinance.gov/consumer-tools/"
     }
   },
   "karikatur": {
-    "baslik": "Only a dip",
+    "baslik": "At This Rate",
     "altyazi": "Good news. At this rate, your savings will last the rest of your life.",
-    "dayanak": "Federal Reserve rate meetings and persistent inflation discussions across global markets make retirement savings timelines a central concern for readers.",
+    "dayanak": "Federal Reserve rate hikes and stubborn inflation above 3 percent threaten household cash reserves.",
     "cizim": "The Grim Reaper sits behind a desk as a financial adviser and studies a file, his scythe beside an umbrella. Nora waits on a small chair in front of him.",
     "karakterler": [
       "nora"
@@ -592,113 +592,124 @@
     {
       "kose": "The Morning Note",
       "imza": "The Editors",
-      "baslik": "Why Hybrid Work Persists",
+      "baslik": "Why Hybrid Work Outlasted the Office Mandate",
       "ilham": {
         "kisi": "Nicholas Bloom",
-        "kim": "Stanford economist",
-        "ne": "on the Dec. 2 episode of The Prof G Pod",
+        "kim": "Professor of economics at Stanford University",
+        "ne": "Speaking on the Prof G Pod podcast on December 2",
         "kaynak": {
           "ad": "Fortune",
           "url": "https://fortune.com/2026/12/27/top-economist-nick-bloom-future-of-work-return-to-office-mandates-hybrid-remote-work/"
         }
       },
       "paragraflar": [
-        "Stanford economist Nicholas Bloom notes that hybrid work has survived years of return-to-office mandates because it pays. When employees come in three days and work from home the other two, productivity stays about flat, but they are less likely to quit.",
-        "Quitting is expensive for employers, and letting employees work from home twice a week improves job satisfaction while cutting the quit rate significantly without harming performance reviews or promotions."
+        "Nicholas Bloom argues that hybrid work survived corporate return mandates because it pays. What makes businesses money tends to stick in the market. His research shows that hybrid schedules do not harm overall output. Employees working two days at home remain just as productive.",
+        "The real economic benefit appears in employee retention. Giving staff remote flexibility cuts quit rates by a full third. Losing an experienced worker carries heavy recruiting and training costs. Avoiding high turnover saves companies tens of thousands of dollars per employee.",
+        "Many employers are still learning what physical office space should do. Modern firms now design campuses around team meetings rather than daily attendance. For business owners, retaining talent often matters more than filling empty desks."
       ]
     },
     {
-      "kose": "The Market Compass",
-      "imza": "The Markets Desk",
-      "baslik": "Navigating the Federal Deficit",
+      "kose": "Money at Home",
+      "imza": "The Personal Finance Desk",
+      "baslik": "The Case for Cutting Off Adult Children",
       "ilham": {
-        "kisi": "Phillip Swagel",
-        "kim": "outgoing director of the nonpartisan Congressional Budget Office",
-        "ne": "in an interview with The Associated Press in Washington",
+        "kisi": "Kevin O'Leary",
+        "kim": "Investor and chairman of O'Leary Ventures",
+        "ne": "In comments to CNBC and a September post on X",
         "kaynak": {
-          "ad": "PBS NewsHour Economy",
-          "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when"
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/12/27/kevin-oleary-cut-kids-off-after-college-parents-supporting-adult-children/"
         }
       },
       "paragraflar": [
-        "Outgoing Congressional Budget Office director Phillip Swagel remains optimistic that the American political system will eventually solve its fiscal impasse, even if it happens later than desirable.",
-        "The federal deficit stands at 2 trillion dollars, representing six percent of gross domestic product, and structural deficits will require difficult decisions from policymakers regarding spending cuts and tax adjustments."
+        "Kevin O'Leary believes parents do their adult children a disservice by writing checks after college. His mother cut off financial support the day he graduated. She warned him that a fledgling bird must learn to fly on its own. O'Leary later applied the very same boundary to his own children.",
+        "He argues that guaranteeing a free ride harms young adults. It prevents them from learning how to build their own resilience. Leaving young adults to earn their way forces them to manage real living expenses.",
+        "Surveys show that supporting grown children brings financial stress to many American households. It can drain money needed for debt payments, emergency savings, and retirement. Setting a firm cutoff protects family wealth and fosters independent adults."
       ]
     }
   ],
   "senaryolar": {
     "olumlu": [
-      "A weaker dollar and an eventual reversal in U.S. monetary policy could support a precious metals recovery, while lower energy shocks and strong government spending may sustain euro area growth."
+      "Falling inflation in South America could lower import costs for American businesses buying regional goods.",
+      "Greater power efficiency in new memory chips could slow rising cloud compute costs for business software."
     ],
     "olumsuz": [
-      "Persistent inflation and rapid artificial intelligence investments could keep price pressures elevated, while stricter export curbs and regional military conflicts may raise procurement costs and disrupt supply chains."
+      "New restrictions on computer chip exports could trigger trade disputes and lift tech hardware prices.",
+      "Increased military conflict in the Middle East could disrupt shipping lanes and push crude oil prices higher."
     ],
+    "riskler": "AI-assisted cyberattacks on payment platforms could bypass standard security filters and delay commercial transaction settlements.",
     "uyari": "These are scenarios, not predictions. This is not investment advice."
   },
   "ajanda": [
     {
-      "gun": "Monday, 28 Dec",
-      "olay": "Bank of Japan releases the Summary of Opinions from its December Monetary Policy Meeting.",
+      "gun": "Wednesday, 30 Dec",
+      "olay": "US Federal Reserve releases minutes from its December monetary policy meeting",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 31 Dec",
+      "olay": "US Department of Labor releases weekly report on initial unemployment claims",
       "onem": "orta"
     },
     {
       "gun": "Friday, 22 Jan",
-      "olay": "Bank of Japan concludes its Monetary Policy Meeting and releases the Outlook Report.",
+      "olay": "Bank of Japan releases Monetary Policy Meeting statement and Outlook Report",
       "onem": "yuksek"
     },
     {
-      "gun": "Wednesday, 27 Jan",
-      "olay": "Bank of Japan publishes the minutes of its December Monetary Policy Meeting.",
-      "onem": "orta"
+      "gun": "Thursday, 28 Jan",
+      "olay": "US Federal Reserve FOMC announces interest rate decision and policy statement",
+      "onem": "yuksek"
     },
     {
       "gun": "Thursday, 4 Feb",
-      "olay": "Bank of England Monetary Policy Committee announces its interest rate decision and publishes the Monetary Policy Report.",
+      "olay": "Bank of England Monetary Policy Committee announces rate decision and releases Monetary Policy Report",
       "onem": "yuksek"
     }
   ],
   "sozluk": [
     {
-      "terim": "Inflation",
-      "aciklama": "The general increase in prices over time that reduces the purchasing power of money."
+      "terim": "Working capital",
+      "aciklama": "The cash and liquid assets a business uses to fund everyday operations and cover short-term obligations."
     },
     {
-      "terim": "Recession",
-      "aciklama": "A period of temporary economic decline during which trade and industrial activity fall."
+      "terim": "Benchmark interest rate",
+      "aciklama": "A baseline interest rate set by a central bank that guides borrowing costs across the entire financial system."
     },
     {
-      "terim": "Extradition",
-      "aciklama": "The formal process of surrendering a person accused or convicted of a crime to the jurisdiction of another government."
+      "terim": "Sovereign debt",
+      "aciklama": "Government bonds and loans issued by a national government to finance public spending."
     },
     {
-      "terim": "Capital",
-      "aciklama": "Financial wealth and assets available for business operations, investment, and production."
+      "terim": "Settlement",
+      "aciklama": "The final stage of a financial transaction where funds and ownership officially transfer between parties."
     }
   ],
   "teyitNotlari": [
-    "Casualty figures from Russian air attacks on Ukraine differ between reports, with President Zelenskyy stating four people were killed and 12 injured, while regional officials reported 10 dead and 36 injured (h49, h65).",
+    "Reports differ on casualties from the Kashmir winter storm: Anadolu Agency reported at least 10 deaths, while PTI reported seven deaths.",
+    "Casualty counts from Russian strikes on Ukraine vary between reports: President Zelenskyy reported four deaths, while regional reports compiled by The Kyiv Independent indicated at least 10 fatalities.",
     "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication."
   ],
   "kaynaklar": [
     {
-      "baslik": "BBC World: US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      "baslik": "Hurriyet Daily News Economy: Türkiye eyes bigger role in global trade with Iraq corridor",
+      "url": "https://www.hurriyetdailynews.com/turkiye-eyes-bigger-role-in-global-trade-with-iraq-corridor-231038"
     },
     {
-      "baslik": "CNBC Top News: U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+      "baslik": "Daily Sabah Business: Türkiye eyes greater role in regional trade with Development Road",
+      "url": "https://www.dailysabah.com/business/transportation/turkiye-eyes-greater-role-in-regional-trade-with-development-road"
     },
     {
-      "baslik": "Fortune: As the U.S. military closes in, Trump says the quiet part out loud: ‘Cuba doesn’t have oil.’ And that means the Venezuela model won",
-      "url": "https://fortune.com/2026/12/26/us-military-cuba-attack-regime-change-trump-venezuela-model-economy-reconstruction/"
+      "baslik": "Anadolu Agency Economy: Türkiye eyes global trade hub role with Gulf-Europe transport corridor",
+      "url": "https://www.aa.com.tr/en/economy/turkiye-eyes-global-trade-hub-role-with-gulf-europe-transport-corridor/4171162"
     },
     {
-      "baslik": "CBS Technology: Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
-      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+      "baslik": "The National, UAE: Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
+      "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
     },
     {
-      "baslik": "BBC Business: China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      "baslik": "Enab Baladi, Syria: “Damascus Gate”: $26 Billion Proposal to Rebuild Jobar and Qaboun",
+      "url": "https://english.enabbaladi.net/archives/2026/12/damascus-gate-26-billion-proposal-to-rebuild-jobar-and-qaboun/"
     },
     {
       "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
@@ -753,76 +764,28 @@
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
     },
     {
-      "baslik": "Anadolu Agency Economy: Persistent inflation keeps Fed on track for further rate hikes in 2027",
-      "url": "https://www.aa.com.tr/en/economy/persistent-inflation-keeps-fed-on-track-for-further-rate-hikes-in-2027/4171606"
-    },
-    {
       "baslik": "European Central Bank: European Central Bank: staff projections",
       "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
-    },
-    {
-      "baslik": "Fortune: The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank ",
-      "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/"
-    },
-    {
-      "baslik": "Buenos Aires Times: Milei predicts 'inevitable end' to inflation in Argentina",
-      "url": "https://batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml"
-    },
-    {
-      "baslik": "The National, UAE: Companies from Qatar, Turkey and Egypt to build $26bn Damascus Gateway project",
-      "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/"
-    },
-    {
-      "baslik": "US Federal Reserve: US Federal Reserve: meeting calendar",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "baslik": "ABC News Business: Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
       "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
     },
     {
-      "baslik": "Hurriyet Daily News Economy: Milei predicts ‘inevitable end’ to inflation in Argentina",
-      "url": "https://www.hurriyetdailynews.com/milei-predicts-inevitable-end-to-inflation-in-argentina-231058"
-    },
-    {
       "baslik": "The Independent Business: Boxing Day sales dampened by heavy rain as high street footfall drops",
       "url": "https://www.independent.co.uk/news/business/oxford-street-barclays-press-association-b3108693.html"
     },
     {
-      "baslik": "BBC Business: Boxing Day sales footfall down 11% year on year",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+      "baslik": "Buenos Aires Times: Milei predicts 'inevitable end' to inflation in Argentina",
+      "url": "https://batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml"
     },
     {
-      "baslik": "Al Jazeera: Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+      "baslik": "Japan Times: Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/"
     },
     {
-      "baslik": "BBC Africa: Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "baslik": "Punch Business, Nigeria: Bangladesh prosecutor vows to arrest ex-PM Hasina on return from exile",
-      "url": "https://punchng.com/bangladesh-prosecutor-vows-to-arrest-ex-pm-hasina-on-return-from-exile/?utm_source=rss.punchng.com&utm_medium=web"
-    },
-    {
-      "baslik": "Anadolu Agency: Bangladesh tells India Hasina can return only through extradition: Report",
-      "url": "https://www.aa.com.tr/en/asia-pacific/bangladesh-tells-india-hasina-can-return-only-through-extradition-report/4172289"
-    },
-    {
-      "baslik": "BBC Middle East: Beirut flights to resume after street protests stopped air travel",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "baslik": "Anadolu Agency: Flights resume at Beirut airport after Hezbollah suspends sit-in",
-      "url": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286"
-    },
-    {
-      "baslik": "MercoPress: Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
-      "url": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
-    },
-    {
-      "baslik": "Anadolu Agency: Türkiye extends condolences to Paraguay over deadly floods",
-      "url": "https://www.aa.com.tr/en/turkiye/turkiye-extends-condolences-to-paraguay-over-deadly-floods/4172284"
+      "baslik": "Al Jazeera: Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
     },
     {
       "baslik": "Anadolu Agency: Zelenskyy says 4 killed, 12 injured in Russian strikes on Ukraine",
@@ -831,6 +794,46 @@
     {
       "baslik": "The Kyiv Independent: Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
       "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Milei predicts ‘inevitable end’ to inflation in Argentina",
+      "url": "https://www.hurriyetdailynews.com/milei-predicts-inevitable-end-to-inflation-in-argentina-231058"
+    },
+    {
+      "baslik": "Anadolu Agency: Avalanche and landslides kills ten in Kashmir amid heavy snowfall",
+      "url": "https://www.aa.com.tr/en/asia-pacific/avalanche-and-landslides-kills-ten-in-kashmir-amid-heavy-snowfall/4172430"
+    },
+    {
+      "baslik": "Mint: Srinagar sees heaviest single-day snowfall in over a decade; all flights cancelled, highway shut, 7 dead",
+      "url": "https://www.livemint.com/news/india/srinagar-sees-heaviest-single-day-snowfall-in-over-a-decade-all-flights-cancelled-highway-shut-7-dead-11798365236304.html"
+    },
+    {
+      "baslik": "BBC Africa: Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Punch Business, Nigeria: Stampede warning signs: What to watch for, how to stay safe",
+      "url": "https://punchng.com/stampede-warning-signs-what-to-watch-for-how-to-stay-safe/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "baslik": "BBC World: US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "CNBC Top News: U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Federal Reserve takes its fight against inflation into 2027",
+      "url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060"
+    },
+    {
+      "baslik": "CBS Technology: Trump says he'll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
+      "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba/"
+    },
+    {
+      "baslik": "BBC Business: China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
     {
       "baslik": "The Korea Times Business: SK hynix begins mass production of HBM4E",
@@ -849,12 +852,12 @@
       "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
     },
     {
-      "baslik": "Mint: India topping stock markets, UBS moving to Miami: 10 Swiss bank predictions that could shake global markets in 2027",
-      "url": "https://www.livemint.com/news/world/india-topping-stock-markets-ubs-moving-to-miami-10-swiss-bank-predictions-that-could-shake-global-markets-in-2027-11798366028259.html"
-    },
-    {
       "baslik": "CNBC Top News: An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    },
+    {
+      "baslik": "Mint: India topping stock markets, UBS moving to Miami: 10 Swiss bank predictions that could shake global markets in 2027",
+      "url": "https://www.livemint.com/news/world/india-topping-stock-markets-ubs-moving-to-miami-10-swiss-bank-predictions-that-could-shake-global-markets-in-2027-11798366028259.html"
     },
     {
       "baslik": "Straits Times Business: Coinbase says hackers exploited bug to steal corporate cash",
@@ -865,8 +868,8 @@
       "url": "https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926"
     },
     {
-      "baslik": "Channel NewsAsia Business: Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "url": "https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151"
+      "baslik": "Daily Sabah Business: Some 18K customers impacted in Electrolux cyberattack in Australia",
+      "url": "https://www.dailysabah.com/business/tech/some-18k-customers-impacted-in-electrolux-cyberattack-in-australia"
     },
     {
       "baslik": "ABC Australia Business: Electrolux says 18,000 customers' credit card details may be stolen",
@@ -877,12 +880,16 @@
       "url": "https://fortune.com/2026/12/27/top-economist-nick-bloom-future-of-work-return-to-office-mandates-hybrid-remote-work/"
     },
     {
-      "baslik": "PBS NewsHour Economy: Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-      "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when"
+      "baslik": "Fortune: ‘No more checks’: Kevin O’Leary cut his kids off after college—but 71% of parents help their grown kids and pay for it in stress",
+      "url": "https://fortune.com/2026/12/27/kevin-oleary-cut-kids-off-after-college-parents-supporting-adult-children/"
     },
     {
       "baslik": "Bank of Japan: Bank of Japan: meeting schedule",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "baslik": "US Federal Reserve: US Federal Reserve: meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "baslik": "Bank of England: Bank of England: rate decision dates",
