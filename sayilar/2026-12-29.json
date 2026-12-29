@@ -1,0 +1,909 @@
+{
+  "tarih": "2026-12-29",
+  "tarihMetni": "Tuesday, 29 December 2026",
+  "sayi": 7,
+  "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
+  "gununOzeti": "Tanker attacks in the Strait of Hormuz pushed crude prices higher as maritime risks mounted. In Washington, new export curbs on artificial intelligence chips to China will become law. Meanwhile, severe winter weather knocked out power to over 660,000 customers along the East Coast.",
+  "ikiDakika": [
+    {
+      "konu": "Hormuz Tanker Attacks",
+      "metin": "Brent crude rose to $90.95 after two tankers were struck in the Strait of Hormuz. Sustained disruptions could lift domestic fuel costs.",
+      "git": "file"
+    },
+    {
+      "konu": "AI Chip Export Curbs",
+      "metin": "President Trump will allow a bill restricting advanced artificial intelligence chip exports to China to take effect without his signature.",
+      "git": "tech"
+    },
+    {
+      "konu": "Winter Storm Outages",
+      "metin": "A major storm left over 660,000 East Coast customers without power. Prolonged outages may raise heating fuel demand and repair costs.",
+      "git": "world"
+    },
+    {
+      "konu": "Cuba Airspace Ban",
+      "metin": "American and Delta halted Cuba flights after American military strikes prompted an FAA airspace ban. Rerouting flights could raise fuel costs.",
+      "git": "world"
+    },
+    {
+      "konu": "Saudi Divestment",
+      "metin": "Kingdom Holding sold $2.07 billion in global equities, including Citigroup and Meta Platforms, to fund investments or lower debt.",
+      "git": "world"
+    },
+    {
+      "konu": "AI Cryptography Rules",
+      "metin": "Google added guardrails to its latest Gemini models, banning uses that weaken encryption standards to protect confidential financial records.",
+      "git": "tech"
+    },
+    {
+      "konu": "Gold Declines",
+      "metin": "Gold fell near a 15-month low, heading for its sharpest annual decline since 2013 as persistent inflation keeps rate expectations high.",
+      "git": "world"
+    }
+  ],
+  "manset": {
+    "ustBaslik": "Middle East Shipping",
+    "baslik": "Tanker Strikes in Hormuz Channel Push Oil Prices Higher",
+    "spot": "Attacks on two tankers near Oman revived global energy supply concerns, lifting Brent crude to $90.95 a barrel amid historic lows in American emergency stockpiles.",
+    "ozet": [
+      "Brent crude rose to $90.95 as two tankers were struck near Oman.",
+      "The United States Strategic Petroleum Reserve fell to 255.7 million barrels.",
+      "Persistent transit disruptions could raise transport freight and business utility bills."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Trade and Technology",
+      "baslik": "Trump Permits Strict China Chip Export Bill Without Signature",
+      "spot": "The measure unanimously passed by Congress restricts sales of advanced artificial intelligence processors and manufacturing gear to China."
+    },
+    {
+      "ustBaslik": "Severe Weather",
+      "baslik": "Winter Storm Leaves Over 660,000 East Coast Customers in the Dark",
+      "spot": "Heavy snow and gale winds cut power across Virginia, Maine, and Massachusetts while grounding regional flights."
+    }
+  ],
+  "gununRakami": {
+    "rakam": "660,000",
+    "metin": "More than 660,000 East Coast utility customers lost electricity after heavy snow and wind storms knocked out power lines.",
+    "git": "world",
+    "kaynak": {
+      "ad": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/americas/winter-storm-leaves-over-660-000-without-power-across-us/4174543"
+    },
+    "ikinciKaynak": {
+      "ad": "Mint",
+      "url": "https://www.livemint.com/news/us-news/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights-11798490121684.html"
+    }
+  },
+  "piyasalar": [
+    {
+      "ad": "S&P 500",
+      "deger": "7,430.93",
+      "degisim": "0.71%",
+      "yon": "up",
+      "anahtar": "sp500",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      },
+      "neden": "Thursday, 24 December. A higher benchmark index supports household wealth and bolsters balances in employer-sponsored retirement plans."
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "25,090.63",
+      "degisim": "0.38%",
+      "yon": "down",
+      "anahtar": "nasdaq",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      },
+      "neden": "Monday, 28 December. A slight decline in technology shares trims recent equity gains for investors holding growth-oriented portfolios."
+    },
+    {
+      "ad": "Nikkei 225, Japan",
+      "deger": "59,947.27",
+      "degisim": "0.49%",
+      "yon": "down",
+      "anahtar": "nikkei",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+      },
+      "neden": "Monday, 28 December. A softer Tokyo market modestly reduces returns for American investors holding international stock mutual funds."
+    },
+    {
+      "ad": "Gold, per ounce",
+      "deger": "$3,592",
+      "degisim": "0.15%",
+      "yon": "down",
+      "anahtar": "gold",
+      "kaynak": {
+        "ad": "gold-api.com",
+        "url": "https://gold-api.com"
+      },
+      "ikinciKaynak": {
+        "ad": "CoinGecko (PAX Gold, one token per ounce)",
+        "url": "https://www.coingecko.com/en/coins/pax-gold"
+      },
+      "neden": "Gold prices eased as expectations of further Federal Reserve interest rate hikes and a stronger dollar weighed on precious metals."
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "$48,280",
+      "degisim": "0.04%",
+      "yon": "down",
+      "anahtar": "btc",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/bitcoin"
+      },
+      "neden": "Flat pricing keeps overall digital asset valuations stable for businesses holding token reserves on their balance sheets."
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "$1,549",
+      "degisim": "0.84%",
+      "yon": "up",
+      "anahtar": "eth",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/ethereum"
+      },
+      "neden": "A minor advance helps preserve current portfolio values for holders of smart contract assets."
+    },
+    {
+      "ad": "US 10-year yield",
+      "deger": "5.04%",
+      "degisim": "0.00 pt",
+      "yon": "flat",
+      "anahtar": "us10y",
+      "kaynak": {
+        "ad": "US Department of the Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      "neden": "Monday, 28 December. An unchanged long-term Treasury yield keeps benchmark borrowing costs steady for commercial loans and fixed-rate home mortgages."
+    },
+    {
+      "ad": "Euro in dollars",
+      "deger": "$1.0677",
+      "degisim": "0.17%",
+      "yon": "down",
+      "anahtar": "eurusd",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Monday, 28 December. A softer euro makes European imports and overseas business trips somewhat cheaper for dollar holders."
+    },
+    {
+      "ad": "Dollar in yen",
+      "deger": "162.57",
+      "degisim": "0.38%",
+      "yon": "up",
+      "anahtar": "usdjpy",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Monday, 28 December. The dollar firmed against the yen as military strikes in Cuba encouraged a flight to safe assets, while interest rate differentials kept pressure on the Japanese currency."
+    },
+    {
+      "ad": "Dollar in rupees",
+      "deger": "93.50",
+      "degisim": "0.66%",
+      "yon": "up",
+      "anahtar": "usdinr",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Monday, 28 December. A firmer dollar against the rupee lowers the landed cost of goods manufactured in India for American importers."
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "US Federal Reserve",
+      "mevcut": "4.00–4.25%",
+      "beklenti": "The Federal Reserve raised its policy rate by 25 basis points on December 9. Markets expect another hike soon to cool stubborn inflation."
+    },
+    {
+      "kurum": "European Central Bank",
+      "mevcut": "2.75%",
+      "beklenti": "The European Central Bank rate sits at 2.75%. Policymakers indicate they are likely to pause rate hikes at their upcoming meeting."
+    },
+    {
+      "kurum": "Bank of England",
+      "mevcut": "4.00%",
+      "beklenti": "The Bank of England maintained its benchmark rate at 4.00% on December 17. The current rate keeps business credit tight across the United Kingdom."
+    },
+    {
+      "kurum": "Bank of Canada",
+      "mevcut": "2.75%",
+      "beklenti": "The Bank of Canada policy rate remains at 2.75%, offering lower domestic borrowing costs than those found south of the border."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "US Interest Rates",
+      "yon": "yukari",
+      "vade": "January 2027",
+      "ozet": "The Federal Reserve is widely anticipated to increase its benchmark rate by 25 basis points.",
+      "neden": "Persistent inflation readings, including core PCE inflation at 3.4%, keep pressure on the central bank to tighten policy.",
+      "kimDiyor": "Kalshi prediction market traders, on December 29, 2026",
+      "kaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/odds-of-january-fed-rate-hike-climb-to-89-as-inflation-concerns-persist/4174182"
+      }
+    },
+    {
+      "konu": "Gold",
+      "yon": "yatay",
+      "vade": "Early 2027",
+      "ozet": "Gold rallies are likely to remain capped around the $4,000 region.",
+      "neden": "Expectations of Federal Reserve rate hikes will continue to damp bullion demand until policy easing returns.",
+      "kimDiyor": "Nikos Tzabouras, independent analyst, on December 28, 2026",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/gold-holds-firm-in-turkiye-despite-global-slump-231130"
+      }
+    },
+    {
+      "konu": "Euro Area GDP",
+      "yon": "yukari",
+      "vade": "2027-2029",
+      "ozet": "Real gross domestic product in the euro area is projected to grow by 1.4% each year.",
+      "neden": "Investments in artificial intelligence alongside government spending on defense and infrastructure will offset energy headwinds.",
+      "kimDiyor": "European Central Bank staff, in December 2026 projections",
+      "kaynak": {
+        "ad": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+      }
+    },
+    {
+      "konu": "UAE Economic Growth",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "The economy of the United Arab Emirates is projected to expand by 9.4% next year.",
+      "neden": "A 19% projected expansion in hydrocarbon GDP and a 6.2% rise in non-oil activity are expected to drive growth.",
+      "kimDiyor": "Central Bank of the UAE, on December 28, 2026",
+      "kaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
+      }
+    },
+    {
+      "konu": "Bank of Japan Policy",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "The Bank of Japan is seen having little choice but to continue raising interest rates.",
+      "neden": "Currency depreciation continues to drive imported price increases and underlying domestic inflation.",
+      "kimDiyor": "Yusuke Matsuo, senior market economist at Mizuho Securities, on December 29, 2026",
+      "kaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486"
+      }
+    },
+    {
+      "konu": "Indian Industrial Output",
+      "yon": "yukari",
+      "vade": "December 2026",
+      "ozet": "Indian industrial output growth is expected to rebound in the ongoing month.",
+      "neden": "The fading of an unfavorable calendar base and post-festival inventory restocking will support production figures.",
+      "kimDiyor": "Aditi Nayar, chief economist at ICRA, on December 28, 2026",
+      "kaynak": {
+        "ad": "The Hindu Business",
+        "url": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Strait of Hormuz tanker attacks and oil prices",
+    "baslik": "Tanker Attacks in the Gulf Revive Energy Supply Concerns",
+    "paragraflar": [
+      "Crude oil prices rose on Tuesday as attacks on shipping in the Strait of Hormuz revived supply worries. Brent crude futures rose to $90.95 a barrel. West Texas Intermediate futures traded at $81.07. Energy markets reacted quickly to renewed friction along key maritime routes.",
+      "Tensions escalated after two oil tankers were struck on Monday near Oman while passing through the Strait of Hormuz. The incident was reported by the United Kingdom Maritime Trade Operations agency. In addition, the United States military stated it destroyed an Iranian sea drone suspected of attempting to lay naval mines in the strait.",
+      "Diplomatic efforts remain stalled. Washington offered direct talks, but Tehran stated it will not negotiate unless sanctions are lifted and an American naval blockade ends. Analyst Sugandha Sachdeva noted that these demands suggest the diplomatic impasse may persist, maintaining pressure on global energy prices.",
+      "The disruption arrives at a time of tight global stockpiles. Brent futures have risen nearly 50% so far this year. Meanwhile, crude inventories in the United States Strategic Petroleum Reserve fell to 255.7 million barrels last week. That marks their lowest level in official records dating back to 1982.",
+      "It remains uncertain how long transit through the waterway will face military interference. For business owners, higher crude benchmarks could gradually raise fuel surcharges, transport freight rates, and commercial utility bills across the United States."
+    ],
+    "kutular": [
+      {
+        "baslik": "What is the Strait of Hormuz?",
+        "metin": "The Strait of Hormuz is a narrow waterway between Oman and Iran connecting the Persian Gulf to the open ocean. A large share of the world's petroleum exports travels through this passage. Any military disruption in the corridor can quickly lead to higher global shipping costs and elevated oil prices."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "bolge": "Africa",
+      "harita": "SO",
+      "etiket": "Remittances",
+      "baslik": "Trump Announces Plan to Ban US Remittances to Somalia",
+      "metin": "President Donald Trump announced plans to sign an executive order banning money transfers from the United States to Somalia. He claimed the money routinely reaches criminals and radical groups. Remittances account for an estimated $2 billion to $3.13 billion annually, representing about a quarter of Somalia's economic output.",
+      "etki": "A ban on money transfers could reduce fee revenues for American remittance firms and curtail outbound banking flows.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/somalis-concerned-over-trumps-remittance-plan-231138"
+      },
+      "ikinciKaynak": {
+        "ad": "BBC Africa",
+        "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "bolge": "Middle East",
+      "harita": "SA",
+      "etiket": "Equities",
+      "baslik": "Kingdom Holding Sells $2.07 Billion in Global Stocks",
+      "metin": "Saudi Arabia's Kingdom Holding Company sold stakes in global companies for $2.07 billion between November 18 and December 28. The open-market sales included shares in Citigroup, Meta Platforms, Uber, Lyft, and major Chinese tech firms. The company stated the move supports its strategy to monetize assets, fund higher-growth investments, or reduce debt.",
+      "etki": "Sizable divestments by sovereign-linked funds can add temporary share supply to major American equities held in retirement accounts.",
+      "kaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/"
+      },
+      "ikinciKaynak": {
+        "ad": "Arab News",
+        "url": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132"
+      }
+    },
+    {
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Infrastructure",
+      "baslik": "Winter Storm Knocks Out Power to Over 660,000 Customers",
+      "metin": "A major winter storm brought heavy snow, flooding rain, and high winds across the East Coast, leaving over 660,000 customers without electricity. Virginia suffered the heaviest disruptions, followed by Maine and Massachusetts. The severe weather also forced regional airports to delay or cancel hundreds of flights.",
+      "etki": "Extended power outages and transit delays can raise heating fuel demand, disrupt business operations, and incur storm repair expenses.",
+      "kaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/americas/winter-storm-leaves-over-660-000-without-power-across-us/4174543"
+      },
+      "ikinciKaynak": {
+        "ad": "Mint",
+        "url": "https://www.livemint.com/news/us-news/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights-11798490121684.html"
+      }
+    },
+    {
+      "bolge": "Latin America",
+      "harita": "CU",
+      "etiket": "Aviation",
+      "baslik": "US Airlines Pause Cuba Flights After Military Strikes",
+      "metin": "American Airlines and Delta Air Lines canceled flights to Cuba after the Federal Aviation Administration banned American operators from Cuban airspace. The airspace closure followed precision military strikes launched by the United States. Flight diversions and cancellations caused knock-on travel delays across Florida transit hubs.",
+      "etki": "Rerouting flights around restricted airspace increases fuel consumption for commercial airlines, which could eventually filter into higher regional ticket prices.",
+      "kaynak": {
+        "ad": "CBS MoneyWatch",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "KR",
+      "etiket": "Infrastructure",
+      "baslik": "South Korea Commits $172 Billion to 10-Year Railway Plan",
+      "metin": "South Korea will invest 230.5 trillion won ($172.4 billion) through 2035 to expand nationwide rail connectivity. The initiative encompasses 49 new projects linking regional hubs for artificial intelligence, data centers, and advanced semiconductors. Officials project the investment will support 900,000 jobs and lift high-speed rail access to 76 percent of the population.",
+      "etki": "Massive overseas railway construction may increase demand for industrial machinery and tech equipment supplied by American exporters.",
+      "kaynak": {
+        "ad": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10983246"
+      },
+      "ikinciKaynak": {
+        "ad": "The Korea Times Business",
+        "url": "https://www.koreatimes.co.kr/business/20261229/korea-to-invest-1724-bil-in-10-year-railway-plan?utm_source=rss"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "TR",
+      "etiket": "Tourism",
+      "baslik": "Direct Tourism Output Adds $71.45 Billion to Turkish Economy",
+      "metin": "Direct gross value added from tourism in Türkiye reached 2.82 trillion liras (some $71.45 billion) in 2025. Total tourism consumption rose to 5.17 trillion liras, though the sector's economic weight slipped slightly to 5% of total gross value added. Direct industry employment declined 1.7% to 1.19 million workers.",
+      "etki": "Foreign tourism earnings help stabilize Mediterranean trade balances, which can moderate local currency volatility for American travelers and businesses abroad.",
+      "kaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/economy/tourism-directly-adds-714-billion-to-turkish-economy-in-2025"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/tourism-directly-adds-714b-to-turkish-economy-in-2025/4174237"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "IN",
+      "etiket": "Banking",
+      "baslik": "Sumitomo Mitsui Moves to Acquire Majority of India's Yes Bank",
+      "metin": "Japan's Sumitomo Mitsui Financial Group plans to acquire India's Yes Bank through a capital injection of around $6.15 billion. The transaction would raise its stake above 60 percent, marking the largest foreign bank acquisition by a Japanese institution. Sumitomo Mitsui confirmed it is considering buying more shares, with a board decision due December 30.",
+      "etki": "Deepening foreign institutional capital in Indian banking could expand credit facilities for multinational companies operating in South Asia.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports-231096"
+      },
+      "ikinciKaynak": {
+        "ad": "Straits Times Business",
+        "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "Precious Metals",
+      "baslik": "Gold Heads Toward Steepest Annual Decline Since 2013",
+      "metin": "International gold prices slipped near a 15-month low as persistent inflation reinforced expectations of higher Federal Reserve interest rates. The metal has dropped around 16% this year, heading for its sharpest annual decline since 2013. A firmer greenback and high borrowing costs reduce the appeal of assets that yield no interest.",
+      "etki": "Falling gold prices weigh on mining equity values in retirement accounts, while higher bond yields offer savers alternative interest income.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/gold-holds-firm-in-turkiye-despite-global-slump-231130"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/gold-falls-below-3-600-heads-for-worst-year-since-2013/4173514"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "President Trump Allows Chip Export Restrictions Without Signature",
+      "metin": "President Donald Trump said he will not sign the Export Controls Modernization Act of 2026. However, he will allow the bill to become law without his signature. The legislation passed Congress unanimously. It restricts sales of advanced artificial intelligence chips and manufacturing equipment to China. Mr. Trump called the measure misguided and warned it could damage relations with Beijing.",
+      "neden": "Stricter chip rules may alter technology supply lines and raise costs for American companies buying advanced hardware.",
+      "kaynak": {
+        "ad": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
+      "ikinciKaynak": {
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "etiket": "Hardware",
+      "baslik": "Singapore Charges Megaspeed Over Server Transfers",
+      "metin": "Singapore prosecutors filed criminal charges against Megaspeed on Monday. The company is accused of conspiring to transfer 576 servers containing Nvidia chips. Authorities allege the equipment, valued at $161.84 million, represents proceeds of fraud. Megaspeed has previously denied allegations that it diverted hardware to China.",
+      "neden": "Legal scrutiny around hardware distribution can delay shipments and complicate compliance for overseas tech contracts.",
+      "kaynak": {
+        "ad": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Google Places Limits on Gemini Cryptography Capabilities",
+      "metin": "Google announced it is adding guardrails to its latest Gemini models, including Carbon and Neon. The rules explicitly prohibit using the software to weaken or break widely used cryptographic schemes. The move follows federal warnings about artificial intelligence models exposing security vulnerabilities. Google noted the safeguards may cause occasional unnecessary refusals for legitimate security research.",
+      "neden": "Stronger safeguards help preserve digital encryption, protecting confidential financial records and customer data.",
+      "kaynak": {
+        "ad": "Engadget",
+        "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+      },
+      "ikinciKaynak": {
+        "ad": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "etiket": "AI",
+      "baslik": "British Watchdog Warns Against Giving Banking Logins to AI",
+      "metin": "Britain's Financial Conduct Authority cautioned consumers against sharing banking passwords with autonomous artificial intelligence agents. Agency research showed 12% of surveyed adults would allow an automated agent to invest £100 without approving each trade. Officials warned that automated errors could cause financial losses without standard compensation protections.",
+      "neden": "Delegating financial access to automated software without transaction approvals introduces fraud and liability risks.",
+      "kaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/europe/uk-financial-watchdog-warns-against-sharing-banking-passwords-with-ai-agents/4174514"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Anthropic Pulls Data Collection Module from Claude Desktop",
+      "metin": "Anthropic removed an inspection module called Umber Finch from its Claude Desktop application after user complaints. The company stated the feature was a fraud prevention test running on fewer than 10 percent of accounts. Anthropic said the tool did not read user chats or documents. It is deleting the data gathered during the test.",
+      "neden": "Desktop business tools that collect system information without clear disclosure can create corporate privacy liabilities.",
+      "kaynak": {
+        "ad": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+      },
+      "ikinciKaynak": {
+        "ad": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "AI",
+      "baslik": "Banks Shift Technology Spending to Cybersecurity",
+      "metin": "Lenders are redirecting technology budgets toward digital defenses as automated tools make attacks more effective. Executives from regional lenders reported cyber defense has become an urgent spending priority. Industry officials noted security teams face rising workloads as automated models uncover software vulnerabilities.",
+      "neden": "Higher security spending by banks helps protect business deposits, but it may raise corporate banking service fees.",
+      "kaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/tech/banks-new-top-priority-stepping-up-cyber-defenses"
+      },
+      "ikinciKaynak": {
+        "ad": "Mint Technology",
+        "url": "https://www.livemint.com/technology/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats-11798455700679.html"
+      }
+    }
+  ],
+  "ders": {
+    "no": 7,
+    "id": "the-rule-of-72",
+    "seviye": 1,
+    "baslik": "The Rule of 72",
+    "ozet": "A reliable mental shortcut helps you estimate how many years it takes for your money to double.",
+    "paragraflar": [
+      "Compound growth can be difficult to calculate in your head. The rule of 72 offers a fast estimate. It shows how many years an investment takes to double at a fixed annual return. You divide the number 72 by your expected yearly growth rate.",
+      "This quick calculation works best for steady, modest gains. It does not account for taxes, management fees, or inflation. Tax and retirement account rules vary across different countries. Check your local regulations to understand your true net return over time."
+    ],
+    "ornek": {
+      "baslik": "An example",
+      "metin": "Say you invest $5,000 and want your balance to gain $5,000 to reach $10,000. Your account earns a steady 6 percent each year. Divide 72 by 6 to find the timeline. The calculation shows your balance doubles in 12 years. If the rate rises to 8 percent, divide 72 by 8. In that case, the money doubles in 9 years."
+    },
+    "bugun": "Find the interest rate on one of your savings accounts and divide 72 by that number to see your doubling time.",
+    "kaynak": {
+      "ad": "US Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  },
+  "karikatur": {
+    "baslik": "Lost in the Machine",
+    "altyazi": "We are trying to reach someone from Customer Service.",
+    "dayanak": "British regulators warned that errors by autonomous banking software could leave consumers without support, as automated systems replace human oversight.",
+    "cizim": "Five men in suits hold a seance around a boardroom table. They sit in the dark around one candle, and a telephone headset hangs on the chair at the head.",
+    "karakterler": [
+      "ashford"
+    ],
+    "gorsel": "karikatur/customer-service.webp"
+  },
+  "koseYazilari": [
+    {
+      "kose": "The Morning Note",
+      "imza": "The Editors",
+      "baslik": "Preparing for the Quantum Shift",
+      "ilham": {
+        "kisi": "Marc Benioff",
+        "kim": "chairman and chief executive officer of Salesforce",
+        "ne": "a joint article published in TIME on December 29",
+        "kaynak": {
+          "ad": "Mint Technology",
+          "url": "https://www.livemint.com/technology/aidriven-cyber-threats-make-urgent-encryption-upgrades-critical-warn-salesforce-ceo-marc-benioff-11798514011559.html"
+        }
+      },
+      "paragraflar": [
+        "Marc Benioff warns that rapid advances in artificial intelligence require organizations to upgrade their digital security immediately. In his view, automated models will soon find and exploit weaknesses across core data systems. He urges leaders not to wait for a major breach before taking defensive action.",
+        "Benioff argues that the most critical operational change is cryptographic agility. Organizations must build systems capable of updating encryption algorithms in days rather than years. Waiting years to replace outdated defenses leaves corporate records exposed to automated probing.",
+        "He outlines five clear steps for executives, starting with appointing one accountable official for cybersecurity. Leaders must also map their existing encryption dependencies and test emergency response plans. Protecting digital assets requires continuous preparation before automated threats escalate."
+      ]
+    },
+    {
+      "kose": "Money at Home",
+      "imza": "The Personal Finance Desk",
+      "baslik": "Zoning Rules and the Housing Shortage",
+      "ilham": {
+        "kisi": "Jamie Dimon",
+        "kim": "chief executive officer of JPMorgan Chase",
+        "ne": "an interview on PBS's Amanpour and Company broadcast on December 14",
+        "kaynak": {
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/"
+        }
+      },
+      "paragraflar": [
+        "Jamie Dimon argues that misguided government policies bear much of the blame for unaffordable housing. In his view, complex building rules and strict mortgage requirements make starter homes too expensive for ordinary buyers. He points out that regulations add significant friction and unnecessary costs to new construction.",
+        "Dimon highlights local zoning requirements as a major obstacle to affordable homeownership. Many local codes enforce large minimum lot sizes and spacious floor plans. These standards prevent homebuilders from creating smaller, lower-cost houses that young families and public workers can afford.",
+        "Fixing these local and federal restrictions would expand the supply of starter homes. When local regulations block compact housing, buyers face elevated purchase prices and heavier monthly mortgage payments across the country."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "A diplomatic resolution in the Persian Gulf could reopen shipping routes and help lower commercial freight and fuel expenses.",
+      "Large overseas investments in rail networks and digital banking could open fresh contract opportunities for American exporters."
+    ],
+    "olumsuz": [
+      "Prolonged tanker disruptions in the Strait of Hormuz could lift crude prices further and inflate corporate energy overhead.",
+      "Tighter artificial intelligence export controls could complicate supply chains and raise compliance expenses for technology firms."
+    ],
+    "riskler": "Sustained crude price pressure coupled with persistent inflation could keep borrowing costs elevated for American businesses.",
+    "uyari": "These are scenarios, not predictions. This is not investment advice."
+  },
+  "ajanda": [
+    {
+      "gun": "Wednesday, 30 Dec",
+      "olay": "Federal Reserve releases the minutes from its December monetary policy meeting",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Wednesday, 30 Dec",
+      "olay": "Yes Bank board of directors meets to consider capital injection from Sumitomo Mitsui",
+      "onem": "orta"
+    },
+    {
+      "gun": "Saturday, 2 Jan",
+      "olay": "American Airlines expects to resume regular commercial flight operations to Cuba",
+      "onem": "orta"
+    },
+    {
+      "gun": "Friday, 8 Jan",
+      "olay": "Court-ordered stay on the deportation of certain Somali refugees is scheduled to expire",
+      "onem": "orta"
+    },
+    {
+      "gun": "Friday, 22 Jan",
+      "olay": "Bank of Japan concludes two-day monetary policy meeting and publishes outlook report",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Wednesday, 27 Jan",
+      "olay": "Federal Reserve concludes two-day policy meeting and announces interest rate decision",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 4 Feb",
+      "olay": "Bank of England Monetary Policy Committee announces Bank Rate decision and issues report",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Strategic Petroleum Reserve",
+      "aciklama": "A government emergency stockpile of crude oil stored to shield an economy from severe energy supply disruptions."
+    },
+    {
+      "terim": "Cryptography",
+      "aciklama": "The practice of securing sensitive digital records and communications by converting data into secret code."
+    },
+    {
+      "terim": "Divestment",
+      "aciklama": "The sale of an asset, company stake, or property to raise cash or lower risk."
+    },
+    {
+      "terim": "Capital injection",
+      "aciklama": "An addition of fresh funds into a business to strengthen its finances or support operations."
+    }
+  ],
+  "teyitNotlari": [
+    "Annual remittances received by Somalia are estimated at $2 billion by the US State Department, whereas the Somali central bank estimates them at $3.13 billion.",
+    "Kingdom Holding reported selling stakes in more than 10 global firms in Tadawul exchange disclosures, while secondary market reporting specifies 12 companies.",
+    "Expectations for a January Federal Reserve quarter-point rate hike were quoted at 81.5% to 83% on CME FedWatch, compared with 89% on the Kalshi prediction exchange.",
+    "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication.",
+    "Google's Gemini wrote this issue and Anthropic's Claude helped to build the paper. We treat both companies like any other."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "RTE Business, Ireland: Oil rises as Hormuz tanker attacks revive supply concerns",
+      "url": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/"
+    },
+    {
+      "baslik": "Bangkok Post Business: Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "url": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+    },
+    {
+      "baslik": "Arab News: Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "url": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Oil prices rise as Hormuz tanker attacks revive supply concerns",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511"
+    },
+    {
+      "baslik": "Anadolu Agency: Winter storm leaves over 660,000 without power across US",
+      "url": "https://www.aa.com.tr/en/americas/winter-storm-leaves-over-660-000-without-power-across-us/4174543"
+    },
+    {
+      "baslik": "Mint: Storm Set to Batter US Northeast, Canceling Hundreds of Flights",
+      "url": "https://www.livemint.com/news/us-news/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights-11798490121684.html"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nasdaq",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nikkei 225, Japan",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+    },
+    {
+      "baslik": "gold-api.com: Gold, per ounce",
+      "url": "https://gold-api.com"
+    },
+    {
+      "baslik": "CoinGecko (PAX Gold, one token per ounce): Gold, per ounce",
+      "url": "https://www.coingecko.com/en/coins/pax-gold"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Gold holds firm in Türkiye despite global slump",
+      "url": "https://www.hurriyetdailynews.com/gold-holds-firm-in-turkiye-despite-global-slump-231130"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Gold falls below $3,600, heads for worst year since 2013",
+      "url": "https://www.aa.com.tr/en/economy/gold-falls-below-3-600-heads-for-worst-year-since-2013/4173514"
+    },
+    {
+      "baslik": "CoinGecko: Bitcoin",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "baslik": "Coinbase: Bitcoin",
+      "url": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+      "baslik": "CoinGecko: Ethereum",
+      "url": "https://www.coingecko.com/en/coins/ethereum"
+    },
+    {
+      "baslik": "Coinbase: Ethereum",
+      "url": "https://www.coinbase.com/price/ethereum"
+    },
+    {
+      "baslik": "US Department of the Treasury: US 10-year yield",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+    },
+    {
+      "baslik": "European Central Bank reference rates (via Frankfurter): Dollar in rupees",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Dollar pauses after rally as investors take Cuba strike in stride",
+      "url": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486"
+    },
+    {
+      "baslik": "Japan Times: Yen falls as U.S. airstrikes against Cuba fuel dollar rally",
+      "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+      "url": "https://www.aa.com.tr/en/economy/odds-of-january-fed-rate-hike-climb-to-89-as-inflation-concerns-persist/4174182"
+    },
+    {
+      "baslik": "European Central Bank: European Central Bank: staff projections",
+      "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+    },
+    {
+      "baslik": "The National, UAE: UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
+    },
+    {
+      "baslik": "The Hindu Business: IIP growth slows to 13-month low of 2.8% in November 2026 due to unfavourable base effect",
+      "url": "https://www.thehindu.com/business/markets/iip-growth-slows-to-13-month-low-of-28-in-november-2026-due-to-unfavourable-base-effect/article71865593.ece"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Somalis ‘concerned’ over Trump’s remittance plan",
+      "url": "https://www.hurriyetdailynews.com/somalis-concerned-over-trumps-remittance-plan-231138"
+    },
+    {
+      "baslik": "BBC Africa: Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "The National, UAE: Kingdom Holding sells $2bn in global stocks including Citi, Meta and Uber",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/"
+    },
+    {
+      "baslik": "Arab News: Kingdom Holding sells $2.07bn in stakes across 12 global companies",
+      "url": "https://www.arabnews.com/business/kingdom-holding-sells-207bn-in-stakes-across-12-global-companies-3018132"
+    },
+    {
+      "baslik": "CBS MoneyWatch: American Airlines, Delta cancel Cuba flights after U.S. strikes",
+      "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+    },
+    {
+      "baslik": "CNBC Top News: American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    },
+    {
+      "baslik": "The Korea Herald: S. Korea to invest W230t in 10-year railway plan",
+      "url": "https://www.koreaherald.com/article/10983246"
+    },
+    {
+      "baslik": "The Korea Times Business: Korea to invest $172 bil. in 10-year railway plan",
+      "url": "https://www.koreatimes.co.kr/business/20261229/korea-to-invest-1724-bil-in-10-year-railway-plan?utm_source=rss"
+    },
+    {
+      "baslik": "Daily Sabah Business: Tourism directly adds $71.4 billion to Turkish economy in 2025",
+      "url": "https://www.dailysabah.com/business/economy/tourism-directly-adds-714-billion-to-turkish-economy-in-2025"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Tourism directly adds $71.4B to Turkish economy in 2025",
+      "url": "https://www.aa.com.tr/en/economy/tourism-directly-adds-714b-to-turkish-economy-in-2025/4174237"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Japan’s Sumitomo Mitsui set to acquire India’s Yes Bank: Reports",
+      "url": "https://www.hurriyetdailynews.com/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports-231096"
+    },
+    {
+      "baslik": "Straits Times Business: Japan’s Sumitomo Mitsui set to acquire India’s Yes Bank: Reports",
+      "url": "https://www.straitstimes.com/business/japans-sumitomo-mitsui-set-to-acquire-indias-yes-bank-reports"
+    },
+    {
+      "baslik": "The Verge AI: Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "baslik": "BBC Business: Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "TechCrunch: Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "baslik": "CNBC Top News: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+      "baslik": "Engadget: Google finally pledges to stop Gemini breaking widely used cryptography",
+      "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+    },
+    {
+      "baslik": "TechCrunch: Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: UK watchdog tells consumers not to share bank details with AI agents",
+      "url": "https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431"
+    },
+    {
+      "baslik": "Anadolu Agency: UK financial watchdog warns against sharing banking passwords with AI agents",
+      "url": "https://www.aa.com.tr/en/europe/uk-financial-watchdog-warns-against-sharing-banking-passwords-with-ai-agents/4174514"
+    },
+    {
+      "baslik": "The Register: Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "baslik": "The Verge AI: Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "baslik": "Daily Sabah Business: Banks' new top priority: Stepping up cyber defenses",
+      "url": "https://www.dailysabah.com/business/tech/banks-new-top-priority-stepping-up-cyber-defenses"
+    },
+    {
+      "baslik": "Mint Technology: Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+      "url": "https://www.livemint.com/technology/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats-11798455700679.html"
+    },
+    {
+      "baslik": "Mint Technology: AI-driven cyber threats make urgent encryption upgrades critical, warn Salesforce CEO Marc Benioff",
+      "url": "https://www.livemint.com/technology/aidriven-cyber-threats-make-urgent-encryption-upgrades-critical-warn-salesforce-ceo-marc-benioff-11798514011559.html"
+    },
+    {
+      "baslik": "Fortune: Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019",
+      "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/"
+    },
+    {
+      "baslik": "Bank of Japan: Bank of Japan: meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "baslik": "Bank of England: Bank of England: rate decision dates",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "baslik": "US Consumer Financial Protection Bureau: background to the lesson",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  ]
+}
