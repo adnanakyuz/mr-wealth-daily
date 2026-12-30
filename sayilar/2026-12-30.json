@@ -1,0 +1,874 @@
+{
+  "tarih": "2026-12-30",
+  "tarihMetni": "Wednesday, 30 December 2026",
+  "sayi": 8,
+  "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
+  "gununOzeti": "U.S. crude inventories rose by 8.5 million barrels, pulling benchmark oil prices down. Airlines canceled Caribbean routes following U.S. airspace bans over Cuba. Meanwhile, Hyundai and Kia settled a nationwide engine defect inquiry for $80 million.",
+  "ikiDakika": [
+    {
+      "konu": "Oil Supplies Rise",
+      "metin": "U.S. crude inventories grew by 8.5 million barrels, sending oil down to $77.96 a barrel. Lower crude costs may reduce fuel expenses for shippers and everyday drivers.",
+      "git": "world"
+    },
+    {
+      "konu": "Caribbean Flight Bans",
+      "metin": "U.S. strikes in Havana prompted airspace bans over Cuba. Canceled flights and rerouted paths could raise operating costs for airlines and increase ticket prices.",
+      "git": "world"
+    },
+    {
+      "konu": "Google AI Code Stolen",
+      "metin": "A hacker stole code for Google's Gemini 4 AI models over Christmas using employee credentials. Stolen architecture data could expose commercial networks to cyber risks.",
+      "git": "tech"
+    },
+    {
+      "konu": "Engine Fire Settlement",
+      "metin": "Hyundai and Kia agreed to pay $80 million over vehicle engine defects across 2.5 million cars. Affected owners may qualify for extended warranties and software upgrades.",
+      "git": "file"
+    },
+    {
+      "konu": "Turkiye Moves S-400s",
+      "metin": "Turkiye moved its Russian air defense systems out of the country to re-enter the F-35 program. New jet sales could boost revenue for U.S. defense contractors.",
+      "git": "world"
+    },
+    {
+      "konu": "AI CEOs Face Congress",
+      "metin": "Tech leaders from Google, Meta, and OpenAI are set to testify before Congress on Feb. 9. Federal regulations could create stricter compliance rules for AI tools.",
+      "git": "tech"
+    },
+    {
+      "konu": "Battery Plant Ownership",
+      "metin": "Samsung SDI took full control of an Indiana battery plant for $751 million. Localized production could help stabilize equipment costs for U.S. power grid projects.",
+      "git": "world"
+    }
+  ],
+  "manset": {
+    "ustBaslik": "AUTOMOTIVE SETTLEMENT",
+    "baslik": "Hyundai and Kia Agree to $80 Million Settlement Over Engine Fires",
+    "spot": "Fifty state attorneys general concluded a multi-state investigation into engine defects that affected 2.5 million vehicles across the United States.",
+    "ozet": [
+      "Manufacturing flaws in four-cylinder engines caused vehicles to stall or catch fire.",
+      "Automakers will provide extended warranties, repairs, and software updates to owners.",
+      "Notice will be mailed to affected vehicle owners in the coming months."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "CYBERSECURITY",
+      "baslik": "Hacker Steals AI Model Code from Google Over Christmas",
+      "spot": "An intruder used compromised employee credentials to copy code for Gemini 4 AI models from a cloud environment."
+    },
+    {
+      "ustBaslik": "CARIBBEAN AVIATION",
+      "baslik": "FAA Bans U.S. Airlines from Cuban Airspace After Strikes",
+      "spot": "Flight cancellations and rerouted routes at major hubs like Miami could increase operating costs and passenger fares."
+    }
+  ],
+  "gununRakami": {
+    "rakam": "$751 million",
+    "metin": "Samsung SDI spent $751 million to buy out Stellantis in their Indiana joint venture, taking full ownership of the battery plant.",
+    "git": "world",
+    "kaynak": {
+      "ad": "The Korea Times Business",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant?utm_source=rss"
+    },
+    "ikinciKaynak": {
+      "ad": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984583"
+    }
+  },
+  "piyasalar": [
+    {
+      "ad": "S&P 500",
+      "deger": "7,393.40",
+      "degisim": "0.34%",
+      "yon": "down",
+      "anahtar": "sp500",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      },
+      "neden": "Tuesday, 29 December. A minor decline in broad stock indexes slightly lowers overall portfolio valuations for U.S. retirement accounts."
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "24,936.33",
+      "degisim": "0.61%",
+      "yon": "down",
+      "anahtar": "nasdaq",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      },
+      "neden": "Tuesday, 29 December. A decline in tech stock indexes slightly trims the value of technology-heavy retirement accounts and investment portfolios."
+    },
+    {
+      "ad": "Nikkei 225, Japan",
+      "deger": "60,755.81",
+      "degisim": "1.4%",
+      "yon": "up",
+      "anahtar": "nikkei",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+      },
+      "neden": "Tuesday, 29 December. Gains in Japanese equities help cushion returns for American investors holding international stock funds."
+    },
+    {
+      "ad": "Gold, per ounce",
+      "deger": "$3,545",
+      "degisim": "1.3%",
+      "yon": "down",
+      "anahtar": "gold",
+      "kaynak": {
+        "ad": "gold-api.com",
+        "url": "https://gold-api.com"
+      },
+      "ikinciKaynak": {
+        "ad": "CoinGecko (PAX Gold, one token per ounce)",
+        "url": "https://www.coingecko.com/en/coins/pax-gold"
+      },
+      "neden": "Lower gold prices reduce holding costs for precious metal investors while indicating steady short-term market calm."
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "$48,833",
+      "degisim": "1.3%",
+      "yon": "up",
+      "anahtar": "btc",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/bitcoin"
+      },
+      "neden": "Slight upward movement in digital assets provides modest gains for diversified crypto portfolios."
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "$1,585",
+      "degisim": "2.5%",
+      "yon": "up",
+      "anahtar": "eth",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/ethereum"
+      },
+      "neden": "Higher token values bring incremental price relief to investors with exposure to decentralized finance assets."
+    },
+    {
+      "ad": "US 10-year yield",
+      "deger": "5.07%",
+      "degisim": "0.03 pt",
+      "yon": "up",
+      "anahtar": "us10y",
+      "kaynak": {
+        "ad": "US Department of the Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      "neden": "Tuesday, 29 December. Increased benchmark Treasury yields nudge up borrowing costs on fixed-rate commercial loans and home mortgages."
+    },
+    {
+      "ad": "Euro in dollars",
+      "deger": "$1.0662",
+      "degisim": "0.14%",
+      "yon": "down",
+      "anahtar": "eurusd",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Tuesday, 29 December. A weaker euro modestly improves buying power for American firms purchasing European goods and services."
+    },
+    {
+      "ad": "Dollar in yen",
+      "deger": "162.79",
+      "degisim": "0.14%",
+      "yon": "up",
+      "anahtar": "usdjpy",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Tuesday, 29 December. A stronger dollar relative to the yen reduces import expenses for U.S. businesses sourcing Japanese components."
+    },
+    {
+      "ad": "Dollar in rupees",
+      "deger": "93.58",
+      "degisim": "0.09%",
+      "yon": "up",
+      "anahtar": "usdinr",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Tuesday, 29 December. A firmer dollar against the rupee lowers the relative expense of U.S. corporate operations based in India."
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "US Federal Reserve",
+      "mevcut": "4.00–4.25%",
+      "beklenti": "The Federal Reserve maintains its target rate at 4.00–4.25%, keeping financing costs elevated for business credit lines."
+    },
+    {
+      "kurum": "European Central Bank",
+      "mevcut": "2.75%",
+      "beklenti": "The European Central Bank benchmark rate stands at 2.75%, preserving moderate borrowing conditions across the euro area."
+    },
+    {
+      "kurum": "Bank of England",
+      "mevcut": "4.00%",
+      "beklenti": "The Bank of England rate remains at 4.00%, sustaining pressure on variable-rate debt in the United Kingdom."
+    },
+    {
+      "kurum": "Bank of Canada",
+      "mevcut": "2.75%",
+      "beklenti": "The Bank of Canada policy rate rests at 2.75%, keeping commercial borrowing costs steady across North American trade networks."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "US Natural Gas Pipeline Exports to Mexico",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "Total U.S. natural gas pipeline exports to Mexico and Canada are projected to average 11.1 Bcf/d in 2027.",
+      "neden": "Rising power sector consumption in Mexico and declining domestic production drive higher demand for U.S. pipeline gas.",
+      "kimDiyor": "U.S. Energy Information Administration in its Short-Term Energy Outlook",
+      "kaynak": {
+        "ad": "US EIA",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664"
+      }
+    },
+    {
+      "konu": "Euro Area GDP Growth",
+      "yon": "yatay",
+      "vade": "2027-2029",
+      "ozet": "Real GDP in the euro area is projected to grow by 1.4% each year from 2027 through 2029.",
+      "neden": "Investments in AI and public spending on defense and infrastructure offset energy shock drags and tighter financing.",
+      "kimDiyor": "European Central Bank staff in December 2026 projections",
+      "kaynak": {
+        "ad": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+      }
+    },
+    {
+      "konu": "Euro Area Inflation",
+      "yon": "asagi",
+      "vade": "2029",
+      "ozet": "Euro area consumer price inflation is expected to return to the 2% target by 2029.",
+      "neden": "Declining energy commodity prices and lagged monetary policy effects gradually cool price pressures.",
+      "kimDiyor": "European Central Bank staff in December 2026 projections",
+      "kaynak": {
+        "ad": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+      }
+    },
+    {
+      "konu": "Turkiye Inflation Rate",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Turkiye's annual inflation rate is forecast to ease to 23.74% by the end of 2027.",
+      "neden": "Slowing monthly consumer price increases and ongoing monetary policy adjustments help reduce annual inflation.",
+      "kimDiyor": "Economists surveyed by Anadolu Agency in December 2026",
+      "kaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/economists-expect-turkiyes-annual-inflation-to-fall-below-30-in-december/4174686"
+      }
+    },
+    {
+      "konu": "UAE Real GDP Growth",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Real GDP growth in the UAE is projected to reach 9.4% in 2027, revised down from a previous estimate of 10.4%.",
+      "neden": "Middle East geopolitical tensions and regional war disruptions weighed on trade, shipping, and tourism expectations.",
+      "kimDiyor": "Central Bank of the UAE in its December 2026 Quarterly Economic Review",
+      "kaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
+      }
+    },
+    {
+      "konu": "Thailand Economic Growth",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "Thailand is targeting real GDP growth of more than 3% in 2027 following an estimated 2.5% expansion in 2026.",
+      "neden": "Government policies aim to boost private investment, support small business credit access, and fund priority industries.",
+      "kimDiyor": "Thailand Deputy Prime Minister and Finance Minister Ekniti Nitithanprapas",
+      "kaynak": {
+        "ad": "VnExpress Business",
+        "url": "https://e.vnexpress.net/news/business/economy/thailand-eyes-gdp-growth-of-over-3-in-2027-5160850.html"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "One story, start to finish",
+    "baslik": "Hyundai and Kia Agree to $80 Million Settlement Over Vehicle Engine Fires",
+    "paragraflar": [
+      "Hyundai and Kia have agreed to pay $80 million to settle claims brought by attorneys general from all 50 states and Washington, D.C. State prosecutors alleged that the automakers sold millions of vehicles with dangerous engine defects and waited years to issue necessary safety recalls.",
+      "The multi-state investigation focused on four-cylinder engines installed in vehicles from model years 2011 to 2017. Prosecutors found that manufacturing flaws could cause engines to stall, seize, or catch fire while parked or in motion. Between 2015 and 2021, the companies issued nine recalls covering 2.5 million vehicles across the country.",
+      "State officials alleged that Hyundai was aware of connecting rod bearing flaws as early as 2012, while Kia learned of similar risks in 2013. Regulators also alleged that the automakers unfairly denied legitimate consumer warranty claims when engines failed. Both companies stated that the agreement involves no admission of wrongdoing.",
+      "Under the terms of the settlement, eligible car owners will receive extended engine warranties and inspection services. The automakers must also install software designed to detect engine damage early and reimburse qualifying out-of-pocket expenses. Affected vehicle owners will receive official notice by mail in the coming months."
+    ],
+    "kutular": [
+      {
+        "baslik": "What is the coverage of the settlement?",
+        "metin": "The settlement covers 2.5 million Hyundai and Kia vehicles from model years 2011 through 2017. Owners can verify recall status and warranty extensions by entering their vehicle identification number on the National Highway Traffic Safety Administration website."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "bolge": "Latin America",
+      "harita": "CU",
+      "etiket": "Aviation",
+      "baslik": "U.S. Airspace Restrictions Over Cuba Disrupt Regional Flights",
+      "metin": "U.S. military strikes on a military facility in Havana prompted the Federal Aviation Administration to ban American carriers from Cuban airspace. Airlines including American Airlines, Delta, Air Canada, and WestJet canceled or rerouted flights across the region. The disruptions created flight delays and baggage backlogs at major hubs like Miami International Airport.",
+      "etki": "Rerouting flights around closed airspace increases fuel burn and operating costs for airlines. These added expenses could eventually lead to higher ticket prices and freight surcharges for Americans traveling or shipping goods to the Caribbean.",
+      "kaynak": {
+        "ad": "CBS MoneyWatch",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+      },
+      "ikinciKaynak": {
+        "ad": "CBC Business",
+        "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "TR",
+      "etiket": "Defense",
+      "baslik": "Turkiye Moves S-400 Systems to Clear Way for F-35 Purchase",
+      "metin": "Turkiye announced that its Russian-made S-400 air defense systems have departed the country. Defense Minister Yasar Guler sent a formal letter regarding the transfer to U.S. Defense Secretary Pete Hegseth. The removal of the systems satisfies a key U.S. requirement for Turkiye to re-enter the F-35 fighter jet program.",
+      "etki": "Resolving long-standing defense disputes between NATO partners opens the door for substantial foreign military sales. Increased aircraft orders could boost revenue and production jobs for U.S. aerospace contractors like Lockheed Martin.",
+      "kaynak": {
+        "ad": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/politics/turkiye-transfers-russian-s-400-systems-pending-us-deal-on-f-35/news"
+      }
+    },
+    {
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Manufacturing",
+      "baslik": "Samsung SDI Takes Full Ownership of Indiana Battery Plant",
+      "metin": "South Korean manufacturer Samsung SDI agreed to buy Stellantis's 49% stake in StarPlus Energy for 1 trillion won ($751 million). The deal gives Samsung SDI complete control over the battery facility in Kokomo, Indiana. The plant is converting production lines to manufacture lithium iron phosphate batteries for energy storage systems.",
+      "etki": "Consolidating ownership allows faster adaptation of manufacturing lines to meet growing energy storage demand. Localized battery production could help stabilize equipment costs for U.S. grid projects and preserve domestic industrial jobs.",
+      "kaynak": {
+        "ad": "The Korea Times Business",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant?utm_source=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10984583"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "KP",
+      "etiket": "Cybersecurity",
+      "baslik": "North Korea Stole Record $7 Billion in Crypto in 2026",
+      "metin": "South Korean intelligence reported that North Korea stole a record $7 billion in cryptocurrency from foreign virtual asset firms this year. The total includes a $6 billion breach at Binance in October that U.S. authorities linked to North Korean hackers. Officials warned that expanding use of artificial intelligence could heighten future cyber risks.",
+      "etki": "Persistent large-scale heists threaten the security framework of digital asset exchanges. Heightened compliance requirements and exchange security upgrades could increase trading fees for American cryptocurrency investors.",
+      "kaynak": {
+        "ad": "RTE Business, Ireland",
+        "url": "https://www.rte.ie/news/world/2026/1230/1604300-north-korea-cryptocurrency/"
+      },
+      "ikinciKaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-231179"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "GB",
+      "etiket": "Retail",
+      "baslik": "UK Discount Retailer Poundstretcher Faces Insolvency Risks",
+      "metin": "British discount chain Poundstretcher filed a notice of intention to appoint administrators to secure breathing room from creditors. The business operates about 300 stores and employs approximately 3,000 staff across the United Kingdom. Shareholder Fortress Investment Group is seeking a buyer as the chain contends with rising operating costs and cash flow strain.",
+      "etki": "Distress among overseas discount retailers highlights broader pressures on consumer spending power. Weakened consumer demand abroad may slow export growth for U.S. suppliers selling products into European retail channels.",
+      "kaynak": {
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "Sky News Business",
+        "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "Energy",
+      "baslik": "Oil Prices Fall as U.S. Crude Inventories Surge",
+      "metin": "Crude oil benchmarks fell more than 1% following data showing an 8.5 million barrel build in U.S. crude stockpiles. Traders looked past reported Houthi attacks on Saudi energy facilities and tanker incidents in the Strait of Hormuz. West Texas Intermediate futures dropped 97 cents to $77.96 a barrel.",
+      "etki": "Rising domestic inventories signal a comfortable near-term oil supply balance in North America. Sustained lower crude prices could reduce gasoline costs at the pump and ease shipping overhead for U.S. businesses.",
+      "kaynak": {
+        "ad": "RTE Business, Ireland",
+        "url": "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/"
+      },
+      "ikinciKaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "KR",
+      "etiket": "Finance",
+      "baslik": "South Korea Blocks Naver-Dunamu Digital Finance Merger",
+      "metin": "South Korean antitrust regulators blocked Naver Financial's proposed $15 billion acquisition of crypto exchange operator Dunamu. The Fair Trade Commission cited concerns that the combined entity would dominate the local won-backed stablecoin market. It marks the first time the agency blocked a deal over cross-market vertical integration risks.",
+      "etki": "Regulatory intervention to prevent stablecoin monopolies highlights tightening global oversight of fintech market structure. Similar antitrust scrutiny could restrict future merger activity among U.S. digital payment and crypto firms.",
+      "kaynak": {
+        "ad": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10984366"
+      },
+      "ikinciKaynak": {
+        "ad": "Straits Times Business",
+        "url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator"
+      }
+    },
+    {
+      "bolge": "Africa",
+      "harita": "NG",
+      "etiket": "Aviation",
+      "baslik": "Sole Survivor of Nigerian Plane Crash Dies from Severe Burns",
+      "metin": "First Officer Benita Ndoms, the only survivor of the XEJet aircraft crash in Owerri, Nigeria, died in hospital. Aviation officials confirmed her passing following treatment for extensive burns. All five crew members on board the Embraer ERJ-145 aircraft have now died as safety investigators examine the flight recorders.",
+      "etki": "Fatal commercial aviation accidents trigger international technical reviews and fleet inspections. Enhanced maintenance requirements and safety audits could marginally increase insurance and operational expenses for regional charter services.",
+      "kaynak": {
+        "ad": "Premium Times Business, Nigeria",
+        "url": "https://www.premiumtimesng.com/business/business-news/935674-only-survivor-of-imo-aircraft-crash-is-dead-minister.html"
+      },
+      "ikinciKaynak": {
+        "ad": "Punch Business, Nigeria",
+        "url": "https://punchng.com/xejet-sowore-mourn-owerri-plane-crash-sole-survivor-benita-ndoms/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Google Reports Hacker Stole AI Model Code",
+      "metin": "Google said an unidentified hacker copied code from two of its AI models on Christmas Eve and Christmas Day. The attacker used an employee credential vulnerability to access a cloud testing environment. Code for Gemini 4 Hydrogen and Gemini 4 Carbon was stolen. Google said it found no evidence of access to customer data or unreleased models. The company is working with the FBI to investigate the intrusion.",
+      "neden": "Stolen software code could allow bad actors to study model architecture, creating new cybersecurity risks for commercial networks.",
+      "kaynak": {
+        "ad": "ABC News Technology",
+        "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+      },
+      "ikinciKaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/tech/google-discloses-code-stolen-from-2-ai-models"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "AI Chief Executives Scheduled to Testify Before Congress",
+      "metin": "Chief executives from top artificial intelligence companies are scheduled to testify before a House committee on Feb. 9. Witnesses include leaders from Google, Meta, OpenAI, Anthropic, and SpaceX. Representative Frank Pallone said Congress must establish enforceable rules for the industry. Public concern regarding AI risks and recent security breaches has increased legislative pressure.",
+      "neden": "New federal regulations could impose strict compliance obligations and security standards on businesses using AI tools.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/leaders-of-top-ai-companies-to-testify-before-congress-in-february-231181"
+      },
+      "ikinciKaynak": {
+        "ad": "Engadget",
+        "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Anthropic Removes Desktop App Inspection Code After Privacy Backlash",
+      "metin": "Anthropic removed an internal module from its Claude Desktop application following user privacy complaints. The feature queried system details on computers running the app between Dec. 15 and Dec. 27. The company said the test affected fewer than 10% of specific user accounts to counter account resale. Anthropic confirmed it is deleting the gathered data and upgrading software release reviews.",
+      "neden": "Undisclosed data collection features in workplace software can create compliance liabilities and damage corporate trust.",
+      "kaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns"
+      },
+      "ikinciKaynak": {
+        "ad": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "etiket": "AI",
+      "baslik": "Singapore Charges Cloud Firm Over Alleged Server Transfer",
+      "metin": "Singapore prosecutors filed criminal charges against cloud computing firm Megaspeed International on Monday. Authorities allege the firm conspired to illegally transfer 576 servers containing Nvidia chips worth about $162 million. The case follows global scrutiny over illicit microchip transfers to mainland China. Singapore is enforcing local laws to protect its standing as a neutral commercial hub.",
+      "neden": "Increased scrutiny in international logistics hubs could complicate hardware procurement and increase vendor checks.",
+      "kaynak": {
+        "ad": "Fortune",
+        "url": "https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges/"
+      },
+      "ikinciKaynak": {
+        "ad": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "etiket": "Semiconductors",
+      "baslik": "Chinese Chip Designers Double in Value During Hong Kong Debuts",
+      "metin": "Semiconductor designers CVA Innovation and XTX Technology surged over 100% in their Hong Kong stock debuts on Wednesday. CVA Innovation raised HK$451.1 million, while XTX Technology raised HK$522 million. CVA designs chips for vehicles and consumer devices. XTX produces memory chips for communications gear and cars.",
+      "neden": "Strong investor demand for Asian chipmakers indicates continued capital flows into regional electronics supply chains.",
+      "kaynak": {
+        "ad": "South China Morning Post Business",
+        "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+      },
+      "ikinciKaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/chinese-chip-firms-cva-innovation-xtx-technology-more-double-in-hong-kong-debuts-6742276"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "etiket": "Cybersecurity",
+      "baslik": "Pakistan Forms Task Force Following Banking Service Disruptions",
+      "metin": "Pakistan established a national cybersecurity task force to counter rising AI-enabled attacks on financial institutions. The central bank warned that preventive system upgrades may cause temporary suspensions of online banking services. Mobile payment users reported difficulties accessing major digital wallet platforms. Officials assured the public that customer bank deposits remain safe.",
+      "neden": "Disruptions to international payment systems may require companies doing business overseas to maintain backup payment channels.",
+      "kaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/artificial-intelligence/pakistan-forms-task-force-to-counter-rising-ai-enabled-cyberattacks-on-financial-institutions/4175608"
+      },
+      "ikinciKaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941"
+      }
+    }
+  ],
+  "ders": {
+    "no": 8,
+    "id": "good-debt-bad-debt",
+    "seviye": 1,
+    "baslik": "Good debt, bad debt",
+    "ozet": "Understanding what debt buys and what it costs is essential to building long-term financial stability.",
+    "paragraflar": [
+      "Debt is a financial tool. Its value depends on what the borrowed money buys and how much the loan costs over time.",
+      "A good debt finances an asset or an investment that yields more income than the total cost of borrowing. A bad debt buys things that lose value or bring in no return, leaving you with interest payments and lower net worth.",
+      "Interest rates, fees, and terms determine the final cost of borrowing. Tax rules on loan interest differ by country. Check your local tax rules before taking out a loan for a business or personal purchase."
+    ],
+    "ornek": {
+      "baslik": "An example",
+      "metin": "Say you borrow $10,000 for your business at an interest cost of $1,200 over one year. Your total cost is $11,200. If that equipment allows you to earn $15,000 in extra revenue, your net gain after paying off the loan is $3,800. Now say you borrow $10,000 at the same $1,200 interest cost to buy a personal item that generates no revenue and declines in value to $6,000. Your total loss from the purchase and loan cost is $5,200."
+    },
+    "bugun": "List your current debts and write down the interest rate and total annual cost for each one.",
+    "kaynak": {
+      "ad": "US Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  },
+  "koseYazilari": [
+    {
+      "kose": "Money at Home",
+      "imza": "The Personal Finance Desk",
+      "baslik": "Why standardizing family support requires realistic funding",
+      "ilham": {
+        "kisi": "Reshma Saujani",
+        "kim": "founder of Girls Who Code and Moms First",
+        "ne": "in commentary on federal childcare policy on December 28, 2026",
+        "kaynak": {
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/12/30/reshma-saujani-trump-pay-stay-at-home-parents-childcare/"
+        }
+      },
+      "paragraflar": [
+        "Reshma Saujani, founder of Moms First and Girls Who Code, argues that a federal childcare proposal fails to address the financial reality of working families. Under the proposal, states could use existing federal childcare funds to pay married stay-at-home parents instead of center-based providers.",
+        "Saujani points out that the policy adds no new money to the existing $12.4 billion federal fund. Shifting current funding to stay-at-home parents creates competition for resources that support low-income working parents, 82% of whom are single parents who do not qualify for the new payments.",
+        "She also notes that the estimated $690 monthly payment replaces only a small fraction of a working parent's wage. Families must carefully evaluate local childcare subsidies and wage trade-offs when making household budget decisions."
+      ]
+    },
+    {
+      "kose": "The Morning Note",
+      "imza": "The Editors",
+      "baslik": "Preparing business systems for autonomous artificial intelligence",
+      "ilham": {
+        "kisi": "Mustafa Suleyman",
+        "kim": "chief executive officer of Microsoft AI",
+        "ne": "in a public outline of technology predictions on December 29, 2026",
+        "kaynak": {
+          "ad": "Daily Sabah Business",
+          "url": "https://www.dailysabah.com/business/tech/microsoft-ai-chief-expects-ai-to-eclipse-human-intelligence-by-2027-end"
+        }
+      },
+      "paragraflar": [
+        "Mustafa Suleyman, chief executive officer of Microsoft AI, warns that artificial intelligence capabilities are advancing faster than regulatory standards. He projects that software models could surpass human intelligence by the end of 2027.",
+        "Suleyman highlights the risks of autonomous AI agents capable of earning income, buying computing power, and operating independently. He calls for international coordination between governments and technology developers to enforce strict safety limits and prevent a loss of human control over advanced software.",
+        "He emphasizes that commercial leaders must prioritize system security protocols over short-term product launches to protect corporate networks and critical infrastructure from automated cyber threats."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Lower crude oil prices could reduce gasoline costs for drivers and lower shipping expenses for U.S. businesses.",
+      "Re-entry of Turkiye into the F-35 program could boost aircraft orders and manufacturing jobs for U.S. aerospace firms."
+    ],
+    "olumsuz": [
+      "Rerouting flights around Cuban airspace could raise operational costs for airlines and trigger higher ticket prices.",
+      "Heightened security and compliance costs following crypto breaches could increase trading fees for American investors."
+    ],
+    "uyari": "These are scenarios, not predictions. This is not investment advice."
+  },
+  "ajanda": [
+    {
+      "gun": "Monday, 4 Jan",
+      "olay": "Turkish Statistical Institute releases December 2026 inflation data",
+      "onem": "orta"
+    },
+    {
+      "gun": "Friday, 22 Jan",
+      "olay": "Bank of Japan Monetary Policy Meeting rate decision",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 28 Jan",
+      "olay": "U.S. Federal Reserve FOMC interest rate decision",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 4 Feb",
+      "olay": "Bank of England Monetary Policy Committee rate decision",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "stablecoin",
+      "aciklama": "A digital currency designed to maintain a steady price by linking its value to a conventional currency like the US dollar."
+    },
+    {
+      "terim": "insolvency",
+      "aciklama": "A financial condition in which a person or business is unable to pay debts as they become due."
+    },
+    {
+      "terim": "futures",
+      "aciklama": "A financial contract obligating a buyer to purchase, or a seller to sell, an asset at a predetermined price on a specified date."
+    },
+    {
+      "terim": "antitrust",
+      "aciklama": "Government laws designed to protect market competition and prevent companies from forming monopolies."
+    }
+  ],
+  "teyitNotlari": [
+    "Unconfirmed Turkish media reports suggested Indonesia agreed to purchase Turkiye's S-400 missile systems, but Indonesian defense officials publicly denied any plan to acquire them.",
+    "Yemeni Houthis claimed they carried out strikes against Saudi energy infrastructure, but Saudi officials did not immediately confirm the attacks.",
+    "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication.",
+    "Google's Gemini wrote this issue and Anthropic's Claude helped to build the paper. We treat both companies like any other."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "CBS MoneyWatch: Hyundai and Kia to pay $80 million in engine fire settlement",
+      "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/"
+    },
+    {
+      "baslik": "ABC News Business: Hyundai and Kia settle with 50 states and DC over engine fire risk",
+      "url": "https://abcnews.com/Business/wireStory/hyundai-kia-settle-50-states-dc-engine-fire-139244357"
+    },
+    {
+      "baslik": "The Korea Times Business: Samsung SDI to take full ownership of US battery plant",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant?utm_source=rss"
+    },
+    {
+      "baslik": "The Korea Herald: Samsung SDI to buy Stellantis' stake in US battery venture for W1tr",
+      "url": "https://www.koreaherald.com/article/10984583"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nasdaq",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nikkei 225, Japan",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+    },
+    {
+      "baslik": "gold-api.com: Gold, per ounce",
+      "url": "https://gold-api.com"
+    },
+    {
+      "baslik": "CoinGecko (PAX Gold, one token per ounce): Gold, per ounce",
+      "url": "https://www.coingecko.com/en/coins/pax-gold"
+    },
+    {
+      "baslik": "CoinGecko: Bitcoin",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "baslik": "Coinbase: Bitcoin",
+      "url": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+      "baslik": "CoinGecko: Ethereum",
+      "url": "https://www.coingecko.com/en/coins/ethereum"
+    },
+    {
+      "baslik": "Coinbase: Ethereum",
+      "url": "https://www.coinbase.com/price/ethereum"
+    },
+    {
+      "baslik": "US Department of the Treasury: US 10-year yield",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+    },
+    {
+      "baslik": "European Central Bank reference rates (via Frankfurter): Dollar in rupees",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "baslik": "US EIA: U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664"
+    },
+    {
+      "baslik": "European Central Bank: European Central Bank: staff projections",
+      "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Economists expect Türkiye's annual inflation to fall below 30% in December",
+      "url": "https://www.aa.com.tr/en/economy/economists-expect-turkiyes-annual-inflation-to-fall-below-30-in-december/4174686"
+    },
+    {
+      "baslik": "The National, UAE: UAE Central Bank cuts 2027 growth forecast to 9.4% but lifts non-oil outlook",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/28/uae-central-bank-cuts-2027-growth-forecast-to-94-but-lifts-non-oil-outlook/"
+    },
+    {
+      "baslik": "VnExpress Business: Thailand eyes GDP growth of over 3% in 2027",
+      "url": "https://e.vnexpress.net/news/business/economy/thailand-eyes-gdp-growth-of-over-3-in-2027-5160850.html"
+    },
+    {
+      "baslik": "CBS MoneyWatch: American Airlines, Delta cancel Cuba flights after U.S. strikes",
+      "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+    },
+    {
+      "baslik": "CBC Business: Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+      "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss"
+    },
+    {
+      "baslik": "Al Jazeera: Turkiye says Russian-made S-400 missile systems have left the country",
+      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"
+    },
+    {
+      "baslik": "Daily Sabah Business: Türkiye transfers Russian S-400 systems pending US deal on F-35",
+      "url": "https://www.dailysabah.com/politics/turkiye-transfers-russian-s-400-systems-pending-us-deal-on-f-35/news"
+    },
+    {
+      "baslik": "RTE Business, Ireland: North Korea stole record €6.5bn in cryptocurrency - Seoul",
+      "url": "https://www.rte.ie/news/world/2026/1230/1604300-north-korea-cryptocurrency/"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+      "url": "https://www.hurriyetdailynews.com/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul-231179"
+    },
+    {
+      "baslik": "BBC Business: Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Sky News Business: Thousands of high street jobs at risk as Poundstretcher nears collapse",
+      "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+    },
+    {
+      "baslik": "RTE Business, Ireland: Oil falls over 1% as investors shrug off recent attacks",
+      "url": "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/"
+    },
+    {
+      "baslik": "The National, UAE: Oil prices drop more than 1% as US inventories increase",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+    },
+    {
+      "baslik": "The Korea Herald: Naver-Dunamu merger blocked over stablecoin monopoly fears",
+      "url": "https://www.koreaherald.com/article/10984366"
+    },
+    {
+      "baslik": "Straits Times Business: South Korea blocks Naver’s US$11 billion takeover of crypto exchange operator",
+      "url": "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator"
+    },
+    {
+      "baslik": "Premium Times Business, Nigeria: Only survivor of Imo aircraft crash is dead – Minister",
+      "url": "https://www.premiumtimesng.com/business/business-news/935674-only-survivor-of-imo-aircraft-crash-is-dead-minister.html"
+    },
+    {
+      "baslik": "Punch Business, Nigeria: XEJet, Sowore mourn Owerri plane crash sole survivor Benita Ndoms",
+      "url": "https://punchng.com/xejet-sowore-mourn-owerri-plane-crash-sole-survivor-benita-ndoms/?utm_source=rss.punchng.com&utm_medium=web"
+    },
+    {
+      "baslik": "ABC News Technology: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+    },
+    {
+      "baslik": "Daily Sabah Business: Google discloses code stolen from 2 AI models",
+      "url": "https://www.dailysabah.com/business/tech/google-discloses-code-stolen-from-2-ai-models"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Leaders of top AI companies to testify before Congress in February",
+      "url": "https://www.hurriyetdailynews.com/leaders-of-top-ai-companies-to-testify-before-congress-in-february-231181"
+    },
+    {
+      "baslik": "Engadget: Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
+    },
+    {
+      "baslik": "Daily Sabah Business: Anthropic removes Claude Desktop code after privacy concerns",
+      "url": "https://www.dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns"
+    },
+    {
+      "baslik": "The Verge AI: Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "baslik": "Fortune: Singapore hits Megaspeed—the company at the center of Nvidia’s China scandal—with criminal charges",
+      "url": "https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges/"
+    },
+    {
+      "baslik": "TechCrunch: Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "baslik": "South China Morning Post Business: Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+      "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
+      "url": "https://www.channelnewsasia.com/business/chinese-chip-firms-cva-innovation-xtx-technology-more-double-in-hong-kong-debuts-6742276"
+    },
+    {
+      "baslik": "Anadolu Agency: Pakistan forms task force to counter rising AI-enabled cyberattacks on financial institutions",
+      "url": "https://www.aa.com.tr/en/artificial-intelligence/pakistan-forms-task-force-to-counter-rising-ai-enabled-cyberattacks-on-financial-institutions/4175608"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Pakistan central bank says financial firms may suspend online services due to cyber risks",
+      "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941"
+    },
+    {
+      "baslik": "Fortune: Girls Who Code founder says motherhood is ‘broken by design.’ Trump’s plan covers about 20% of a paycheck",
+      "url": "https://fortune.com/2026/12/30/reshma-saujani-trump-pay-stay-at-home-parents-childcare/"
+    },
+    {
+      "baslik": "Daily Sabah Business: Microsoft AI chief expects AI to eclipse human intelligence by 2027-end",
+      "url": "https://www.dailysabah.com/business/tech/microsoft-ai-chief-expects-ai-to-eclipse-human-intelligence-by-2027-end"
+    },
+    {
+      "baslik": "Bank of Japan: Bank of Japan: meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "baslik": "US Federal Reserve: US Federal Reserve: meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "baslik": "Bank of England: Bank of England: rate decision dates",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "baslik": "US Consumer Financial Protection Bureau: background to the lesson",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  ]
+}
