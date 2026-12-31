@@ -1,6 +1,16 @@
 {
   "sayilar": [
     {
+      "tarih": "2026-12-31",
+      "tarihMetni": "Thursday, 31 December 2026",
+      "sayi": 9,
+      "baslik": "United States sets new tariff on refined copper",
+      "ders": {
+        "no": 9,
+        "baslik": "How credit card interest really works"
+      }
+    },
+    {
       "tarih": "2026-12-30",
       "tarihMetni": "Wednesday, 30 December 2026",
       "sayi": 8,

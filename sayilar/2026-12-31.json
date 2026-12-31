@@ -1,0 +1,878 @@
+{
+  "tarih": "2026-12-31",
+  "tarihMetni": "Thursday, 31 December 2026",
+  "sayi": 9,
+  "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
+  "gununOzeti": "Washington has imposed fresh tariffs on copper imports and weighed military strikes in the Middle East. Global commodity markets reacted swiftly as crude and industrial metal prices jumped.",
+  "ikiDakika": [
+    {
+      "konu": "Oil jumps on Iran strike risk",
+      "metin": "Crude futures surged as much as 5.9% on reports of possible American strikes. Higher crude benchmarks quickly reach wholesale distributors and could lift retail pump prices.",
+      "git": "world"
+    },
+    {
+      "konu": "Copper tariff takes effect",
+      "metin": "A 15% tariff on refined copper begins on January 1 and doubles in 2028. The nation imports half its copper, meaning higher wiring and equipment expenses for builders.",
+      "git": "file"
+    },
+    {
+      "konu": "Chinese auto ban signed",
+      "metin": "A new law bans imports and sales of Chinese motor vehicles until at least 2042. Removing lower-cost foreign models limits competition and may keep vehicle prices firmer for American buyers.",
+      "git": "world"
+    },
+    {
+      "konu": "Hormuz bypass pipelines double",
+      "metin": "Middle East pipelines bypassing the Strait of Hormuz averaged 5.5 million barrels per day after tanker attacks. Costly overland transport keeps pressure on energy logistics.",
+      "git": "world"
+    },
+    {
+      "konu": "Russia and Ukraine trade prisoners",
+      "metin": "The two sides exchanged 1,400 prisoners during a 48-hour holiday truce. Calmer conditions in Eastern Europe can ease broad geopolitical risk premiums on farm goods and fuel.",
+      "git": "world"
+    },
+    {
+      "konu": "Google reports stolen AI code",
+      "metin": "An intruder stole software code from two Gemini artificial intelligence models over the holidays. The theft shows growing threats to proprietary code and login credentials.",
+      "git": "tech"
+    },
+    {
+      "konu": "Agencies urge encryption update",
+      "metin": "Federal agencies urged firms with sensitive systems to adopt post-quantum cryptography. Older algorithms may soon fail to protect commercial data as artificial intelligence tools advance.",
+      "git": "tech"
+    }
+  ],
+  "manset": {
+    "ustBaslik": "Trade and Industry",
+    "baslik": "United States sets new tariff on refined copper",
+    "spot": "A 15% duty begins on January 1 and doubles in 2028, lifting costs for commercial wiring, electrical equipment, and building projects.",
+    "ozet": [
+      "The 15% import tariff takes effect on January 1, 2027, and rises to 30% in 2028.",
+      "The United States imports roughly half of its annual refined copper needs.",
+      "Current domestic stockpiles cover about one year of national consumption."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Middle East",
+      "baslik": "Oil futures surge as Washington weighs strikes on Iran",
+      "spot": "Crude jumped as much as 5.9% on military strike reports, threatening higher fuel bills for American drivers."
+    },
+    {
+      "ustBaslik": "Trade and Security",
+      "baslik": "United States bans Chinese motor vehicles until 2042",
+      "spot": "A new law prohibits imports and connected parts, limiting competition and keeping car prices firm."
+    }
+  ],
+  "gununRakami": {
+    "rakam": "$500 million",
+    "metin": "Snap agreed to pay up to this amount to settle a teen safety probe brought by 38 state attorneys general.",
+    "git": "tech",
+    "kaynak": {
+      "ad": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    },
+    "ikinciKaynak": {
+      "ad": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    }
+  },
+  "piyasalar": [
+    {
+      "ad": "S&P 500",
+      "deger": "7,331.44",
+      "degisim": "0.84%",
+      "yon": "down",
+      "anahtar": "sp500",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      },
+      "neden": "Wednesday, 30 December. A softer broad stock market trims retirement plan balances and cools equity portfolio gains for long-term investors."
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "24,729.82",
+      "degisim": "0.83%",
+      "yon": "down",
+      "anahtar": "nasdaq",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      },
+      "neden": "Wednesday, 30 December. A decline in major technology shares lowers market valuations across corporate retirement accounts holding tech-focused index funds."
+    },
+    {
+      "ad": "Nikkei 225, Japan",
+      "deger": "61,060.46",
+      "degisim": "0.50%",
+      "yon": "up",
+      "anahtar": "nikkei",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+      },
+      "neden": "Wednesday, 30 December. Gains in Japanese equities support returns for American investors holding international index funds and Asian equity allocations."
+    },
+    {
+      "ad": "Brent crude, per barrel",
+      "deger": "$88.09",
+      "degisim": "2.2%",
+      "yon": "down",
+      "anahtar": "brent",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      "neden": "Tuesday, 29 December. Crude futures jumped after reports that the United States is weighing a fresh round of attacks on Iran."
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "$51,000",
+      "degisim": "4.4%",
+      "yon": "up",
+      "anahtar": "btc",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/bitcoin"
+      },
+      "neden": "Higher digital asset values bolster portfolio balances for individuals holding cryptocurrency reserves in private accounts."
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "$1,638",
+      "degisim": "3.3%",
+      "yon": "up",
+      "anahtar": "eth",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/ethereum"
+      },
+      "neden": "Rising token valuations increase the purchasing power of businesses and individuals transacting across decentralized networks."
+    },
+    {
+      "ad": "US 10-year yield",
+      "deger": "5.06%",
+      "degisim": "0.01 pt",
+      "yon": "down",
+      "anahtar": "us10y",
+      "kaynak": {
+        "ad": "US Department of the Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+      },
+      "neden": "Wednesday, 30 December. A lower government bond yield can help stabilize borrowing benchmarks used by lenders to price commercial debt and fixed mortgages."
+    },
+    {
+      "ad": "Euro in dollars",
+      "deger": "$1.0597",
+      "degisim": "0.61%",
+      "yon": "down",
+      "anahtar": "eurusd",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Wednesday, 30 December. A stronger dollar makes European travel, French wine, and German industrial machinery somewhat less expensive for American buyers."
+    },
+    {
+      "ad": "Dollar in yen",
+      "deger": "162.53",
+      "degisim": "0.16%",
+      "yon": "down",
+      "anahtar": "usdjpy",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Wednesday, 30 December. A firmer yen slightly increases the dollar cost of buying Japanese auto components or traveling to Tokyo for American tourists."
+    },
+    {
+      "ad": "Dollar in rupees",
+      "deger": "93.68",
+      "degisim": "0.11%",
+      "yon": "up",
+      "anahtar": "usdinr",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Wednesday, 30 December. A stronger dollar against the rupee reduces the dollar expense for American companies outsourcing customer service or IT operations to India."
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "US Federal Reserve",
+      "mevcut": "4.00–4.25%",
+      "beklenti": "The Federal Reserve minutes show almost all policymakers expect further rate increases from the current 4.00–4.25% range to combat persistent inflation."
+    },
+    {
+      "kurum": "European Central Bank",
+      "mevcut": "2.75%",
+      "beklenti": "The policy rate of 2.75% anchors European business lending rates as the central bank projects headline inflation to come back down to target in 2029."
+    },
+    {
+      "kurum": "Bank of England",
+      "mevcut": "4.00%",
+      "beklenti": "The Bank Rate remains at 4.00%, keeping borrowing costs steady for United Kingdom mortgages and business credit lines until the February policy decision."
+    },
+    {
+      "kurum": "Bank of Canada",
+      "mevcut": "2.75%",
+      "beklenti": "A benchmark rate of 2.75% provides moderate interest costs for Canadian commercial debt and household credit lines."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Oil",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Brent spot prices are projected to average $85 per barrel in 2027 and fall to $76.94 in the fourth quarter.",
+      "neden": "Recovering Middle East pipeline capacity and building crude stockpiles are expected to create an oil supply surplus.",
+      "kimDiyor": "US Energy Information Administration (EIA), Short-Term Energy Outlook, Dec. 8",
+      "kaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/energy/after-volatile-2026-global-oil-markets-could-see-glut-next-year"
+      }
+    },
+    {
+      "konu": "Global Oil Demand",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "Global oil demand is projected to rebound by 2.2 million bpd in 2027 to 104.4 million bpd.",
+      "neden": "Petrochemical feedstocks are expected to drive demand recovery, while restocking depleted stockpiles could absorb surplus barrels.",
+      "kimDiyor": "International Energy Agency (IEA), Oil Market Report, Dec. 11",
+      "kaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/energy/after-volatile-2026-global-oil-markets-could-see-glut-next-year"
+      }
+    },
+    {
+      "konu": "Euro Area Economic Growth",
+      "yon": "yatay",
+      "vade": "2027-29",
+      "ozet": "Real GDP is projected to grow by 1.4% each year over the period 2027-29.",
+      "neden": "Euro area economic growth will be supported by AI investment and government spending on defence and infrastructure, offsetting the drag from the energy shock and tighter financing conditions.",
+      "kimDiyor": "Eurosystem and ECB staff, Macroeconomic projections, 17 December 2026",
+      "kaynak": {
+        "ad": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+      }
+    },
+    {
+      "konu": "US Interest Rates",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "The median forecast by members of the policymaking committee showed two 25-basis-point hikes in 2027.",
+      "neden": "Inflation remains stubborn and holds well above the Fed's 2% target, with the personal consumption expenditures price index growing at an annual rate of 3.8% in November.",
+      "kimDiyor": "Federal Open Market Committee (FOMC), minutes released December 30, 2026",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+      }
+    },
+    {
+      "konu": "Chinese Inflation",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "China is expected to see easing inflation in 2027.",
+      "neden": "Declines in the manufacturing PMI input price index to 47.1 and output price index to 45.2 point to softer price pressures.",
+      "kimDiyor": "Yu Song, chief China economist at UBS, December 31, 2026",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      }
+    },
+    {
+      "konu": "Chinese Economic Growth",
+      "yon": "yatay",
+      "vade": "2026",
+      "ozet": "Annual economic growth is expected to be around 4.6 per cent.",
+      "neden": "China has successfully completed its main goals and tasks for economic and social development in 2026.",
+      "kimDiyor": "Xi Jinping, President of China, Dec 31, 2026",
+      "kaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "One story, start to finish",
+    "baslik": "A new tariff on refined copper shakes global industrial supply chains",
+    "paragraflar": [
+      "President Donald Trump announced a 15% import tariff on refined copper, taking effect on January 1, 2027. The White House stated that the duty will double to 30% on January 1, 2028. The action follows a national security investigation into copper imports launched in February 2025. Commerce Secretary Howard Lutnick advised the president to move forward with the trade measure. The order aims to lower reliance on foreign suppliers and expand domestic smelting.",
+      "World commodity exchanges reacted immediately to the proclamation on Wednesday evening. London Metal Exchange three-month copper jumped as much as 9.02% during trading, while contracts on the Shanghai Futures Exchange hit their daily limit. Prices had already traded at elevated levels for most of 2026 as anticipation of trade restrictions drew foreign metal into the United States. Ole Hansen of Saxo Bank noted that global competition for the metal is set to intensify.",
+      "The United States relies heavily on foreign sources for basic copper processing. The country imports roughly half of its annual refined copper needs. Domestic processing is limited, with only two operating copper smelters run by Freeport-McMoRan and Rio Tinto. Craig Lang, an analyst at commodities consultancy CRU, noted that current domestic stockpiles stand at around 1.7 million metric tons, which covers about one year of U.S. consumption.",
+      "Chile provides 46% of all refined copper imported into the United States, followed by Canada, Congo, Peru, and Mexico. Overseas suppliers are expected to seek exemptions from the newly imposed duties. Craig Lang noted that the scheduled increase to a 30% tariff in 2028 will likely keep pulling physical metal into American warehouses through 2027. That movement could keep physical availability tight in the rest of the world and keep benchmark prices high.",
+      "For American business owners, higher raw material costs can spread through multiple everyday commercial lines. Copper is an essential component in electrical equipment, power grids, construction wiring, and motor vehicles. A commercial contractor wiring a new building or buying heavy industrial machinery could face higher equipment prices as fabricators pass along the tariff expenses. The White House indicated it will also enter negotiations with trading partners to adjust copper trade terms."
+    ],
+    "kutular": [
+      {
+        "baslik": "What is refined copper?",
+        "metin": "Refined copper is the purified metal produced after raw ore is mined, smelted, and processed. It carries electrical currents with high efficiency. Manufacturers require this grade of metal to produce electrical wiring, circuit boards, transformers, and industrial motors."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "bolge": "Middle East",
+      "harita": "IR",
+      "etiket": "Energy",
+      "baslik": "Oil prices jump on reports of possible US strikes on Iran",
+      "metin": "Crude oil futures surged as much as 5.9% after reports that President Donald Trump is weighing a fresh wave of major strikes on Iran. The Pentagon has options prepared, though the timing and scale remain undecided. Global benchmark Brent is on track for its largest annual gain since 2021 following ten months of war in the region.",
+      "etki": "Higher crude benchmarks quickly reach wholesale fuel distributors. If refinery costs rise, American motorists could see higher prices at the gas pump.",
+      "kaynak": {
+        "ad": "RTE Business, Ireland",
+        "url": "https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      }
+    },
+    {
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Trade",
+      "baslik": "United States bans Chinese motor vehicles until at least 2042",
+      "metin": "President Donald Trump signed the Connected Vehicle Security Act, barring the import, manufacture, and sale of Chinese motor vehicles and connected technology until at least 2042. The legislation allows the Department of Commerce to extend the ban indefinitely. Prohibitions on Chinese heavy-duty trucks and buses were also extended to 2032.",
+      "etki": "Removing low-cost foreign models limits competition in the automobile market. American car buyers may face firmer vehicle prices as a result.",
+      "kaynak": {
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "RTE Business, Ireland",
+        "url": "https://www.rte.ie/news/us/2026/1231/1604379-trump-legislation-chinese-cars/"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "UA",
+      "etiket": "Geopolitics",
+      "baslik": "Russia and Ukraine complete major prisoner swap during holiday truce",
+      "metin": "Russia and Ukraine concluded a two-day exchange of 1,400 prisoners of war along the border with Belarus, trading 700 personnel each. The handover followed a temporary 48-hour holiday ceasefire that took effect Wednesday night. A third two-day truce is planned for next week.",
+      "etki": "Diplomatic openings that cool fighting in Eastern Europe can ease broad geopolitical risk premiums. That shift may calm agricultural and energy supply nerves.",
+      "kaynak": {
+        "ad": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-complete-1-400-prisoner-swap-with-release-of-700-more-servicemen-moscow-says/4176891"
+      }
+    },
+    {
+      "bolge": "Africa",
+      "harita": "ZA",
+      "etiket": "Trade",
+      "baslik": "United States revokes duty-free trade access for South Africa and Rwanda",
+      "metin": "President Donald Trump issued a proclamation ending duty-free trade benefits for South Africa and Rwanda under the African Growth and Opportunity Act, effective January 1. The proclamation determined that both nations no longer satisfy statutory eligibility requirements. The program was extended for other eligible sub-Saharan African nations through 2028.",
+      "etki": "Losing duty-free privileges means imports from these nations face standard US border tariffs. Importers may pass these added customs expenses along to buyers.",
+      "kaynak": {
+        "ad": "Moneyweb, South Africa",
+        "url": "https://www.moneyweb.co.za/news/economy/trump-strips-south-africa-of-agoa-duty-free-access/"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/trump-removes-rwanda-and-south-africa-from-agoa-trade-benefits/4176523"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "CN",
+      "etiket": "Manufacturing",
+      "baslik": "Chinese factory activity contracts for a third straight month",
+      "metin": "China's official manufacturing purchasing managers' index stood at 49.5 in December, marking a third consecutive month below the 50 threshold that divides expansion from contraction. While factory output expanded, subindices tracking new domestic orders and export orders both declined. Smaller and medium-sized manufacturers experienced sharper pullbacks than large firms.",
+      "etki": "Slowing factory orders in the world's second-largest economy reduce global demand for raw industrial materials. That softening can keep downward pressure on broad import prices for American businesses.",
+      "kaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/china-s-factory-activity-contracts-for-3rd-straight-month-as-demand-weakens/4176501"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      }
+    },
+    {
+      "bolge": "Middle East",
+      "harita": "GULF",
+      "etiket": "Shipping",
+      "baslik": "Middle East bypass pipelines double flows amid persistent tanker attacks",
+      "metin": "At least 22 vessels were attacked in the Strait of Hormuz during December, keeping shipping through the passage well below historical averages. In response, crude pipelines bypassing the strait moved an average of about 5.5 million barrels per day between March and November, more than doubling 2025 volumes. Saudi Arabia and the United Arab Emirates are pursuing further pipeline expansion projects.",
+      "etki": "Costly overland pipeline rerouting and elevated maritime insurance rates keep transportation expenses high. Those logistics burdens can feed into final retail energy costs.",
+      "kaynak": {
+        "ad": "US EIA",
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+      },
+      "ikinciKaynak": {
+        "ad": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948"
+      }
+    },
+    {
+      "bolge": "Latin America",
+      "harita": "CU",
+      "etiket": "Diplomacy",
+      "baslik": "United States and Cuba trade accusations at United Nations following Havana strike",
+      "metin": "The United States defended its air strike on a Havana naval shipyard before the United Nations Security Council, stating the action eliminated an offensive drone threat near Florida. Cuban President Miguel Díaz-Canel rejected the allegations and stated the island would not surrender to Washington. Russia and China condemned the military action, while several European allies distanced themselves from the operation.",
+      "etki": "Elevated regional tensions in the Caribbean can add volatility to shipping routes and tourism. Heightened security friction often lifts precautionary holdings of gold and short-term Treasuries.",
+      "kaynak": {
+        "ad": "El Pais in English",
+        "url": "https://english.elpais.com/international/2026-12-30/diaz-canel-asserts-that-cuba-will-not-bow-down-surrender-or-kneel-to-the-united-states.html"
+      },
+      "ikinciKaynak": {
+        "ad": "MercoPress",
+        "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+      }
+    },
+    {
+      "bolge": "Oceania",
+      "harita": "AU",
+      "etiket": "Cybersecurity",
+      "baslik": "Australian grocer Woolworths reports 1 billion Australian dollar sales loss from cyberattack",
+      "metin": "Australian grocer Woolworths said cyberattacks had cost it about A$1 billion ($647.20m) in sales between December 8 and 30. Hackers breached customer data in early December, forcing the company to shut down online shopping and loyalty services during peak holiday trade. The retailer expects its core retail systems to be operational by the end of January.",
+      "etki": "System disruptions illustrate the direct financial hazards commercial cyber breaches pose to retail supply chains. American merchants facing comparable digital threats face steep operational costs to safeguard customer order flows.",
+      "kaynak": {
+        "ad": "RTE Business, Ireland",
+        "url": "https://www.rte.ie/news/business/2026/1231/1604387-woolworths-loses-1-billion-in-sales-to-cyberattacks/"
+      },
+      "ikinciKaynak": {
+        "ad": "ABC Australia Business",
+        "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Google reports stolen code from two Gemini artificial intelligence models",
+      "metin": "Google said an attacker stole software code from two of its artificial intelligence models on Christmas Eve and Christmas Day. The intrusion took code from Gemini 4 Hydrogen and Gemini 4 Carbon during cloud testing. Google said the intruder used an employee credential to access the testing environment. The company reported no signs of model tampering or unauthorized access to customer data.",
+      "neden": "A theft of core proprietary software may erode corporate competitive leads. For business users, it underscores the need to guard employee login credentials.",
+      "kaynak": {
+        "ad": "CBC Business",
+        "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "ABC News Technology",
+        "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "Cybersecurity",
+      "baslik": "Federal security agencies urge faster transition to new encryption standards",
+      "metin": "The National Security Agency and other federal agencies urged companies managing sensitive systems to speed up their shift to post-quantum cryptography. Officials warned that advances in artificial intelligence make older encryption algorithms easier to break. Three legacy mathematical methods were singled out for immediate mitigation. OpenAI and Anthropic stated they separately found weaknesses in internet cryptography during testing of unreleased models.",
+      "neden": "Older security protocols may soon fail to protect commercial data. Companies handling sensitive transactions or customer records may need to plan IT upgrades sooner than anticipated.",
+      "kaynak": {
+        "ad": "CBS Technology",
+        "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+      },
+      "ikinciKaynak": {
+        "ad": "Engadget",
+        "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI Regulation",
+      "baslik": "Congressional panel calls chief executives of leading AI firms to testify",
+      "metin": "Leaders of the largest artificial intelligence companies have agreed to testify before the House Energy and Commerce Committee on February 9. Incoming committee chair Representative Frank Pallone announced that the witnesses will include Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai, and Mark Zuckerberg. Democratic lawmakers are seeking mandatory safety standards, enhanced cybersecurity rules, and stronger protections for workers. Democrats take control of both congressional chambers on Sunday.",
+      "neden": "Federal rules could soon place compliance requirements on commercial artificial intelligence tools. That may raise operating costs for providers and alter terms for corporate clients.",
+      "kaynak": {
+        "ad": "ABC News Business",
+        "url": "https://abcnews.com/Business/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240532"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI Security",
+      "baslik": "Anthropic reports blocking a network intrusion attempt",
+      "metin": "Anthropic Chief Executive Dario Amodei said the company thwarted an attempted intrusion into its systems this week. The statement came one day after Google disclosed the theft of code from two of its models. Amodei noted that catching attacks can still involve luck and called for greater industry investment in security. Former RAND researcher Sella Nevo noted that other labs might suffer breaches without detecting them.",
+      "neden": "Artificial intelligence labs are prime targets for cyber espionage. When tools are breached, the commercial applications that businesses rely on can face operational disruption.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen-231236"
+      },
+      "ikinciKaynak": {
+        "ad": "Daily Sabah Business",
+        "url": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "Social Media",
+      "baslik": "Snap agrees to settle state child safety investigation for up to $500 million",
+      "metin": "Snap Inc. agreed to pay up to $500 million to settle claims brought by a coalition of 38 attorneys general regarding teenage safety. The company will initially pay $350 million spread over eight yearly installments, with the sum rising if more states join. Snap will introduce default parental controls, automatic image blurring for sensitive material, and daily screen time limits. The agreement is scheduled to take effect on February 1.",
+      "neden": "Stricter state enforcement is forcing digital platforms to alter default features. Companies advertising to younger audiences may see changes in user engagement patterns.",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+      },
+      "ikinciKaynak": {
+        "ad": "BBC Technology",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "Digital Assets",
+      "baslik": "Cryptocurrency theft losses climbed above nine billion dollars in 2026",
+      "metin": "Losses from cryptocurrency thefts reached record levels in 2026, according to blockchain tracking services. DefiLlama reported $9.06 billion in total losses across 471 incidents, up from $2.72 billion in 2025. An October attack on the Binance exchange alone accounted for roughly $6.36 billion. Chainalysis, which includes individual wallet thefts, estimated total stolen funds exceeded $10 billion.",
+      "neden": "Large-scale thefts and software exploits continue to challenge digital asset safety. Businesses holding digital tokens or accepting crypto payments face substantial counterparty risks.",
+      "kaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/economy/crypto-hacking-losses-more-than-triple-to-record-906b-in-2026/4176453"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+      }
+    }
+  ],
+  "ders": {
+    "no": 9,
+    "id": "how-credit-card-interest-really-works",
+    "seviye": 1,
+    "baslik": "How credit card interest really works",
+    "ozet": "Minimum payments preserve your debt rather than clearing it.",
+    "paragraflar": [
+      "Credit card issuers calculate interest on your daily balance. When you carry a balance, each billing cycle adds a fresh finance charge. The issuer sets your minimum monthly payment just high enough to cover that interest fee plus a tiny sliver of principal.",
+      "Paying only the minimum keeps the account current. It protects your credit score from late marks. Yet it leaves almost the entire original debt untouched. The next month, the bank charges interest again on nearly the same sum.",
+      "Card agreements and fee structures vary by lender and jurisdiction. Always check your specific card agreement for exact terms. To stop the cycle, you must pay well above the minimum required amount."
+    ],
+    "ornek": {
+      "baslik": "An example",
+      "metin": "Say you owe $3000 on a card. In a billing month, the bank adds $60 in interest charges. Your minimum monthly payment is set at $75. If you pay $75, exactly $15 goes toward your actual debt. Your new balance drops only to $2985. Now suppose you pay $200 instead. The same $60 goes to interest, but $140 reduces your principal. Your new balance falls to $2860."
+    },
+    "bugun": "Check your latest credit card statement to see how much of your last payment went to interest.",
+    "kaynak": {
+      "ad": "US Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  },
+  "koseYazilari": [
+    {
+      "kose": "The Market Compass",
+      "imza": "The Markets Desk",
+      "baslik": "The real limit on artificial intelligence",
+      "ilham": {
+        "kisi": "Antonio Neri",
+        "kim": "Chief Executive Officer of Hewlett Packard Enterprise",
+        "ne": "in an interview with The Register published in late December 2026",
+        "kaynak": {
+          "ad": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+        }
+      },
+      "paragraflar": [
+        "Fears of an artificial intelligence bubble miss the practical problem facing the tech sector. That is the view of Antonio Neri. In his assessment, customer appetite for computing power remains genuine and durable through the decade.",
+        "The genuine bottleneck is capital. Building server networks and data centers requires staggering sums of money. With borrowing costs elevated and inflation persistent, investors may hesitate to fund every ambitious construction plan.",
+        "Neri argues that the technology itself is sound. The question for business owners watching tech budgets is whether developers can secure enough financing to finish the infrastructure they have promised."
+      ]
+    },
+    {
+      "kose": "The Morning Note",
+      "imza": "The Editors",
+      "baslik": "Beyond the race for larger models",
+      "ilham": {
+        "kisi": "Debjani Ghosh",
+        "kim": "Distinguished Fellow at NITI Aayog",
+        "ne": "in a public message shared on social media on December 31, 2026",
+        "kaynak": {
+          "ad": "Mint Technology",
+          "url": "https://www.livemint.com/technology/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-property-and-computing-access-debjani-ghosh-11798694488243.html"
+        }
+      },
+      "paragraflar": [
+        "The contest among technology developers is moving past pure model performance. That is the perspective of Debjani Ghosh. She argues that the next phase of competition will depend on defensive fundamentals rather than raw algorithmic size.",
+        "Ghosh points out that commercial resilience will hinge on cybersecurity, intellectual property rights, and access to hardware. Recent network intrusions and disputes over training data show that proprietary tools face constant operational threats.",
+        "For business operators relying on commercial software, the lesson is straightforward. A service is only as dependable as the safeguards that protect its code and underlying computing access."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Diplomatic truces and prisoner swaps in Eastern Europe could help ease agricultural and energy supply disruptions.",
+      "Expanding overland pipelines in the Middle East may maintain oil flows even if shipping through waterways remains restricted."
+    ],
+    "olumsuz": [
+      "Military strikes on Iran could disrupt Middle Eastern oil production and push domestic gasoline prices higher.",
+      "New tariffs on refined copper may raise costs for domestic builders, electrical equipment makers, and power grid operators."
+    ],
+    "riskler": "Escalating security confrontations in oil-producing regions and rising import duties pose immediate cost risks for fuel, construction supplies, and digital infrastructure.",
+    "uyari": "These are scenarios, not predictions. This is not investment advice."
+  },
+  "ajanda": [
+    {
+      "gun": "Friday, 1 Jan",
+      "olay": "United States tariffs of 15% take effect on imports of refined copper and copper alloys.",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Monday, 18 Jan",
+      "olay": "China's National Bureau of Statistics releases full-year 2026 GDP growth figures.",
+      "onem": "orta"
+    },
+    {
+      "gun": "Friday, 22 Jan",
+      "olay": "Bank of Japan concludes its monetary policy meeting and publishes its Outlook Report.",
+      "onem": "orta"
+    },
+    {
+      "gun": "Thursday, 28 Jan",
+      "olay": "Federal Reserve Federal Open Market Committee concludes its two-day interest rate meeting.",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 4 Feb",
+      "olay": "Bank of England Monetary Policy Committee announces its Bank Rate decision and Monetary Policy Report.",
+      "onem": "orta"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "smelter",
+      "aciklama": "An industrial processing facility that applies heat and chemical agents to raw ore in order to extract pure metal."
+    },
+    {
+      "terim": "purchasing managers index",
+      "aciklama": "A monthly economic gauge derived from surveys of commercial supply executives, showing whether operational activity is growing or shrinking."
+    },
+    {
+      "terim": "duty-free",
+      "aciklama": "A trade classification allowing imported merchandise to cross borders without the assessment of standard customs duties."
+    },
+    {
+      "terim": "counterparty risk",
+      "aciklama": "The danger that the other party participating in a trade or contract will fail to honor their side of the bargain."
+    }
+  ],
+  "teyitNotlari": [
+    "While the Russian Defense Ministry stated that Russia and Ukraine completed the second phase of a 1,400-prisoner exchange on Thursday, Ukraine had not yet formally confirmed the day's swap.",
+    "Annual price gains for Brent crude differ slightly across reports, with RTE noting an advance of 45% for 2026 and CNBC reporting a gain of 47%.",
+    "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication.",
+    "Google's Gemini wrote this issue and Anthropic's Claude helped to build the paper. We treat both companies like any other."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "RTE Business, Ireland: Trump hits refined copper imports with 15% tariff",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604403-trump-hits-refined-copper-imports-with-15-tariff/"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Trump hits refined copper imports with 15% tariff",
+      "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571"
+    },
+    {
+      "baslik": "Japan Times: Trump hits refined copper imports with 15% import tariff",
+      "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/"
+    },
+    {
+      "baslik": "The National, UAE: Copper surges as Trump imposes 15% tariff and signs Chinese car ban into law",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    },
+    {
+      "baslik": "CNBC Top News: Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    },
+    {
+      "baslik": "BBC Technology: Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nasdaq",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nikkei 225, Japan",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Brent crude, per barrel",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
+    {
+      "baslik": "RTE Business, Ireland: Oil up 5% after report US is weighing new Iran strikes",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/"
+    },
+    {
+      "baslik": "CNBC Top News: Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+      "baslik": "CoinGecko: Bitcoin",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "baslik": "Coinbase: Bitcoin",
+      "url": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+      "baslik": "CoinGecko: Ethereum",
+      "url": "https://www.coingecko.com/en/coins/ethereum"
+    },
+    {
+      "baslik": "Coinbase: Ethereum",
+      "url": "https://www.coinbase.com/price/ethereum"
+    },
+    {
+      "baslik": "US Department of the Treasury: US 10-year yield",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+    },
+    {
+      "baslik": "European Central Bank reference rates (via Frankfurter): Dollar in rupees",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "baslik": "Daily Sabah Business: After volatile 2026, global oil markets could see glut next year",
+      "url": "https://www.dailysabah.com/business/energy/after-volatile-2026-global-oil-markets-could-see-glut-next-year"
+    },
+    {
+      "baslik": "European Central Bank: European Central Bank: staff projections",
+      "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+    },
+    {
+      "baslik": "CNBC Top News: Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+    },
+    {
+      "baslik": "CNBC Top News: China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Xi says China attains year's major economic goals, expects growth of about 4.6%",
+      "url": "https://www.channelnewsasia.com/asia/xi-says-china-attains-major-economic-goals-6744661"
+    },
+    {
+      "baslik": "BBC Business: Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "RTE Business, Ireland: US President bans Chinese cars for 15 years",
+      "url": "https://www.rte.ie/news/us/2026/1231/1604379-trump-legislation-chinese-cars/"
+    },
+    {
+      "baslik": "BBC World: New year ceasefire between Russia and Ukraine appears to be holding",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Anadolu Agency: Russia, Ukraine complete 1,400-prisoner swap with release of 700 more servicemen, Moscow says",
+      "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-complete-1-400-prisoner-swap-with-release-of-700-more-servicemen-moscow-says/4176891"
+    },
+    {
+      "baslik": "Moneyweb, South Africa: Trump strips South Africa of Agoa duty-free access",
+      "url": "https://www.moneyweb.co.za/news/economy/trump-strips-south-africa-of-agoa-duty-free-access/"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Trump removes Rwanda and South Africa from AGOA trade benefits",
+      "url": "https://www.aa.com.tr/en/economy/trump-removes-rwanda-and-south-africa-from-agoa-trade-benefits/4176523"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: China’s factory activity contracts for 3rd straight month as demand weakens",
+      "url": "https://www.aa.com.tr/en/economy/china-s-factory-activity-contracts-for-3rd-straight-month-as-demand-weakens/4176501"
+    },
+    {
+      "baslik": "US EIA: Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684"
+    },
+    {
+      "baslik": "Anadolu Agency: At least 22 vessels attacked in Strait of Hormuz in December, maritime security report says",
+      "url": "https://www.aa.com.tr/en/us-israel-iran-war/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-maritime-security-report-says/4176948"
+    },
+    {
+      "baslik": "El Pais in English: Díaz-Canel asserts that Cuba will not ‘bow down, surrender, or kneel’ to the United States",
+      "url": "https://english.elpais.com/international/2026-12-30/diaz-canel-asserts-that-cuba-will-not-bow-down-surrender-or-kneel-to-the-united-states.html"
+    },
+    {
+      "baslik": "MercoPress: US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
+      "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+      "baslik": "RTE Business, Ireland: Woolworths loses $1 billion in sales to cyberattacks",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604387-woolworths-loses-1-billion-in-sales-to-cyberattacks/"
+    },
+    {
+      "baslik": "ABC Australia Business: Woolworths reveals $1 billion cost of cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+    },
+    {
+      "baslik": "CBC Business: Google says hacker stole code of 2 Gemini AI models in data breach",
+      "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+    },
+    {
+      "baslik": "ABC News Technology: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+    },
+    {
+      "baslik": "CBS Technology: NSA urges some companies to upgrade encryption due to AI attacks",
+      "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+    },
+    {
+      "baslik": "Engadget: US lists which cybersecurity standards are most at risk from AI cracking",
+      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/"
+    },
+    {
+      "baslik": "ABC News Business: Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+      "url": "https://abcnews.com/Business/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240532"
+    },
+    {
+      "baslik": "CNBC Technology: House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Anthropic CEO says hack prevented, days after Google code stolen",
+      "url": "https://www.hurriyetdailynews.com/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen-231236"
+    },
+    {
+      "baslik": "Daily Sabah Business: Anthropic says hack thwarted, pledges to improve security",
+      "url": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: Crypto hacking losses more than triple to record $9.06B in 2026",
+      "url": "https://www.aa.com.tr/en/economy/crypto-hacking-losses-more-than-triple-to-record-906b-in-2026/4176453"
+    },
+    {
+      "baslik": "CNBC Top News: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    },
+    {
+      "baslik": "The Register: HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+    },
+    {
+      "baslik": "Mint Technology: AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh",
+      "url": "https://www.livemint.com/technology/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-property-and-computing-access-debjani-ghosh-11798694488243.html"
+    },
+    {
+      "baslik": "Bank of Japan: Bank of Japan: meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "baslik": "US Federal Reserve: US Federal Reserve: meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "baslik": "Bank of England: Bank of England: rate decision dates",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "baslik": "US Consumer Financial Protection Bureau: background to the lesson",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  ]
+}
