@@ -1,6 +1,16 @@
 {
   "sayilar": [
     {
+      "tarih": "2027-01-01",
+      "tarihMetni": "Friday, 1 January 2027",
+      "sayi": 10,
+      "baslik": "United States Increases Tariffs on Canadian Passenger Vehicles to 35%",
+      "ders": {
+        "no": 10,
+        "baslik": "Net Worth in Five Minutes"
+      }
+    },
+    {
       "tarih": "2026-12-31",
       "tarihMetni": "Thursday, 31 December 2026",
       "sayi": 9,

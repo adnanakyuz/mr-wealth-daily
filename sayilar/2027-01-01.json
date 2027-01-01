@@ -1,0 +1,888 @@
+{
+  "tarih": "2027-01-01",
+  "tarihMetni": "Friday, 1 January 2027",
+  "sayi": 10,
+  "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
+  "gununOzeti": "The United States raised tariffs on Canadian passenger vehicles to 35%. Meanwhile, the White House is considering military strikes against Iran, while the US dollar recorded its strongest annual performance since 2015.",
+  "ikiDakika": [
+    {
+      "konu": "Canadian auto tariffs",
+      "metin": "The United States raised tariffs on Canadian passenger vehicles and parts to 35%. Importers pay these duties directly, which could drive up assembly costs and consumer car prices.",
+      "git": "file"
+    },
+    {
+      "konu": "Iran strike options",
+      "metin": "President Donald Trump met security advisers to discuss potential strikes on Iran. Renewed military action in the Strait of Hormuz could disrupt global oil supply and raise gasoline prices.",
+      "git": "world"
+    },
+    {
+      "konu": "China connected car ban",
+      "metin": "A new law bans connected vehicles linked to China, Russia, Iran, and North Korea until 2042. Limiting lower-cost electric options may keep vehicle prices higher in the United States.",
+      "git": "world"
+    },
+    {
+      "konu": "Strong dollar performance",
+      "metin": "The US dollar index gained roughly 9% in 2026. A stronger dollar lowers foreign travel costs for Americans but makes exported American products more expensive abroad.",
+      "git": "markets"
+    },
+    {
+      "konu": "Google AI code breach",
+      "metin": "Google disclosed that an unauthorized intruder copied code for two Gemini 4 AI models over Christmas. The company noted customer data and model weights were not tampered with.",
+      "git": "tech"
+    },
+    {
+      "konu": "New York AI rules",
+      "metin": "Frontier AI developers in New York must now report critical safety incidents within 72 hours. Stricter compliance demands could increase developer overhead and enterprise subscription rates.",
+      "git": "tech"
+    },
+    {
+      "konu": "Mortgage rate outlook",
+      "metin": "Thirty-year mortgage rates are expected to average 6.8% in 2027. Moderating economic growth may help pull borrowing costs down from their autumn highs.",
+      "git": "outlook"
+    }
+  ],
+  "manset": {
+    "ustBaslik": "Trade Policy",
+    "baslik": "United States Increases Tariffs on Canadian Passenger Vehicles to 35%",
+    "spot": "President Donald Trump signed a proclamation raising US tariffs on Canadian passenger cars and core auto parts from 25% to 35%.",
+    "ozet": [
+      "Tariffs on Canadian passenger cars and core components rise from 25% to 35%.",
+      "Importing businesses pay duties directly when goods clear border customs control.",
+      "Higher manufacturing expenses across integrated supply chains could raise showroom sticker prices."
+    ]
+  },
+  "ikinciMansetler": [
+    {
+      "ustBaslik": "Middle East",
+      "baslik": "White House Weighs Military Strikes on Iran",
+      "spot": "Advisers discussed military options as nuclear talks remain stalled and attacks on shipping continue in the Strait of Hormuz."
+    },
+    {
+      "ustBaslik": "Automotive Regulation",
+      "baslik": "United States Bans Connected Vehicles from China for 15 Years",
+      "spot": "A new federal law prohibits importing, assembling, or selling connected vehicles tied to China, Russia, Iran, and North Korea until 2042."
+    }
+  ],
+  "gununRakami": {
+    "rakam": "$500 million",
+    "metin": "Annual revenue threshold above which AI developers face extra quarterly reporting rules under New York state law.",
+    "git": "tech",
+    "kaynak": {
+      "ad": "Channel NewsAsia Business",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+    },
+    "ikinciKaynak": {
+      "ad": "Mint Technology",
+      "url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+    }
+  },
+  "piyasalar": [
+    {
+      "ad": "S&P 500",
+      "deger": "7,331.44",
+      "degisim": "0.84%",
+      "yon": "down",
+      "anahtar": "sp500",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      },
+      "neden": "Wednesday, 30 December. Today's sources give no confirmed reason for the move."
+    },
+    {
+      "ad": "Nasdaq",
+      "deger": "24,493.17",
+      "degisim": "0.96%",
+      "yon": "down",
+      "anahtar": "nasdaq",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+      },
+      "neden": "Thursday, 31 December. Technology index valuations set the baseline cost for equity financing across software and electronics firms. For individual savers, changes across the tech sector shape performance in growth-oriented portfolios."
+    },
+    {
+      "ad": "Nikkei 225, Japan",
+      "deger": "61,060.46",
+      "degisim": "0.50%",
+      "yon": "up",
+      "anahtar": "nikkei",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+      },
+      "neden": "Wednesday, 30 December. Japanese equity levels influence returns for American households invested in developed-market international funds. They also affect the corporate valuations of major Asian suppliers providing industrial equipment to American firms."
+    },
+    {
+      "ad": "Brent crude, per barrel",
+      "deger": "$88.09",
+      "degisim": "2.2%",
+      "yon": "down",
+      "anahtar": "brent",
+      "kaynak": {
+        "ad": "FRED, Federal Reserve Bank of St. Louis",
+        "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      },
+      "neden": "Tuesday, 29 December. Wholesale crude prices set baseline expenses for industrial transportation and commercial aviation. Lower spot quotes can help hold down fuel distribution overhead for domestic freight carriers."
+    },
+    {
+      "ad": "Gold, per ounce",
+      "deger": "$3,578",
+      "degisim": "0.54%",
+      "yon": "up",
+      "anahtar": "gold",
+      "kaynak": {
+        "ad": "gold-api.com",
+        "url": "https://gold-api.com"
+      },
+      "ikinciKaynak": {
+        "ad": "CoinGecko (PAX Gold, one token per ounce)",
+        "url": "https://www.coingecko.com/en/coins/pax-gold"
+      },
+      "neden": "Higher bullion prices offer a defensive asset for conservative personal balance sheets. For commercial businesses, raw metal costs affect jewelers, electronics producers, and industrial fabricators."
+    },
+    {
+      "ad": "Bitcoin",
+      "deger": "$49,534",
+      "degisim": "2.9%",
+      "yon": "down",
+      "anahtar": "btc",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/bitcoin"
+      },
+      "neden": "Digital asset values set the collateral base for specialized loan facilities and institutional digital funds. For retail holders, crypto pricing shifts determine available household cash reserves."
+    },
+    {
+      "ad": "Ethereum",
+      "deger": "$1,617",
+      "degisim": "1.3%",
+      "yon": "down",
+      "anahtar": "eth",
+      "kaynak": {
+        "ad": "CoinGecko",
+        "url": "https://www.coingecko.com/en/coins/ethereum"
+      },
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/ethereum"
+      },
+      "neden": "Network token pricing sets transaction expenses for smart contracts and decentralized business applications. For investors, these valuations determine the dollar volume committed to automated finance protocols."
+    },
+    {
+      "ad": "Euro in dollars",
+      "deger": "$1.0585",
+      "degisim": "0.11%",
+      "yon": "down",
+      "anahtar": "eurusd",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Thursday, 31 December. A softer euro makes European travel, leisure, and imported consumer goods more affordable for American families. At the same time, American companies operating abroad convert foreign revenues into fewer dollars."
+    },
+    {
+      "ad": "Dollar in yen",
+      "deger": "162.60",
+      "degisim": "0.04%",
+      "yon": "up",
+      "anahtar": "usdjpy",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Thursday, 31 December. The current yen exchange rate lowers the retail cost of Japanese vehicles, cameras, and consumer electronics for American buyers. It also gives American business travelers and vacationers increased purchasing power in Tokyo."
+    },
+    {
+      "ad": "Dollar in rupees",
+      "deger": "93.53",
+      "degisim": "0.16%",
+      "yon": "down",
+      "anahtar": "usdinr",
+      "kaynak": {
+        "ad": "European Central Bank reference rates (via Frankfurter)",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+      },
+      "neden": "Thursday, 31 December. A firm dollar against the Indian rupee lowers the dollar cost of offshore business services and imported textile goods. American travelers visiting South Asia also benefit from increased purchasing power."
+    }
+  ],
+  "faiz": [
+    {
+      "kurum": "US Federal Reserve",
+      "mevcut": "4.00–4.25%",
+      "beklenti": "The Federal Reserve raised rates by a cumulative 50 basis points late in 2026, and minutes show most officials expect further hikes in 2027. This stance keeps borrowing costs high for business lines of credit and adjustable mortgages."
+    },
+    {
+      "kurum": "European Central Bank",
+      "mevcut": "2.75%",
+      "beklenti": "The European Central Bank benchmark rate stands at 2.75%, leaving borrowing conditions across the euro area tighter than in recent years. This moderate rate environment balances regional inflation management against modest industrial growth."
+    },
+    {
+      "kurum": "Bank of England",
+      "mevcut": "4.00%",
+      "beklenti": "The Bank of England holds its key rate at 4.00% to manage lingering consumer price pressures. High policy rates keep variable-rate mortgages elevated for property owners across the United Kingdom."
+    },
+    {
+      "kurum": "Bank of Canada",
+      "mevcut": "2.75%",
+      "beklenti": "The Bank of Canada policy rate remains at 2.75%, keeping commercial loan rates steady for businesses across the northern border. This steady posture helps manage consumer credit while monitoring cross-border trade tensions."
+    }
+  ],
+  "beklentiler": [
+    {
+      "konu": "Global food prices",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "Strong El Niño conditions could raise global food commodity prices by up to 9%, with the price peak occurring about sixteen months after the weather event begins.",
+      "neden": "Severe droughts in southern Africa and Asia alongside excessive rainfall in South America disrupt crop harvests and complicate ocean shipping routes.",
+      "kimDiyor": "Sarah Kapnick, Managing Director and Global Head of Climate Advisory at JPMorgan, in an investor note",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+      }
+    },
+    {
+      "konu": "United States mortgage rates",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "The average rate on thirty-year fixed residential mortgages is expected to move into the 6% range, averaging 6.8% over the year.",
+      "neden": "Gradual moderation in overall economic conditions is projected to pull long-term borrowing costs down from their autumn peaks.",
+      "kimDiyor": "Lawrence Yun, Chief Economist for the National Association of Realtors",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+      }
+    },
+    {
+      "konu": "United States home prices",
+      "yon": "yukari",
+      "vade": "2027",
+      "ozet": "National home prices are forecast to increase by 1.2% in 2027, trailing general inflation for a third straight year.",
+      "neden": "Expanding inventory and hesitant buyer demand are expected to push sellers toward competitive listing prices while low-rate lock-in persists.",
+      "kimDiyor": "Danielle Hale, Chief Economist at Realtor.com",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+      }
+    },
+    {
+      "konu": "British household energy bills",
+      "yon": "asagi",
+      "vade": "Spring 2027",
+      "ozet": "Typical household energy bills in England, Scotland, and Wales are forecast to fall by less than 1%, or £18 a year, leaving annual costs near £2,148.",
+      "neden": "Wholesale natural gas prices have eased, but the savings are largely absorbed by the rising expense of upgrading national electricity grids.",
+      "kimDiyor": "Craig Lowrey, Retail Markets Principal at energy consultancy Cornwall Insight",
+      "kaynak": {
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "konu": "Chinese inflation",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Inflationary pressures across the Chinese economy are projected to ease throughout 2027.",
+      "neden": "Sub-indexes for manufacturing input and output prices declined in December, reflecting weaker industrial demand and a prolonged property slump.",
+      "kimDiyor": "Yu Song, Chief China Economist at UBS, on CNBC",
+      "kaynak": {
+        "ad": "CNBC Economy",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      }
+    },
+    {
+      "konu": "Euro area economic growth",
+      "yon": "yatay",
+      "vade": "2027-2029",
+      "ozet": "Real gross domestic product in the euro area is projected to expand by 1.4% each year through 2029.",
+      "neden": "Investment in artificial intelligence and increased government outlays on defense and infrastructure will offset tighter financing conditions and energy costs.",
+      "kimDiyor": "European Central Bank Eurosystem staff macroeconomic projections, December 2026",
+      "kaynak": {
+        "ad": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+      }
+    }
+  ],
+  "dosya": {
+    "ustBaslik": "Trade policy",
+    "baslik": "United States Increases Tariffs on Canadian Passenger Vehicles and Parts to 35%",
+    "paragraflar": [
+      "President Donald Trump signed a proclamation on Thursday raising United States tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%. The White House stated the measure counters Canadian trade barriers and protects domestic manufacturing. Speaking in Florida, Trump remarked that Canada had taken advantage of the United States for many years, though he added the two countries would probably reach a deal eventually.",
+      "The automotive supply chain across North America operates on tight integration among the United States, Canada, and Mexico. Components regularly cross borders several times during vehicle assembly. Under the presidential proclamation, Canadian vehicles that satisfy terms under the 2020 free trade agreement will see the 35% tariff applied strictly to non-U.S. parts content rather than the total value. Heavy-duty commercial trucks are excluded from the increase.",
+      "Canadian Prime Minister Mark Carney criticized the announcement as entirely unjustified, stating it breaches trade obligations under the regional agreement. Carney noted that the North American automotive sector supports approximately one million jobs in the United States, 125,000 in Canada, and 800,000 in Mexico. Ontario Premier Doug Ford called for Canada to retaliate by levying an identical 35% tariff on American vehicle imports.",
+      "The trade dispute has escalated since negotiations broke down in August, when the White House previously threatened levies as high as 50%. Canada subsequently placed retaliatory tariffs on $20 billion worth of American merchandise, including steel and farm equipment. Canadian auto assembly fell 5.4% following initial trade measures in 2025, and manufacturers such as Stellantis have recently idled plants or paused output to contain costs.",
+      "Automobile tariffs are paid directly by importing businesses when goods clear customs. Industry analysts observe that higher border duties inevitably filter down into vehicle assembly expenses and showroom sticker prices. An exact effective date remains pending until formal publication by the Commerce Department in the Federal Register, leaving a short window for trade talks before border agents begin collecting the steeper rates."
+    ],
+    "kutular": [
+      {
+        "baslik": "What is Section 232?",
+        "metin": "Section 232 of the Trade Expansion Act allows the president to adjust imports, through tariffs or quotas, if the Department of Commerce determines foreign goods threaten national security."
+      }
+    ]
+  },
+  "gundem": [
+    {
+      "bolge": "Middle East",
+      "harita": "IR",
+      "etiket": "Energy",
+      "baslik": "White House weighs renewed military strikes on Iran",
+      "metin": "President Donald Trump met top security advisers to discuss new military operations against Iran. Talks to end the ten-month war remain stalled, and Iranian attacks on shipping continue in the Strait of Hormuz. Iranian Foreign Minister Abbas Araghchi warned that Iranian armed forces are ready for any aggression. U.S. officials noted that no final military decision has been reached.",
+      "etki": "The Strait of Hormuz carries roughly a fifth of global petroleum supply. Renewed strikes could disrupt tanker traffic and raise crude prices. Higher crude oil costs may lift retail gasoline prices and heating bills for American households.",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+      },
+      "ikinciKaynak": {
+        "ad": "BBC Middle East",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Trade",
+      "baslik": "United States bans connected vehicles from China for fifteen years",
+      "metin": "President Donald Trump signed the Connected Vehicle Security Act into law. The measure bans the import, assembly, and sale of vehicles linked to China, Russia, Iran, and North Korea until at least 2042. Bipartisan lawmakers cited national security risks and protection for domestic automotive employment. Chinese trade officials strongly opposed the restrictions, calling them protectionist.",
+      "etki": "Excluding lower-cost foreign electric cars could keep new vehicle prices higher in the United States. Domestic carmakers may face less price pressure, which could shield local manufacturing jobs but limit budget options for car buyers.",
+      "kaynak": {
+        "ad": "ABC News Business",
+        "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+      },
+      "ikinciKaynak": {
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "GB",
+      "etiket": "Energy",
+      "baslik": "British energy price cap rises twenty-six percent for households",
+      "metin": "The British energy regulator Ofgem raised the domestic energy price cap by 26% starting January 1. The increase reflects elevated wholesale natural gas prices linked to the ongoing war with Iran. The British government plans to distribute one-off £100 payments to eligible households to cushion the blow. Debt charities warned that higher utility charges will strain family budgets through winter.",
+      "etki": "Higher European utility costs sustain broad global gas demand. If international fuel markets stay tight, American natural gas exporters may see stronger overseas sales, while domestic consumers could face firmer winter utility rates.",
+      "kaynak": {
+        "ad": "Anadolu Agency Economy",
+        "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
+      },
+      "ikinciKaynak": {
+        "ad": "Sky News Business",
+        "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+      }
+    },
+    {
+      "bolge": "Africa",
+      "harita": "SO",
+      "etiket": "Policy",
+      "baslik": "President Trump halts money transfers to Somalia",
+      "metin": "President Donald Trump signed an executive order prohibiting direct and indirect fund transfers to Somalia. The administration cited national security concerns and the risk of remittances reaching militant groups such as al-Shabaab. The ban applies to American citizens, businesses, and foreign branches. The Somali government warned that restricting family transfers could hurt impoverished local households.",
+      "etki": "The ban cuts off a payment corridor used by diaspora families and small money transfer businesses. Financial institutions in the United States must adjust compliance filters, while affected families may face higher administrative hurdles to support relatives.",
+      "kaynak": {
+        "ad": "AllAfrica Business",
+        "url": "https://allafrica.com/stories/202701010019.html"
+      },
+      "ikinciKaynak": {
+        "ad": "Mint",
+        "url": "https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html"
+      }
+    },
+    {
+      "bolge": "Africa",
+      "harita": "ZA",
+      "etiket": "Trade",
+      "baslik": "South Africa and Rwanda lose duty-free trade access to the United States",
+      "metin": "The United States terminated duty-free trade benefits for South Africa and Rwanda under the African Growth and Opportunity Act. The presidential proclamation took effect on January 1. Washington cited policies that it determined were inconsistent with the program's eligibility standards. South Africa had previously been the largest beneficiary of the preferential trade agreement.",
+      "etki": "Goods imported from South Africa and Rwanda will now face standard customs tariffs upon arrival at American ports. Importers of specialty agricultural products, metals, and manufactured items could pass those added duties along to commercial buyers.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/trump-removes-south-africa-rwanda-from-africa-trade-deal-231235"
+      },
+      "ikinciKaynak": {
+        "ad": "Moneyweb, South Africa",
+        "url": "https://www.moneyweb.co.za/news/economy/trump-strips-south-africa-of-agoa-duty-free-access/"
+      }
+    },
+    {
+      "bolge": "Asia",
+      "harita": "CN",
+      "etiket": "Manufacturing",
+      "baslik": "Chinese manufacturing contracts for a third consecutive month",
+      "metin": "China's official manufacturing purchasing managers' index stood at 49.5 in December, remaining below the 50 mark that divides growth from contraction. A sub-index for new factory orders pointed to subdued demand across the industrial sector. Large industrial firms expanded slightly, but smaller and medium-sized manufacturers contracted at a faster pace. A prolonged slump in Chinese real estate continues to weigh on domestic spending.",
+      "etki": "A slower Chinese manufacturing base curbs worldwide demand for industrial inputs such as copper, oil, and raw materials. That softening may help hold down shipping container rates and import prices for American retailers.",
+      "kaynak": {
+        "ad": "Hurriyet Daily News Economy",
+        "url": "https://www.hurriyetdailynews.com/chinas-factory-activity-contracts-for-third-straight-month-231234"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Economy",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "Currencies",
+      "baslik": "United States dollar records strongest annual performance since 2015",
+      "metin": "The ICE Dollar Index posted an annual gain of roughly 9% in 2026, marking its best year in over a decade. Resilient domestic economic growth and expectations of further Federal Reserve rate increases supported the currency. Heavy capital allocations toward artificial intelligence infrastructure also drew foreign funds into dollar assets. Major foreign currencies including the euro, the British pound, and the Japanese yen weakened against the dollar.",
+      "etki": "A stronger greenback gives American consumers and businesses greater purchasing power when traveling abroad or buying foreign goods. At the same time, it makes American exports more expensive overseas, which could trim foreign revenues for domestic manufacturers.",
+      "kaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/"
+      },
+      "ikinciKaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+      }
+    },
+    {
+      "bolge": "Europe",
+      "harita": "GB",
+      "etiket": "Regulation",
+      "baslik": "United Kingdom enacts lifelong tobacco sales ban for next generation",
+      "metin": "Britain implemented legislation that permanently bans tobacco sales to anyone born on or after January 1, 2009. The law effectively raises the legal smoking age by one year every year. Retailers in England face immediate fines if they sell tobacco products to anyone covered by the lifetime ban. The measure aims to phase out smoking-related chronic diseases and reduce healthcare costs.",
+      "etki": "Global tobacco producers face a shrinking market across Europe. American investors in multinational tobacco corporations could see long-term revenue models shift toward smoke-free alternatives, while multinational retailers adjust compliance processes.",
+      "kaynak": {
+        "ad": "Arab News",
+        "url": "https://www.arabnews.com/world/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban-3018486"
+      },
+      "ikinciKaynak": {
+        "ad": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+      }
+    }
+  ],
+  "teknoloji": [
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "New York Enforces 72-Hour Safety Incident Reporting for Frontier AI",
+      "metin": "New York's Responsible AI Safety and Education Act went into force on Friday. Frontier artificial intelligence developers operating in the state must report critical safety incidents within 72 hours and publish transparency reports when releasing new models. Companies with more than $500 million in annual gross revenue face extra rules, including filing quarterly assessments and registering with the state. Penalties for non-compliance reach up to $1 million for a first violation and up to $3 million for subsequent violations.",
+      "neden": "Software vendors may face stricter compliance costs and reporting burdens, which could slow down new tool releases or raise the cost of enterprise AI subscriptions.",
+      "kaynak": {
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+      },
+      "ikinciKaynak": {
+        "ad": "Mint Technology",
+        "url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Google Discloses Theft of Gemini 4 AI Model Code in Christmas Breach",
+      "metin": "Google said an intruder exploited an employee credential to access a cloud testing environment and copy software code for two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company stated the breach occurred on Christmas Eve and Christmas Day. Google said there were no signs of tampering with customer data or model weights, and it is working with law enforcement to investigate the theft.",
+      "neden": "Proprietary code theft at major cloud providers highlights the risk of supply chain breaches, reminding business owners to enforce multi-factor credentials across internal systems.",
+      "kaynak": {
+        "ad": "CBC Business",
+        "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+      },
+      "ikinciKaynak": {
+        "ad": "ABC News Technology",
+        "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "Federal Agencies Urge Faster Shift to Post-Quantum Encryption",
+      "metin": "The National Security Agency and other federal agencies urged private companies to accelerate their migration to post-quantum cryptography. The warning followed disclosures by Anthropic and OpenAI that testing of unreleased AI models exposed mathematical weaknesses in current encryption algorithms. Officials stated three specific algorithms are especially vulnerable and require immediate mitigation.",
+      "neden": "Standard data encryption could become vulnerable sooner than anticipated, meaning companies handling sensitive financial or client data may need to budget for security upgrades.",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+      },
+      "ikinciKaynak": {
+        "ad": "CBS Technology",
+        "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "AI",
+      "baslik": "FAA Secures Option to Acquire up to 10% Stake in AI Firm Air Space Intelligence",
+      "metin": "The Federal Aviation Administration announced an agreement granting it the option to buy up to a 10% equity stake in Air Space Intelligence. The Boston-based startup develops software designed to anticipate flight bottlenecks and manage air traffic. The agency said the warrant involves no upfront cash cost and ensures taxpayers can share in future value generated by the platform.",
+      "neden": "Federal adoption of private AI infrastructure may shift how regulatory bodies contract technology, potentially improving flight scheduling reliability for business travel over time.",
+      "kaynak": {
+        "ad": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+      },
+      "ikinciKaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+      }
+    },
+    {
+      "bolge": "Global",
+      "etiket": "Cybersecurity",
+      "baslik": "Researchers Warn Millions of Unpatched iPhones Face Emerging Web Exploit",
+      "metin": "Cybersecurity researchers at iVerify and Report URI reported that hackers are actively testing an exploit dubbed d0wnp0ur to target unpatched iPhones. The attack attempts to exploit a browser flaw patched by Apple on December 14 to steal web login sessions. Researchers estimated about one in three iPhones globally has not yet updated to the latest software release.",
+      "neden": "Unpatched company smartphones could expose internal business accounts to unauthorized logins without password prompts, making immediate device updates essential.",
+      "kaynak": {
+        "ad": "Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/"
+      },
+      "ikinciKaynak": {
+        "ad": "CBS Technology",
+        "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/"
+      }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "Social Media",
+      "baslik": "Snap Agrees to Pay up to $500 Million in Multi-State Youth Safety Settlement",
+      "metin": "Snap agreed to pay between $350 million and $500 million to settle allegations from 38 states and Washington, D.C., that Snapchat designed features to addict teen users. Under the accord, which requires court approval, the company will institute default daily time limits and automatic nudity blurring for teenage accounts. The settlement follows a similar multi-billion-dollar pact reached by Meta in August.",
+      "neden": "Tighter platform restrictions and parental controls may reduce teen ad engagement metrics, affecting marketing reach for consumer brands operating on digital channels.",
+      "kaynak": {
+        "ad": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+      },
+      "ikinciKaynak": {
+        "ad": "CBS Technology",
+        "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+      }
+    }
+  ],
+  "ders": {
+    "no": 10,
+    "id": "net-worth-in-five-minutes",
+    "seviye": 1,
+    "baslik": "Net Worth in Five Minutes",
+    "ozet": "A simple personal balance sheet measures financial strength by subtracting total debt from total assets.",
+    "paragraflar": [
+      "Net worth is the single measure of your personal balance sheet. It tracks financial resilience over time. The formula is straightforward. You add up everything you own, then subtract everything you owe.",
+      "What you own includes cash, property, and investments. What you owe includes mortgages, credit card balances, and auto loans. A positive net worth provides a safety buffer. A negative net worth shows debt exceeding total assets.",
+      "Tax and pension rules differ by country. Certain retirement balances carry deferred tax obligations upon withdrawal. Always verify local tax rules when evaluating the true after-tax value of your holdings."
+    ],
+    "ornek": {
+      "baslik": "An example",
+      "metin": "Say you own a home valued at $450,000, maintain $25,000 in bank savings, and hold $125,000 in retirement accounts. That gives you $600,000 in total assets. You also carry a $280,000 mortgage and a $20,000 car loan, leaving you with $300,000 in liabilities. Subtracting your debt from your assets leaves you with a net worth of $300,000."
+    },
+    "bugun": "Write down your primary bank balance and your largest outstanding debt on a single sheet of paper.",
+    "kaynak": {
+      "ad": "US Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  },
+  "koseYazilari": [
+    {
+      "kose": "The Morning Note",
+      "imza": "The Editors",
+      "baslik": "The Industrial Power Behind Modern Computing",
+      "ilham": {
+        "kisi": "Chey Tae-won",
+        "kim": "Chairman of SK Group",
+        "ne": "In his New Year message to employees on Friday morning",
+        "kaynak": {
+          "ad": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10985931"
+        }
+      },
+      "paragraflar": [
+        "Chey Tae-won outlined his vision for an artificial intelligence flywheel to sustain corporate growth. In his view, software capability alone cannot ensure lasting industrial momentum. It requires close coordination across memory chips, physical infrastructure, and dependable power generation.",
+        "As digital infrastructure expands, electrical demand climbs alongside computing needs. Chey noted that organizations must align battery storage and power delivery with data facilities. Connecting energy networks directly to computing hubs creates an operational cycle that strengthens both sides of the enterprise.",
+        "Chey also urged business leaders to rethink traditional corporate management. Adding technology to outdated operational structures is rarely sufficient. Instead, teams should reorganize resources to move smoothly toward activities where integrated technology delivers measurable value."
+      ]
+    },
+    {
+      "kose": "The Market Compass",
+      "imza": "The Markets Desk",
+      "baslik": "Assessing Global Trade Pressures and Shipping Costs",
+      "ilham": {
+        "kisi": "Thanavath Phonvichai",
+        "kim": "President of the University of the Thai Chamber of Commerce",
+        "ne": "In an economic outlook briefing on Friday",
+        "kaynak": {
+          "ad": "Bangkok Post Business",
+          "url": "https://www.bangkokpost.com/business/general/3380107/uncertain-trade"
+        }
+      },
+      "paragraflar": [
+        "Thanavath Phonvichai suggested that global trade tensions could begin to moderate during 2027. International commercial relationships may help limit the risk of sudden export barriers. While border levies have added to domestic price pressures, steady diplomatic partnerships can support commercial stability.",
+        "Maritime shipping logistics remain an important factor for commercial planning. Thanavath noted that cargo rates across key waterways could stay elevated because of ongoing regional friction. Even so, if broader energy conflicts remain contained, crude oil could remain around $80 a barrel, helping businesses avoid sharp swings in transport costs."
+      ]
+    }
+  ],
+  "senaryolar": {
+    "olumlu": [
+      "Thirty-year mortgage rates could average 6.8% in 2027, which may lower borrowing costs for homebuyers.",
+      "Slower Chinese industrial output may hold down global shipping container rates and keep import prices lower for American retailers."
+    ],
+    "olumsuz": [
+      "Severe El Niño weather patterns could push global food commodity prices up by up to 9% in 2027.",
+      "Renewed military action against Iran could disrupt oil shipments through the Strait of Hormuz and raise gas prices at the pump."
+    ],
+    "riskler": "Escalating auto tariffs and potential retaliatory duties could increase production costs across North American manufacturing networks.",
+    "uyari": "These are scenarios, not predictions. This is not investment advice."
+  },
+  "ajanda": [
+    {
+      "gun": "Thursday, 7 Jan",
+      "olay": "U.S. Bureau of Economic Analysis releases International Trade in Goods and Services data for November 2026",
+      "onem": "orta"
+    },
+    {
+      "gun": "Friday, 22 Jan",
+      "olay": "Bank of Japan concludes Monetary Policy Meeting and releases Outlook Report",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Wednesday, 27 Jan",
+      "olay": "Federal Reserve Federal Open Market Committee concludes two-day policy meeting and announces rate decision",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 28 Jan",
+      "olay": "U.S. Bureau of Economic Analysis releases advance estimate for fourth-quarter and full-year 2026 GDP",
+      "onem": "yuksek"
+    },
+    {
+      "gun": "Thursday, 4 Feb",
+      "olay": "Bank of England Monetary Policy Committee announces Bank Rate decision and publishes Monetary Policy Report",
+      "onem": "yuksek"
+    }
+  ],
+  "sozluk": [
+    {
+      "terim": "Price cap",
+      "aciklama": "A government-mandated upper limit on the price a commercial utility or supplier may charge consumers for an essential service."
+    },
+    {
+      "terim": "Quota",
+      "aciklama": "A government regulation setting a strict physical limit on the volume or quantity of a specific foreign product that may enter the country."
+    },
+    {
+      "terim": "Equity stake",
+      "aciklama": "A share of ownership in a business enterprise, representing a financial claim on its net assets and future earnings."
+    },
+    {
+      "terim": "Gross domestic product",
+      "aciklama": "The total monetary value of all finished goods and commercial services produced within a country over a defined time period."
+    }
+  ],
+  "teyitNotlari": [
+    "Estimates of British smoking mortality differ slightly between sources: Arab News cites government estimates of roughly 75,000 annual deaths, while Al Jazeera quotes authorities placing the figure at about 80,000 deaths.",
+    "Surveys tracking China's manufacturing PMI expectations differed by polling agency: Hurriyet Daily News cited a Bloomberg consensus, whereas CNBC cited a Reuters economist poll with the same 49.5 figure.",
+    "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication.",
+    "Google's Gemini wrote this issue and Anthropic's Claude helped to build the paper. We treat both companies like any other."
+  ],
+  "kaynaklar": [
+    {
+      "baslik": "CBS MoneyWatch: Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+      "baslik": "BBC Business: Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Trump boosts tariff on autos from Canada to 35 pct from 25 pct in latest protectionist move",
+      "url": "https://www.hurriyetdailynews.com/trump-boosts-tariff-on-autos-from-canada-to-35-pct-from-25-pct-in-latest-protectionist-move-231278"
+    },
+    {
+      "baslik": "CBC Business: White House plans tariffs hike on Canadian automobiles, parts to 35%",
+      "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
+    },
+    {
+      "baslik": "Mint Technology: New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://www.livemint.com/technology/new-york-s-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-11798801320823.html"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nasdaq",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Nikkei 225, Japan",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225"
+    },
+    {
+      "baslik": "FRED, Federal Reserve Bank of St. Louis: Brent crude, per barrel",
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
+    {
+      "baslik": "gold-api.com: Gold, per ounce",
+      "url": "https://gold-api.com"
+    },
+    {
+      "baslik": "CoinGecko (PAX Gold, one token per ounce): Gold, per ounce",
+      "url": "https://www.coingecko.com/en/coins/pax-gold"
+    },
+    {
+      "baslik": "CoinGecko: Bitcoin",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    },
+    {
+      "baslik": "Coinbase: Bitcoin",
+      "url": "https://www.coinbase.com/price/bitcoin"
+    },
+    {
+      "baslik": "CoinGecko: Ethereum",
+      "url": "https://www.coingecko.com/en/coins/ethereum"
+    },
+    {
+      "baslik": "Coinbase: Ethereum",
+      "url": "https://www.coinbase.com/price/ethereum"
+    },
+    {
+      "baslik": "European Central Bank reference rates (via Frankfurter): Dollar in rupees",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "baslik": "CNBC Top News: The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+    },
+    {
+      "baslik": "CNBC Top News: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+    },
+    {
+      "baslik": "BBC Business: Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "CNBC Economy: China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+      "baslik": "European Central Bank: European Central Bank: staff projections",
+      "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+    },
+    {
+      "baslik": "CNBC Top News: Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+      "baslik": "BBC Middle East: Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "ABC News Business: Trump signs bill banning Chinese autos from US for at least 15 years",
+      "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+    },
+    {
+      "baslik": "BBC Business: Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "baslik": "Anadolu Agency Economy: UK households face higher energy bills as new price cap takes effect",
+      "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
+    },
+    {
+      "baslik": "Sky News Business: Energy price cap jumps 26% - and may not fall for some time yet",
+      "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+    },
+    {
+      "baslik": "AllAfrica Business: Somalia: Trump Signs Executive Order Banning U.S. Money Transfers to Somalia",
+      "url": "https://allafrica.com/stories/202701010019.html"
+    },
+    {
+      "baslik": "Mint: Trump Signs Order to Prohibit Money Transfers to Somalia",
+      "url": "https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: Trump removes South Africa, Rwanda from Africa trade deal",
+      "url": "https://www.hurriyetdailynews.com/trump-removes-south-africa-rwanda-from-africa-trade-deal-231235"
+    },
+    {
+      "baslik": "Moneyweb, South Africa: Trump strips South Africa and Rwanda of Agoa duty-free access",
+      "url": "https://www.moneyweb.co.za/news/economy/trump-strips-south-africa-of-agoa-duty-free-access/"
+    },
+    {
+      "baslik": "Hurriyet Daily News Economy: China’s factory activity contracts for third straight month",
+      "url": "https://www.hurriyetdailynews.com/chinas-factory-activity-contracts-for-third-straight-month-231234"
+    },
+    {
+      "baslik": "The National, UAE: US dollar posts best year in more than a decade",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/"
+    },
+    {
+      "baslik": "Channel NewsAsia Business: Dollar posts best year in a decade",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+    },
+    {
+      "baslik": "Arab News: Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "url": "https://www.arabnews.com/world/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban-3018486"
+    },
+    {
+      "baslik": "Al Jazeera: Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
+    },
+    {
+      "baslik": "CBC Business: Google says hacker stole code of 2 Gemini AI models in data breach",
+      "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss"
+    },
+    {
+      "baslik": "ABC News Technology: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "url": "https://abcnews.com/Technology/wireStory/hacker-stole-gemini-4-ai-code-christmas-intrusion-139255166"
+    },
+    {
+      "baslik": "CNBC Top News: Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+    },
+    {
+      "baslik": "CBS Technology: NSA urges some companies to upgrade encryption due to AI attacks",
+      "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+    },
+    {
+      "baslik": "TechCrunch: The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+    },
+    {
+      "baslik": "CNBC Top News: FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+    },
+    {
+      "baslik": "Japan Times: Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/"
+    },
+    {
+      "baslik": "CBS Technology: Millions of iPhones may be vulnerable to hackers. Here's what to know.",
+      "url": "https://www.cbsnews.com/news/iphone-vulnerable-hackers-update-ios-27/"
+    },
+    {
+      "baslik": "CNBC Technology: Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    },
+    {
+      "baslik": "CBS Technology: Snap to pay up to $500 million, revamp Snapchat in major settlement",
+      "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+    },
+    {
+      "baslik": "The Korea Herald: SK chief calls for AI 'flywheel' to drive next phase of growth",
+      "url": "https://www.koreaherald.com/article/10985931"
+    },
+    {
+      "baslik": "Bangkok Post Business: Uncertain trade",
+      "url": "https://www.bangkokpost.com/business/general/3380107/uncertain-trade"
+    },
+    {
+      "baslik": "US Bureau of Economic Analysis: US Bureau of Economic Analysis: release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "baslik": "Bank of Japan: Bank of Japan: meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "baslik": "US Federal Reserve: US Federal Reserve: meeting calendar",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "baslik": "Bank of England: Bank of England: rate decision dates",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    },
+    {
+      "baslik": "US Consumer Financial Protection Bureau: background to the lesson",
+      "url": "https://www.consumerfinance.gov/consumer-tools/"
+    }
+  ]
+}
