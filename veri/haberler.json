@@ -1,15 +1,7 @@
 {
- "olusturma": "2027-01-02T11:44:12.312Z",
+ "olusturma": "2027-01-02T11:25:02.371Z",
  "not": "News from the last 72 hours, collected from free public feeds.",
  "haberler": [
-  {
-   "kaynak": "Punch Business, Nigeria",
-   "bolge": "Africa",
-   "baslik": "Kano APC urges peaceful conduct ahead of 2027 elections",
-   "ozet": "Kano APC chairman Umar Doguwa urges parties, supporters and residents to maintain peace ahead of the 2027 elections and collect their PVCs. Read More: https://punchng.com/kano-apc-urges-peaceful-conduct-ahead-of-2027-elections/",
-   "url": "https://punchng.com/kano-apc-urges-peaceful-conduct-ahead-of-2027-elections/?utm_source=rss.punchng.com&utm_medium=web",
-   "tarih": "2027-01-02T12:26:17.000Z"
-  },
   {
    "kaynak": "Punch Business, Nigeria",
    "bolge": "Africa",
@@ -83,14 +75,6 @@
    "tarih": "2027-01-02T11:44:31.000Z"
   },
   {
-   "kaynak": "CNBC Top News",
-   "bolge": "North America",
-   "baslik": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "ozet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "tarih": "2027-01-02T11:37:56.000Z"
-  },
-  {
    "kaynak": "Punch Business, Nigeria",
    "bolge": "Africa",
    "baslik": "Police restrict movement, divert traffic ahead of Remi Tinubu’s Lafia visit",
@@ -99,44 +83,12 @@
    "tarih": "2027-01-02T11:33:45.000Z"
   },
   {
-   "kaynak": "Arab News",
-   "bolge": "Middle East",
-   "baslik": "Kanye West’s Abu Dhabi concert postponed on day of show",
-   "ozet": "DUBAI: US rapper Kanye West’s concert in Abu Dhabi was postponed on Saturday, hours before he was due to take the stage at Zayed Sports City Stadium. Organizer Theory Eleven announced the news on Instagram, saying “Ye Live in Abu Dhabi” would not take place as scheduled. The company said it was working to reschedule the event and would share updates, including on ticket arrangements, through its official channels. It apologized for the disruption. The statement did not give a reason. The announc",
-   "url": "https://www.arabnews.com/art-culture/kanye-wests-abu-dhabi-concert-postponed-on-day-of-show-3018565",
-   "tarih": "2027-01-02T11:33:18.000Z"
-  },
-  {
-   "kaynak": "Iran International",
-   "bolge": "Middle East",
-   "baslik": "Tehran stocks plunge as renewed war rattles Iranian markets",
-   "ozet": "Iran’s benchmark stock index plunged 4.45% on Saturday as the United States and Israel resumed strikes on the country, while uncertainty over the value of the rial clouded trading in currency and gold markets.",
-   "url": "https://www.iranintl.com/en/202701028928",
-   "tarih": "2027-01-02T11:27:48.000Z"
-  },
-  {
-   "kaynak": "Iraqi News",
-   "bolge": "Middle East",
-   "baslik": "Attacks across Iraq kill 28",
-   "ozet": "Baghdad (IraqiNews.com) – Iraq’s Security Media Cell said on Saturday that a series of assaults around the nation had killed 28 people and wounded 120 others, including security officers and […] The post Attacks across Iraq kill 28 appeared first on Iraqi News .",
-   "url": "https://www.iraqinews.com/iraq/attacks-across-iraq-kill-28/",
-   "tarih": "2027-01-02T11:24:41.000Z"
-  },
-  {
-   "kaynak": "Mint",
-   "bolge": "Asia",
-   "baslik": "Tesla Cybercabs block streets in three US cities on New Year’s Eve as driverless robotaxis face unexpected problems",
-   "ozet": "Tesla's Cybercabs and Robotaxis reportedly stopped in the middle of roads in Austin, Fort Worth and Miami on New Year's Eve. The incidents caused traffic disruption, delayed passengers and raised questions about the reliability of its driverless service.",
-   "url": "https://www.livemint.com/news/us-news/tesla-cybercabs-block-streets-in-three-us-cities-on-new-year-s-eve-as-driverless-robotaxis-face-unexpected-problems-11798885997444.html",
-   "tarih": "2027-01-02T11:23:30.000Z"
-  },
-  {
-   "kaynak": "Mint Technology",
-   "bolge": "Asia",
-   "baslik": "Suryoday Small Finance Bank suspends internet banking after cybersecurity incident; says no impact on customer accounts",
-   "ozet": "The bank said internet banking services have been suspended as a precautionary step while a detailed assessment is underway and remedial measures are being implemented.",
-   "url": "https://www.livemint.com/technology/suryoday-small-finance-bank-suspends-internet-banking-after-cybersecurity-incident-says-no-impact-on-customer-accounts-11798887982795.html",
-   "tarih": "2027-01-02T11:22:44.000Z"
+   "kaynak": "CNBC Top News",
+   "bolge": "North America",
+   "baslik": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "ozet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "tarih": "2027-01-02T11:23:56.000Z"
   },
   {
    "kaynak": "Arab News",
@@ -173,18 +125,10 @@
   {
    "kaynak": "BBC Middle East",
    "bolge": "Middle East",
-   "baslik": "US and Israel launch fresh attacks on Iran",
+   "baslik": "Why have the US and Israel launched fresh strikes on Iran?",
    "ozet": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
    "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
    "tarih": "2027-01-02T11:15:04.000Z"
-  },
-  {
-   "kaynak": "Moneyweb, South Africa",
-   "bolge": "Africa",
-   "baslik": "Dubai, Abu Dhabi partially close airspace as US-Iran conflict flares up",
-   "ozet": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet. Flights heading into Dubai International Airport, the world’s busiest for global air travel, were forced to",
-   "url": "https://www.moneyweb.co.za/news-fast-news/dubai-abu-dhabi-partially-close-airspace-as-us-iran-conflict-flares-up/",
-   "tarih": "2027-01-02T11:15:00.000Z"
   },
   {
    "kaynak": "BBC Middle East",
@@ -257,14 +201,6 @@
    "ozet": "Türkiye is preparing to hold a tender for its first offshore wind farm, with draft specifications providing for 1,000 megawatts (MW) of grid connection capacity.",
    "url": "https://www.hurriyetdailynews.com/turkiye-prepares-tender-for-first-offshore-wind-farm-231308",
    "tarih": "2027-01-02T10:59:32.000Z"
-  },
-  {
-   "kaynak": "Fortune",
-   "bolge": "Global",
-   "baslik": "Hackers are driving an analog revival: Xerox stock tripled, and Kodak is bringing back microfilm",
-   "ozet": "Kodak is bringing back microfilm, tape shipments are up, and Gen Z is buying vinyl. AI-driven cyberattacks are giving offline formats a new business case.",
-   "url": "https://fortune.com/2027/01/02/xerox-stock-ai-cyberattacks-paper-backup-analog-comeback/",
-   "tarih": "2027-01-02T10:59:00.000Z"
   },
   {
    "kaynak": "Japan Times",
@@ -419,14 +355,6 @@
    "tarih": "2027-01-02T10:29:30.000Z"
   },
   {
-   "kaynak": "Fortune",
-   "bolge": "Global",
-   "baslik": "United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’",
-   "ozet": "Even as United brings Starlink to its fleet, CEO Scott Kirby still makes the case for an old-fashioned habit: reading three hours a day.",
-   "url": "https://fortune.com/2027/01/02/united-airlines-ceo-scott-kirby-reads-books-daily-warning-for-gen-z-against-ai-overreliance/",
-   "tarih": "2027-01-02T10:29:00.000Z"
-  },
-  {
    "kaynak": "CNBC Top News",
    "bolge": "North America",
    "baslik": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
@@ -509,9 +437,9 @@
   {
    "kaynak": "Anadolu Agency",
    "bolge": "Global",
-   "baslik": "European airlines suspend flights to several Middle Eastern destinations amid tensions",
-   "ozet": "Lufthansa Group, Air France halt services to Beirut, Dubai, Amman, Erbil, Baghdad, Riyadh, while Brussels Airlines also suspends Tel Aviv flights",
-   "url": "https://www.aa.com.tr/en/europe/european-airlines-suspend-flights-to-several-middle-eastern-destinations-amid-tensions/4179652",
+   "baslik": "Lufthansa Group suspends flights to several Middle Eastern destinations amid tensions",
+   "ozet": "Group halts services to Beirut, Dubai, Amman, Erbil and Baghdad, while Brussels Airlines also suspends Tel Aviv flights through Jan. 4",
+   "url": "https://www.aa.com.tr/en/middle-east/lufthansa-group-suspends-flights-to-several-middle-eastern-destinations-amid-tensions/4179652",
    "tarih": "2027-01-02T10:01:49.000Z"
   },
   {
@@ -697,6 +625,14 @@
    "ozet": "Brazilian soccer player Arthur Sales has died after sustaining a serious injury in training nearly two weeks ago, his South African club Mamelodi Sundowns and the Brazilian soccer confederation said Friday.",
    "url": "http://www.africanews.com/2027/01/02/24-year-old-brazilian-footballer-arthur-sales-dies-after-training-injury/",
    "tarih": "2027-01-02T09:30:11.000Z"
+  },
+  {
+   "kaynak": "Iraqi News",
+   "bolge": "Middle East",
+   "baslik": "US oil prices jump nearly 8% in weekend trading as Iran war escalates",
+   "ozet": "Baghdad (IraqiNews.com) – US crude oil prices rose over 8% in weekend trade on Saturday, amid increased US and Israeli military activities against Iran, stoking fears about possible disruptions to […] The post US oil prices jump nearly 8% in weekend trading as Iran war escalates appeared first on Iraqi News .",
+   "url": "https://www.iraqinews.com/business/us-oil-prices-jump-nearly-8-in-weekend-trading-as-iran-war-escalates/",
+   "tarih": "2027-01-02T09:21:23.000Z"
   },
   {
    "kaynak": "Arab News",
@@ -945,6 +881,14 @@
    "ozet": "Six people have died and dozens were wounded following clashes in Bangladesh’s Gopalganj district, home of former PM Sheikh Hasina. The interior minister defended security operations, stating personnel were attacked.",
    "url": "https://www.arabnews.com/world/six-dead-in-bangladesh-clashes-in-ex-pm-hasinas-home-district-3018557",
    "tarih": "2027-01-02T08:23:22.000Z"
+  },
+  {
+   "kaynak": "Punch Business, Nigeria",
+   "bolge": "Africa",
+   "baslik": "(ICYMI) EXPLAINER: How to check eligibility, claim FG’s N50,000 relief grant",
+   "ozet": "How to check eligibility and claim the FG’s N50,000 relief grant under NERSI, using USSD codes linked to your NIN, plus scam warnings for beneficiaries. Read More: https://punchng.com/explainer-how-to-check-eligibility-claim-fgs-n50000-relief-grant/",
+   "url": "https://punchng.com/explainer-how-to-check-eligibility-claim-fgs-n50000-relief-grant/?utm_source=rss.punchng.com&utm_medium=web",
+   "tarih": "2027-01-02T08:21:05.000Z"
   },
   {
    "kaynak": "Antara News, Indonesia",
@@ -2139,6 +2083,14 @@
    "tarih": "2027-01-02T00:50:04.000Z"
   },
   {
+   "kaynak": "Arab News",
+   "bolge": "Middle East",
+   "baslik": "Saudi Arabia calls for end of escalation as US-Israel launch large-scale attack on Iran",
+   "ozet": "RIYADH: Saudi Arabia has called for an end to the escalation of the conflict in the region as the US and Israel launched fresh attacks on Iran early on Saturday. The Saudi Foreign Ministry, in a statement, said the Kingdom is following developments with deep concern. The Kingdom is also calling for a return to a diplomatic track and the creations of conditions for resuming the mediation being carried out by Qatar and Pakistan. The ministry also condemned an attempt to attack Al-Kharj by Iranian",
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-calls-for-end-of-escalation-as-us-israel-launch-large-scale-attack-on-iran-3018533",
+   "tarih": "2027-01-02T00:19:55.000Z"
+  },
+  {
    "kaynak": "Japan Times",
    "bolge": "Asia",
    "baslik": "NISA program for children to promote early asset building",
@@ -2771,6 +2723,14 @@
    "tarih": "2027-01-01T15:44:13.000Z"
   },
   {
+   "kaynak": "Fortune",
+   "bolge": "Global",
+   "baslik": "‘I’m just scared’: A Virginia family’s power payment is up $91 a month as data centers strain the grid",
+   "ozet": "Data centers accounted for an estimated 63% of one grid price spike. Ohio, Amazon, and Microsoft say they have ways to keep costs off household bills.",
+   "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays/",
+   "tarih": "2027-01-01T15:38:00.000Z"
+  },
+  {
    "kaynak": "Mint Technology",
    "bolge": "Asia",
    "baslik": "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027",
@@ -2939,6 +2899,14 @@
    "tarih": "2027-01-01T14:42:29.000Z"
   },
   {
+   "kaynak": "Mint",
+   "bolge": "Asia",
+   "baslik": "Govt cuts windfall tax on diesel exports to zero as oil prices ease",
+   "ozet": "The special additional excise duty on diesel exports has been reduced to zero with immediate effect. The levy on petrol and aviation turbine fuel is already zero.",
+   "url": "https://www.livemint.com/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-11798811071979.html",
+   "tarih": "2027-01-01T14:41:17.000Z"
+  },
+  {
    "kaynak": "BBC World",
    "bolge": "Global",
    "baslik": "As war drags on, what are Russians' hopes and fears for 2027?",
@@ -2969,6 +2937,14 @@
    "ozet": "Freshman House Democrats are looking for places to stay while in Washington and navigating getting denied on apartment applications",
    "url": "https://abcnews.com/Business/wireStory/newly-elected-democrats-face-pressure-deliver-congress-find-139296993",
    "tarih": "2027-01-01T14:10:35.000Z"
+  },
+  {
+   "kaynak": "Fortune",
+   "bolge": "Global",
+   "baslik": "From Mark Zuckerberg’s Kauai shelter to the family go-bag: 27% of Americans identify as preppers—spanning income, education, and race",
+   "ozet": "A University of Miami study finds self-identified preppers across income, education, and race. The Red Cross advises keeping two weeks of supplies at home.",
+   "url": "https://fortune.com/2027/01/01/disaster-prepping-mainstream-americans-preppers/",
+   "tarih": "2027-01-01T14:06:00.000Z"
   },
   {
    "kaynak": "El Pais in English",
@@ -7845,6 +7821,14 @@
    "tarih": "2026-12-30T14:15:00.000Z"
   },
   {
+   "kaynak": "Mint Technology",
+   "bolge": "Asia",
+   "baslik": "Google cyberattack: Gemini 4 Hydrogen, Gemini 4 Carbon AI code stolen in hack; why are experts alarmed?",
+   "ozet": "Google disclosed that a hacker accessed a cloud-testing environment and stole code linked to its Gemini AI models. The company says it found no evidence that model weights, customer information, or training data were accessed.",
+   "url": "https://www.livemint.com/technology/google-cyberattack-gemini-4-hydrogen-gemini-4-carbon-ai-code-stolen-in-hack-why-are-experts-alarmed-11798636429212.html",
+   "tarih": "2026-12-30T14:10:41.000Z"
+  },
+  {
    "kaynak": "US EIA",
    "bolge": "Global",
    "resmi": true,
@@ -8004,6 +7988,30 @@
    "ozet": "Public-sector lenders have fully or partially disbursed ₹49,863 crore against 31.28 lakh sanctioned loans under the PM Surya Ghar Muft Bijli Yojana, led by SBI.",
    "url": "https://www.business-standard.com/economy/news/banks-disburse-nearly-50-000-crore-under-pm-surya-ghar-solar-scheme-126123000849_1.html",
    "tarih": "2026-12-30T11:50:25.000Z"
+  },
+  {
+   "kaynak": "BBC Latin America",
+   "bolge": "Latin America",
+   "baslik": "What reasons are US leaders giving for Cuba strikes?",
+   "ozet": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "tarih": "2026-12-30T11:43:44.000Z"
+  },
+  {
+   "kaynak": "South China Morning Post Tech",
+   "bolge": "Asia",
+   "baslik": "China’s smartphone market set to ‘continue declining’ as US$75 subsidy cut",
+   "ozet": "China’s already struggling smartphone market is bracing for fresh pressure, as Beijing announces plans to drop handsets and other consumer gadgets from its national trade-in programme starting from January 1. Under the changes, buyers will lose a subsidy capped at 500 yuan (US$75) per eligible device priced under 6,000 yuan – an incentive that had been in place since 2025. Personal computers, tablets and smartwatches – all covered under the previous nationwide scheme – have also been excluded...",
+   "url": "https://www.scmp.com/tech/big-tech/article/3379825/chinas-smartphone-market-set-continue-declining-us75-subsidy-cut",
+   "tarih": "2026-12-30T11:30:08.000Z"
+  },
+  {
+   "kaynak": "VnExpress Business",
+   "bolge": "Asia",
+   "baslik": "Stavian Industrial Metal named among Vietnam's top 100 brands",
+   "ozet": "Stavian Industrial Metal entered the Top 100 at the 2026 Vietnam Gold Star Awards for the first time, recognizing its business performance and competitiveness in the industrial metals sector.",
+   "url": "https://e.vnexpress.net/news/business/stavian-industrial-metal-named-among-vietnam-s-top-100-brands-5161877.html",
+   "tarih": "2026-12-30T11:30:00.000Z"
   }
  ],
  "kaynaklar": [
@@ -8070,7 +8078,7 @@
   {
    "ad": "BBC Latin America",
    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
-   "haber": 6
+   "haber": 7
   },
   {
    "ad": "BBC Middle East",
@@ -8100,7 +8108,7 @@
   {
    "ad": "Channel NewsAsia Business",
    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
-   "haber": 18
+   "haber": 19
   },
   {
    "ad": "Economic Times India",
@@ -8270,7 +8278,7 @@
   {
    "ad": "South China Morning Post Tech",
    "url": "https://www.scmp.com/rss/36/feed",
-   "haber": 8
+   "haber": 9
   },
   {
    "ad": "The Korea Herald",
@@ -8295,7 +8303,7 @@
   {
    "ad": "VnExpress Business",
    "url": "https://e.vnexpress.net/rss/business.rss",
-   "haber": 23
+   "haber": 24
   },
   {
    "ad": "Bangkok Post Business",
