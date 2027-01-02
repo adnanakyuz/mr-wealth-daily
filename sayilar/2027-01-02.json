@@ -3,77 +3,77 @@
   "tarihMetni": "Saturday, 2 January 2027",
   "sayi": 11,
   "notlar": "Shares, oil, bonds and currencies: the last official daily figure, with its date. Gold and crypto: the price this morning.",
-  "gununOzeti": "Persian Gulf oil shipments halted following strikes on Iran and tanker threats. Meanwhile, Washington imposed a new 15% tariff on refined copper imports. New York rolled out strict safety fines for large artificial intelligence developers.",
+  "gununOzeti": "Persian Gulf shipping ground to a halt as military escorts stopped and Iranian forces threatened commercial vessels. Higher energy risks and new American trade levies may lift costs for businesses. Here is what matters for your wallet today.",
   "ikiDakika": [
     {
-      "konu": "Gulf oil halts",
-      "metin": "Iran barred tankers from regional terminals following airstrikes, halting shipping through the Strait of Hormuz. Tankers had moved 10.9 million barrels daily in late December. A prolonged shutdown could lift crude prices and raise costs at American gas pumps.",
+      "konu": "Gulf tankers freeze",
+      "metin": "Tanker traffic in the Persian Gulf halted after Iran issued terminal bans and the United States paused naval escorts. The corridor carried 10.9 million barrels a day in late December.",
       "git": "file"
     },
     {
-      "konu": "Copper tariffs",
-      "metin": "A 15% tariff on imported refined copper took effect on January 1, with a scheduled rise to 30% in 2028. The tax covers cathodes and wire rods, which could lift material costs for electrical equipment and commercial construction.",
+      "konu": "Embassy drone strike",
+      "metin": "Two drones struck the United States embassy in Riyadh on Saturday. Wider unrest across the Gulf could disrupt critical shipping lanes and push crude prices higher.",
       "git": "world"
     },
     {
-      "konu": "EU bans Russian LNG",
-      "metin": "An import ban on Russian liquefied natural gas took effect across the European Union. Europe spent about €11 billion on the fuel in 2026. The shift may lift demand for American export cargoes.",
+      "konu": "Refined copper tariff",
+      "metin": "The White House enacted a 15% tariff on imported refined copper. The duty could raise costs for construction, electrical grids, and hardware manufacturers.",
       "git": "world"
     },
     {
-      "konu": "Jobless claims",
-      "metin": "Initial unemployment claims rose by 6,000 to 188,000 for the week ending December 26. Filings remain near multi-decade lows, signaling employers are keeping workers despite economic uncertainty.",
+      "konu": "Chinese auto ban",
+      "metin": "President Donald Trump signed legislation barring vehicles tied to China, Russia, Iran, and North Korea for fifteen years. The law may keep average vehicle prices elevated.",
       "git": "world"
     },
     {
-      "konu": "British energy cap",
-      "metin": "Britain raised its domestic energy price cap by 26% on January 1 due to high wholesale gas prices. The typical annual household utility bill could rise from £1,723 to £2,166, dampening consumer demand.",
+      "konu": "European LNG ban",
+      "metin": "The European Union halted Russian liquefied natural gas imports on January 1. Higher European demand could support American gas export revenue while tightening domestic reserves.",
       "git": "world"
     },
     {
-      "konu": "AI safety fines",
-      "metin": "New York began enforcing its AI safety law on Friday. Developers with at least $500 million in annual revenue face fines up to $1 million for failing to report critical incidents within 72 hours.",
+      "konu": "New York AI rules",
+      "metin": "New York began enforcing rules requiring major artificial intelligence developers to report critical safety incidents within 72 hours. Compliance costs could filter into business software subscription rates.",
       "git": "tech"
     },
     {
-      "konu": "Cyber emergency",
-      "metin": "Virginia declared a state of emergency following cyberattacks on state agencies. Governor Abigail Spanberger activated the National Guard, warning that artificial intelligence is increasing the speed and reach of intrusions into public systems.",
+      "konu": "State cyber emergency",
+      "metin": "Virginia declared an emergency following cyberattacks across state networks. Service disruptions could delay state permits, corporate tax filings, and vendor payments for local businesses.",
       "git": "tech"
     }
   ],
   "manset": {
-    "ustBaslik": "MIDDLE EAST ENERGY",
-    "baslik": "Persian Gulf Shipping Halts After Strikes on Iran",
-    "spot": "Tanker traffic across the Strait of Hormuz stopped after fresh strikes and threats, putting global crude supplies at risk.",
+    "ustBaslik": "Persian Gulf shipping",
+    "baslik": "Tankers halt in the Persian Gulf as naval protection pauses",
+    "spot": "Commercial shipping across the Strait of Hormuz froze after Iran banned tankers from regional terminals and the United States military suspended escorts.",
     "ozet": [
-      "Iran barred tankers from docking at Gulf energy terminals.",
-      "The United States military paused escort support for commercial vessels.",
-      "QatarEnergy suspended operations across key industrial ports."
+      "Iran banned tankers from regional terminals after fresh military strikes.",
+      "The United States paused naval escorts through the Strait of Hormuz.",
+      "A prolonged halt could lift world oil prices and raise fuel bills for drivers."
     ]
   },
   "ikinciMansetler": [
     {
-      "ustBaslik": "TRADE POLICY",
-      "baslik": "United States Imposes 15% Tariff on Refined Copper",
-      "spot": "A new import duty took effect on January 1, raising raw metal costs for American builders and manufacturers."
+      "ustBaslik": "Middle East",
+      "baslik": "Drones hit United States embassy in Riyadh",
+      "spot": "Two drones from Iran struck the compound on Saturday, setting off a fire as Gulf air defenses engaged regional targets."
     },
     {
-      "ustBaslik": "ARTIFICIAL INTELLIGENCE",
-      "baslik": "New York Enforces Strict Safety Rules for AI Developers",
-      "spot": "Large artificial intelligence providers face fines up to $3 million if they fail to report critical safety incidents within 72 hours."
+      "ustBaslik": "Trade and industry",
+      "baslik": "New tariff places 15 percent levy on imported copper",
+      "spot": "The White House enacted the charge to build domestic refining, a move that may lift construction expenses."
     }
   ],
   "gununRakami": {
     "rakam": "$1 million",
-    "metin": "The maximum first-offense fine under New York's new AI safety law for developers making $500 million or more.",
+    "metin": "The maximum initial fine for artificial intelligence developers that fail to submit required safety reports under New York's new law.",
     "git": "tech",
     "kaynak": {
       "ad": "CNBC Top News",
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
     },
     "ikinciKaynak": {
-      "ad": "ZDNET",
-      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+      "ad": "Channel NewsAsia Business",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
     }
   },
   "piyasalar": [
@@ -87,7 +87,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/SP500"
       },
-      "neden": "Wednesday, 30 December. A modest decline trims account balances slightly in retirement plans. Long-term savers see minor fluctuations without changes to their monthly contributions."
+      "neden": "Wednesday, 30 December. Lower equity values soften the balances inside standard retirement accounts. Steady corporate profits remain important to help portfolios recover."
     },
     {
       "ad": "Nasdaq",
@@ -99,7 +99,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
       },
-      "neden": "Thursday, 31 December. Tech-heavy investment portfolios experience modest day-to-day fluctuations. For household savings, small pullbacks do not alter long-term college or retirement plans."
+      "neden": "Thursday, 31 December. Pullbacks in tech shares reduce paper wealth for investors holding growth-heavy retirement plans. Prudent balance sheets help software and hardware firms navigate cooling share values."
     },
     {
       "ad": "Nikkei 225, Japan",
@@ -111,7 +111,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/NIKKEI225"
       },
-      "neden": "Wednesday, 30 December. Gains in Japanese equities support international mutual fund values. American investors with global allocations see modest balance gains."
+      "neden": "Wednesday, 30 December. Gains in Japanese equities support global investment funds held by American savers. Stronger corporate earnings in Tokyo provide stable returns for international portfolios."
     },
     {
       "ad": "Brent crude, per barrel",
@@ -123,7 +123,7 @@
         "ad": "FRED, Federal Reserve Bank of St. Louis",
         "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
       },
-      "neden": "Tuesday, 29 December. Lower crude prices can ease wholesale fuel costs if the decline persists. Drivers may eventually see slight relief on gasoline and delivery costs."
+      "neden": "Tuesday, 29 December. A lower barrel price helps keep wholesale gasoline and heating fuel costs manageable. Transport companies may see steadier shipping and freight budgets."
     },
     {
       "ad": "Gold, per ounce",
@@ -139,12 +139,12 @@
         "ad": "CoinGecko (PAX Gold, one token per ounce)",
         "url": "https://www.coingecko.com/en/coins/pax-gold"
       },
-      "neden": "Steady precious metal prices keep portfolio hedges stable against inflation concerns. Businesses buying gold for manufacturing face predictable input costs."
+      "neden": "Steady bullion prices offer stability for savers holding physical metal against geopolitical tension. It serves as a calm anchor when stock volatility rises."
     },
     {
       "ad": "Bitcoin",
-      "deger": "$47,174",
-      "degisim": "4.8%",
+      "deger": "$47,136",
+      "degisim": "4.7%",
       "yon": "down",
       "anahtar": "btc",
       "kaynak": {
@@ -155,12 +155,12 @@
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/bitcoin"
       },
-      "neden": "A sharp pullback reduces the cash value of digital asset holdings. Everyday household balance sheets remain unaffected unless individuals hold cryptocurrency."
+      "neden": "Sharp drops in digital assets cut into speculative balances held by trading accounts. Cash flow needs should stay rooted in stable reserves."
     },
     {
       "ad": "Ethereum",
-      "deger": "$1,529",
-      "degisim": "5.5%",
+      "deger": "$1,531",
+      "degisim": "5.1%",
       "yon": "down",
       "anahtar": "eth",
       "kaynak": {
@@ -171,7 +171,7 @@
         "ad": "Coinbase",
         "url": "https://www.coinbase.com/price/ethereum"
       },
-      "neden": "Drops in token valuations lower returns for crypto investors. Mainstream business operations and regular bank deposits see no direct effect."
+      "neden": "Declines in network tokens reduce the dollar valuation of decentralized finance accounts. Small business owners holding crypto treasuries face wider balance sheet swings."
     },
     {
       "ad": "Euro in dollars",
@@ -183,7 +183,7 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 31 December. A steady exchange rate keeps the price of European imports predictable. Americans booking travel to Europe will find hotel and dining costs largely unchanged."
+      "neden": "Thursday, 31 December. A slightly softer euro makes European travel and imported European equipment less expensive for American buyers. Domestic exporters to Europe receive slightly fewer dollars on their sales."
     },
     {
       "ad": "Dollar in yen",
@@ -195,7 +195,7 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 31 December. A firm dollar helps make Japanese machinery, cars, and electronics more affordable to import. American tourists visiting Japan continue to benefit from strong purchasing power."
+      "neden": "Thursday, 31 December. A firm dollar against the yen lowers the price tag on imported Japanese consumer goods and electronics. American vacationers in Tokyo also gain stronger local buying power."
     },
     {
       "ad": "Dollar in rupees",
@@ -207,169 +207,150 @@
         "ad": "European Central Bank reference rates (via Frankfurter)",
         "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
       },
-      "neden": "Thursday, 31 December. A slight dip in the dollar makes business travel and local outsourcing services in India marginally more expensive for American firms."
+      "neden": "Thursday, 31 December. A milder dollar rate against the rupee edges up procurement costs for companies outsourcing services to India. It provides slightly better purchasing parity for local partners."
     }
   ],
   "faiz": [
     {
       "kurum": "US Federal Reserve",
       "mevcut": "4.00–4.25%",
-      "beklenti": "The Federal Reserve raised its rate in December and signaled at least two more hikes in 2027 as inflation progress stalled. Higher rates keep borrowing costs elevated on credit cards, car loans, and commercial lines of credit."
+      "beklenti": "The policy rate stays between 4.00% and 4.25%, keeping business lines of credit and auto financing costs firm."
     },
     {
       "kurum": "European Central Bank",
       "mevcut": "2.75%",
-      "beklenti": "The European Central Bank maintains its benchmark rate at 2.75% to balance inflation pressures against steady growth. For American firms operating in Europe, commercial borrowing costs remain relatively moderate."
+      "beklenti": "At 2.75%, European central bank lending helps sustain modest corporate borrowing across the euro area."
     },
     {
       "kurum": "Bank of England",
       "mevcut": "4.00%",
-      "beklenti": "The Bank of England held its benchmark rate at 4.00% at its December meeting, with the next decision scheduled for February 4. This policy keeps mortgage and corporate debt servicing costs elevated for British borrowers."
+      "beklenti": "The Bank of England held its rate at 4.00% in December but warned that borrowing costs could rise in February."
     },
     {
       "kurum": "Bank of Canada",
       "mevcut": "2.75%",
-      "beklenti": "A rate of 2.75% keeps debt service manageable for Canadian businesses while offering moderate yields to savers. Cross-border commercial financing with Canadian partners reflects these stable borrowing terms."
+      "beklenti": "A benchmark rate of 2.75% maintains stable borrowing terms for Canadian businesses and trade partners."
     }
   ],
   "beklentiler": [
     {
-      "konu": "Oil",
+      "konu": "Crude Oil",
       "yon": "yukari",
       "vade": "2027",
-      "ozet": "Crude oil prices are expected to rise toward $100 a barrel or higher.",
-      "neden": "Renewed airstrikes against Iran threaten to disrupt regional energy infrastructure and shipping routes across the Gulf.",
-      "kimDiyor": "Eurasia Group on Saturday, 2 January 2027",
-      "kaynak": {
-        "ad": "Daily Sabah Business",
-        "url": "https://www.dailysabah.com/business/energy/us-israeli-fresh-strikes-on-iran-fuel-fears-of-100-oil"
-      }
-    },
-    {
-      "konu": "Energy Bills",
-      "yon": "asagi",
-      "vade": "April 2027",
-      "ozet": "The British energy price cap is expected to fall by less than 1% in April.",
-      "neden": "Wholesale energy prices remain elevated following regional conflicts in the Middle East.",
-      "kimDiyor": "Cornwall Insight, reported on Friday, 1 January 2027",
-      "kaynak": {
-        "ad": "Anadolu Agency Economy",
-        "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
-      }
-    },
-    {
-      "konu": "Copper",
-      "yon": "yukari",
-      "vade": "2027",
-      "ozet": "United States copper prices are expected to command a higher premium over London prices.",
-      "neden": "New tariffs on refined copper will encourage traders to shift metal into American warehouses, tightening supplies elsewhere.",
-      "kimDiyor": "ING commodities strategist Ewa Manthey, reported on Thursday, 31 December 2026",
+      "ozet": "Brent crude could return toward $130 per barrel in coming weeks if conflict envelops export infrastructure.",
+      "neden": "Renewed strikes on Iran risk developing into an escalatory confrontation that disrupts shipping lanes and energy plants.",
+      "kimDiyor": "MST Marquee head of energy research Saul Kavonic, on Saturday",
       "kaynak": {
         "ad": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
       }
     },
     {
-      "konu": "US Interest Rates",
+      "konu": "U.S. 30-Year Mortgage Rate",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "The 30-year fixed home mortgage rate is projected to move into the 6% range, averaging 6.8%.",
+      "neden": "Borrowing costs are expected to ease slightly from recent fall peaks, though existing home sales may remain flat.",
+      "kimDiyor": "National Association of Realtors chief economist Lawrence Yun",
+      "kaynak": {
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+      }
+    },
+    {
+      "konu": "Global Food Commodity Prices",
       "yon": "yukari",
       "vade": "2027",
-      "ozet": "The Federal Reserve signaled at least two more rate increases in 2027.",
-      "neden": "Progress on reducing long-term inflation toward the 2% goal has stalled amid tariffs and energy shocks.",
-      "kimDiyor": "Federal Open Market Committee in its Summary of Economic Projections, released in December 2026",
+      "ozet": "Global food commodity prices could rise by up to 9%, reaching a peak about 16 months into the climate cycle.",
+      "neden": "A record El Niño pattern brings severe drought and extreme heat across major agricultural export regions.",
+      "kimDiyor": "JPMorgan head of climate advisory Sarah Kapnick, in an investor note",
       "kaynak": {
-        "ad": "RTE Business, Ireland",
-        "url": "https://www.rte.ie/news/business/2026/1231/1604407-most-fed-members-see-us-inflation-progress-as-stalled/"
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
       }
     },
     {
-      "konu": "Euro Area Growth",
+      "konu": "Euro Area Real GDP",
       "yon": "yatay",
       "vade": "2027-2029",
-      "ozet": "Real gross domestic product in the euro area is projected to grow by 1.4% each year.",
-      "neden": "Artificial intelligence investments and government spending on defense and infrastructure are expected to offset energy costs.",
-      "kimDiyor": "European Central Bank staff macroeconomic projections, December 2026",
+      "ozet": "Euro area real GDP is projected to expand by 1.4% each year through 2029.",
+      "neden": "Spending on artificial intelligence, defense, and infrastructure is expected to offset the drag from energy costs and tighter financing.",
+      "kimDiyor": "European Central Bank Eurosystem staff, in December 2026 projections",
       "kaynak": {
         "ad": "European Central Bank",
         "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
       }
     },
     {
-      "konu": "Natural Gas",
+      "konu": "U.S. Refined Copper Prices",
       "yon": "yukari",
-      "vade": "coming weeks",
-      "ozet": "Liquefied natural gas prices could rise toward $50 per million British thermal units.",
-      "neden": "A prolonged military escalation risks enveloping Middle Eastern energy infrastructure and export routes.",
-      "kimDiyor": "Saul Kavonic, Head of Energy Research at MST Marquee, on Saturday, 2 January 2027",
+      "vade": "2027",
+      "ozet": "American copper prices are expected to command a wider premium over London market quotes.",
+      "neden": "The newly introduced 15% import tariff will push metal into American warehouses before rates double in 2028.",
+      "kimDiyor": "ING commodities strategist Ewa Manthey, in an email statement",
       "kaynak": {
         "ad": "CNBC Top News",
-        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      }
+    },
+    {
+      "konu": "Chinese Tech AI Capital Expenditure",
+      "yon": "asagi",
+      "vade": "2027",
+      "ozet": "Capital spending on artificial intelligence by major Chinese technology companies is expected to slow.",
+      "neden": "Impending American restrictions and closing licensing windows will restrict foreign access to advanced computing chips.",
+      "kimDiyor": "Bernstein equity research, cited in South China Morning Post",
+      "kaynak": {
+        "ad": "South China Morning Post Tech",
+        "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
       }
     }
   ],
   "dosya": {
     "ustBaslik": "One story, start to finish",
-    "baslik": "Persian Gulf Shipping Halts After New Strikes on Iran",
+    "baslik": "Tankers freeze in the Persian Gulf as military protection stops",
     "paragraflar": [
-      "The Persian Gulf faced a sudden halt in maritime energy traffic on Saturday. The United States and Israel launched fresh airstrikes across Iran, targeting leadership sites and the Fordow facility. President Donald Trump cited brazen conduct and assassination attempts as the reason for the strikes. Iran responded with retaliatory attacks, and falling debris killed one person in Dubai.",
-      "Following the strikes, Iran announced a ban on oil tankers docking at Gulf terminals from 5 p.m. Tehran time. Tehran declared that any tankers or ports handling cargo after that deadline would be legitimate targets. Shortly after, the United States military suspended its security support for vessels seeking to cross the Strait of Hormuz.",
-      "Commercial energy operations quickly began shutting down across the region. QatarEnergy suspended its port operations and ordered all vessels to leave Ras Laffan and Mesaieed Industrial City. Several shipowners and energy officials confirmed that transits out of the Persian Gulf had halted. Tankers had relied heavily on American naval protection in recent months to move crude safely.",
-      "Before the strikes, Gulf oil shipments had begun to recover. Flows through the strait averaged 10.9 million barrels per day in late December. That was roughly two thirds of the prewar level of 17.1 million barrels daily. The new standoff threatens to erase those gains as insurers and shipowners pause operations.",
-      "For American business owners, shipping disruptions in the Gulf carry direct pocketbook consequences. If oil tankers cannot cross the strait, global crude supplies could tighten quickly. Higher crude prices may lead to higher gas prices at the pump and rising freight charges on goods. It remains unclear how long American transit escorts will stay paused or when commercial shipping can safely resume."
+      "The maritime trade corridor through the Persian Gulf ground to a halt on Saturday. Renewed strikes by the United States and Israel on Iran triggered immediate counter threats against regional shipping. Iran's Revolutionary Guards declared an outright ban on tankers docking at terminals across the Persian Gulf and Gulf of Oman after 5 p.m. Tehran time. Iranian commanders warned that port facilities and ships defying the order would become military targets.",
+      "Disruptions spread across major export hubs within hours. QatarEnergy shut down port operations and ordered all vessels to evacuate Ras Laffan and Mesaieed Industrial City. Ras Laffan is the largest liquefied natural gas export site in the world and had loaded 40 cargoes in the first three weeks of December. In southern Iraq, crude loading paused at an offshore terminal near Basra after two drones exploded overhead. In Oman, port authorities at Sohar instructed vessels to move out into open waters.",
+      "The standoff grew more severe when the United States military suspended security support for commercial vessels crossing the Strait of Hormuz. American naval escorts had been the backbone of a shuttle tanker system that kept energy flowing during prior months of fighting. With security escorts paused, the military advised merchant ships against making the transit. Shipowners quickly canceled scheduled sailings, while offshore cargo transfers near Fujairah and Sohar stopped.",
+      "The sudden shutdown hits an energy market that had only recently stabilized. Total tanker volume passing through Hormuz averaged 10.9 million barrels a day during the seven days to December 29, according to data from Kpler. That was down from prewar averages of 17.1 million barrels a day, but it had prevented severe worldwide fuel shortages. If tankers cannot load at terminals, that export stream disappears.",
+      "For American consumers and businesses, a closed Gulf waterway carries financial consequences. The Strait of Hormuz carries much of the world's oil. If ships cannot pass, oil could become dearer, and gas at the pump may follow. A business running delivery fleets, for example, could see monthly operating expenses climb if fuel prices jump.",
+      "What remains unknown is how long commercial shipping will stay frozen. It is unclear whether the United States will resume naval escorts, or whether Iranian forces will carry out missile strikes against regional loading docks. Terminal operators, insurers, and shipowners now wait to see if diplomacy can reopen the waters before crude supply reserves begin to run thin."
     ],
     "kutular": [
       {
         "baslik": "What is the Strait of Hormuz?",
-        "metin": "The Strait of Hormuz is a narrow passage between Iran and Oman. It connects Persian Gulf oil producers to world ocean routes. Roughly one third of ocean-traded oil passes through this waterway. When traffic stops, global energy supplies can drop rapidly."
-      },
-      {
-        "baslik": "What this means for your fuel bill",
-        "metin": "Crude oil is the main cost component in gasoline and diesel. When maritime bottlenecks disrupt crude tankers, oil prices often rise. A sustained increase could push up fuel prices at the pump and raise shipping costs for deliveries."
+        "metin": "The Strait of Hormuz is a narrow sea channel between Oman and Iran that connects the Persian Gulf to the open ocean. It is the single most critical transit corridor for international petroleum and liquefied natural gas. Because alternative pipeline routes are limited, any military interruption in the strait can quickly constrain world energy markets."
       }
     ]
   },
   "gundem": [
     {
-      "bolge": "North America",
-      "harita": "US",
-      "etiket": "Trade",
-      "baslik": "United States Imposes 15% Tariff on Refined Copper Imports",
-      "metin": "The White House put a 15% tariff on refined copper imports starting January 1. The duty is scheduled to double to 30% on January 1, 2028. The measure covers refined metal such as cathodes and wire rods used in wiring, power grids, and vehicles.",
-      "etki": "Higher import taxes can raise raw material costs for American manufacturers and builders. Those expenses could filter down into higher prices for electrical work, appliances, and new commercial construction.",
-      "kaynak": {
-        "ad": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-      },
-      "ikinciKaynak": {
-        "ad": "CBC Business",
-        "url": "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981?cmp=rss"
-      }
-    },
-    {
       "bolge": "Middle East",
-      "harita": "GULF",
-      "etiket": "Energy",
-      "baslik": "Escalation in Iran Threatens Gulf Oil Shipments",
-      "metin": "Fresh United States and Israeli airstrikes on Iran triggered retaliatory strikes across the Middle East. Iran's Revolutionary Guards warned that tankers are barred from docking at Gulf oil terminals. Any terminal defying the order would be treated as a target.",
-      "etki": "Roughly 20% of global oil shipments passed through the Strait of Hormuz before the conflict. If tanker traffic slows down, crude prices could rise quickly, lifting retail gasoline and diesel costs across the country.",
+      "harita": "SA",
+      "etiket": "Security",
+      "baslik": "U.S. Embassy in Riyadh Struck by Drones",
+      "metin": "Two drones struck the United States embassy in Riyadh on Saturday, causing a fire. Saudi defense officials said the drones originated from Iran. Regional defense systems also engaged aerial attacks in Baghdad and across Gulf nations.",
+      "etki": "Wider conflict in the Gulf can threaten shipping corridors and raise crude oil costs. Higher crude prices may lift fuel bills and transport expenses for American businesses.",
       "kaynak": {
-        "ad": "Daily Sabah Business",
-        "url": "https://www.dailysabah.com/business/energy/us-israeli-fresh-strikes-on-iran-fuel-fears-of-100-oil"
+        "ad": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-says-us-embassy-in-riyadh-attacked-by-drones-launched-from-iran-3018571"
       },
       "ikinciKaynak": {
-        "ad": "CNBC Top News",
-        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+        "ad": "Iran International",
+        "url": "https://www.iranintl.com/en/202701025167"
       }
     },
     {
       "bolge": "Europe",
       "harita": "GB",
       "etiket": "Energy",
-      "baslik": "Britain Raises Household Energy Price Cap by 26%",
-      "metin": "Britain's energy regulator raised its domestic energy price cap by 26% on January 1. The adjustment reflects higher wholesale gas prices linked to the conflict with Iran. A typical household paying by direct debit could see its annual bill rise from £1,723 to £2,166.",
-      "etki": "Higher utility bills drain disposable income in a major trading partner of the United States. Weaker consumer spending in Britain could soften demand for American export goods and services.",
+      "baslik": "British Energy Price Cap Rises 26 Percent",
+      "metin": "Regulator Ofgem raised the domestic energy price cap by 26% for households in England, Scotland, and Wales. The increase reflects higher wholesale natural gas costs linked to the Iran war. The British government plans one-off payments to ease the burden.",
+      "etki": "Higher European fuel expenses keep transatlantic operating costs firm. Continued heating demand abroad may sustain prices for exported American natural gas.",
       "kaynak": {
-        "ad": "Anadolu Agency Economy",
-        "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
+        "ad": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
       },
       "ikinciKaynak": {
         "ad": "Sky News Business",
@@ -379,10 +360,10 @@
     {
       "bolge": "Europe",
       "harita": "EU",
-      "etiket": "Sanctions",
-      "baslik": "European Union Bans Imports of Russian Liquefied Natural Gas",
-      "metin": "An import ban on Russian liquefied natural gas took effect across the European Union on January 1. The European bloc was previously Russia's largest market for the fuel, purchasing about €11 billion worth in 2026. Russian pipeline gas imports are still permitted until late 2027.",
-      "etki": "Europe must source replacement fuel from alternative suppliers, led by American exporters. Strong foreign demand could support domestic natural gas production while tightening supplies for local heating.",
+      "etiket": "Energy",
+      "baslik": "European Union Halts Russian LNG Shipments",
+      "metin": "A full European Union ban on Russian liquefied natural gas imports took effect on January 1. The bloc had purchased 11 billion euros of Russian fuel in 2026. Shipments through pipelines may still continue until the end of 2027.",
+      "etki": "European buyers will rely more heavily on alternative suppliers. That steady overseas pull could support revenues for American gas exporters but limit domestic fuel reserves.",
       "kaynak": {
         "ad": "The Kyiv Independent",
         "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
@@ -396,9 +377,9 @@
       "bolge": "Africa",
       "harita": "ZA",
       "etiket": "Trade",
-      "baslik": "United States Terminates Duty-Free Trade Access for South Africa and Rwanda",
-      "metin": "President Donald Trump signed a proclamation removing South Africa and Rwanda from the African Growth and Opportunity Act. The trade program permitted duty-free access for eligible goods. South African exports to the United States will now face higher standard duties.",
-      "etki": "American companies importing South African wine, fruit, or automotive components face higher landed costs. Importers may pass these additional duties along to shoppers or look for substitute domestic suppliers.",
+      "baslik": "U.S. Removes Trade Benefits for South Africa and Rwanda",
+      "metin": "President Donald Trump signed a proclamation ending duty-free trade access for South Africa and Rwanda under the AGOA program. The decision follows disputes over trade barriers and regional policy. Both nations will now face standard tariff schedules.",
+      "etki": "Certain imported goods such as South African wine, fruit, and auto parts face higher customs duties. Importers may pass these added expenses directly to American consumers.",
       "kaynak": {
         "ad": "AllAfrica Business",
         "url": "https://allafrica.com/stories/202701010002.html"
@@ -411,49 +392,65 @@
     {
       "bolge": "Asia",
       "harita": "IN",
-      "etiket": "Disaster",
-      "baslik": "Severe Avalanches Claim at Least 74 Lives in Kashmir",
-      "metin": "Massive avalanches struck remote mountain villages in Indian-administered Kashmir following heavy winter storms. Rescue teams recovered dozens of bodies, with the total death toll reaching at least 74. Extreme weather cut off communication networks and blocked access roads.",
-      "etki": "Severe regional weather disruptions can temporarily affect supply lines and regional travel in South India. Such events carry minimal direct financial impact for most American businesses.",
+      "etiket": "Economy",
+      "baslik": "Indian Monthly GST Collections Rise 24 Percent",
+      "metin": "India collected over 2.16 trillion rupees in gross Goods and Services Tax during December. Revenue from import levies grew roughly 38%, while domestic collections expanded 18%. Net tax receipts rose 20% after accounting for business refunds.",
+      "etki": "Expanding Indian consumer demand offers a solid market for American exporters. Heavy import growth indicates that global suppliers still find steady buyers across the subcontinent.",
       "kaynak": {
-        "ad": "BBC Asia",
-        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+        "ad": "The Hindu Business",
+        "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
       },
       "ikinciKaynak": {
-        "ad": "Punch Business, Nigeria",
-        "url": "https://punchng.com/indian-troops-search-for-survivors-after-deadly-avalanches/?utm_source=rss.punchng.com&utm_medium=web"
+        "ad": "Business Standard Economy",
+        "url": "https://www.business-standard.com/economy/news/gross-gst-collections-rises-24-to-over-2-16-trillion-in-december-127010100362_1.html"
+      }
+    },
+    {
+      "bolge": "Oceania",
+      "harita": "AU",
+      "etiket": "Technology",
+      "baslik": "Australian Retailers Report Wave of Cyber Breaches",
+      "metin": "Discount pharmacy Chemist Warehouse and retail brands Smiggle and Peter Alexander confirmed customer data breaches. Customer contact details and partial payment records were accessed. Chemist Warehouse took its website offline to upgrade defenses.",
+      "etki": "Online security breaches raise merchant processing risk and insurance overhead. American firms trading digitally overseas may face stricter compliance rules and higher defense costs.",
+      "kaynak": {
+        "ad": "Sydney Morning Herald Business",
+        "url": "https://www.smh.com.au/business/companies/chemist-warehouse-confirms-4300-customers-impacted-by-breach-20270101-p61pnt.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+      },
+      "ikinciKaynak": {
+        "ad": "ABC Australia Business",
+        "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
       }
     },
     {
       "bolge": "North America",
       "harita": "US",
-      "etiket": "Labor",
-      "baslik": "United States Initial Jobless Claims Edge Up to 188,000",
-      "metin": "First-time filings for unemployment benefits rose by 6,000 to 188,000 in the week ending December 26. The four-week moving average rose by 1,750 to 186,250. Benefit claims remain close to multi-decade lows.",
-      "etki": "Low layoff numbers show that employers are holding onto their staff. A steady labor market supports consumer spending, but persistent wage pressures could keep borrowing costs higher for longer.",
+      "etiket": "Automotive",
+      "baslik": "New Law Bars Chinese Vehicles for Fifteen Years",
+      "metin": "President Donald Trump signed the Connected Vehicle Security Act into law. The statute bans the import, assembly, and sale of vehicles linked to China, Russia, Iran, and North Korea. China stated it plans to respond with trade countermeasures.",
+      "etki": "Excluding lower-cost foreign electric cars protects domestic manufacturers from direct price wars. It may also keep average vehicle prices elevated for family budgets.",
       "kaynak": {
-        "ad": "Anadolu Agency Economy",
-        "url": "https://www.aa.com.tr/en/americas/us-jobless-claims-rise-by-6-000-to-188-000/4177259"
+        "ad": "CBS MoneyWatch",
+        "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/"
       },
       "ikinciKaynak": {
         "ad": "ABC News Business",
-        "url": "https://abcnews.com/Business/wireStory/unemployment-benefit-applications-rise-slightly-remain-historic-lows-139281208"
+        "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
       }
     },
     {
-      "bolge": "Middle East",
-      "harita": "AE",
-      "etiket": "Aviation",
-      "baslik": "Airstrikes Trigger Widespread Flight Disruptions Across Middle East",
-      "metin": "Airlines cancelled and delayed flights across the region following renewed military strikes on Iran. Dubai International Airport reported delays and cancellations after a temporary partial closure of airspace in the United Arab Emirates. Iraq closed its airspace for 24 hours.",
-      "etki": "Canceled flights and airspace closures disrupt international travel and air cargo routes. Businesses shipping high-value freight through Gulf transit hubs may experience delivery delays and higher shipping surcharges.",
+      "bolge": "North America",
+      "harita": "US",
+      "etiket": "Commodities",
+      "baslik": "Trump Administration Places 15 Percent Tariff on Refined Copper",
+      "metin": "The White House enacted a 15% tariff on imported refined copper, set to double to 30% in 2028. The administration cited national security needs to boost domestic refining capacity. The metal is essential for construction, electrical grids, and hardware.",
+      "etki": "A levy on refined copper may raise production costs for builders, power utilities, and hardware manufacturers. Home renovation and new construction estimates could drift higher as a result.",
       "kaynak": {
-        "ad": "CNBC Top News",
-        "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+        "ad": "ABC News Business",
+        "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
       },
       "ikinciKaynak": {
-        "ad": "Daily Sabah Business",
-        "url": "https://www.dailysabah.com/world/mid-east/middle-east-air-travel-hit-by-fresh-wave-of-flight-cancellations"
+        "ad": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
       }
     }
   ],
@@ -461,24 +458,24 @@
     {
       "bolge": "North America",
       "etiket": "AI",
-      "baslik": "New York Enforces Strict Safety Rules for AI Developers",
-      "metin": "New York's Responsible AI Safety and Education Act took effect on Friday. The law requires major AI developers to report critical safety incidents within 72 hours. Companies face fines up to $1 million for a first violation. Penalties can reach $3 million for repeat offenses. The rules apply to developers with annual revenue of $500 million or more.",
-      "neden": "Large AI providers face higher compliance costs. Those expenses could raise subscription rates for commercial AI software.",
+      "baslik": "New York AI safety law enters into force",
+      "metin": "New York's Responsible AI Safety and Education Act took effect on Friday. The law requires large artificial intelligence developers to report critical safety incidents within 72 hours. Companies with more than $500 million in annual gross revenue must also file quarterly risk assessments and publish safety frameworks. Six major firms, including OpenAI, Anthropic, Google, Meta, Microsoft, and SpaceX, have already registered. Fines for failing to submit required reports reach up to $1 million for a first violation and $3 million for later offenses.",
+      "neden": "State reporting mandates create compliance paperwork for software providers. Those legal costs could filter into business software subscription rates.",
       "kaynak": {
         "ad": "CNBC Top News",
         "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
       },
       "ikinciKaynak": {
-        "ad": "ZDNET",
-        "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+        "ad": "Channel NewsAsia Business",
+        "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
       }
     },
     {
       "bolge": "North America",
       "etiket": "AI",
-      "baslik": "Anthropic Sent Claude User Data to Fraud Vendor by Mistake",
-      "metin": "Anthropic disclosed that it unintentionally sent Claude user data to fraud prevention vendor Sift. The data included chat titles, page addresses, and some device locations. The sharing affected users across web and desktop apps from June 2024 to December 2026. Anthropic said Sift did not use the records to train models. Both companies are now working to delete the transmitted files.",
-      "neden": "Internal company prompts and chat topics may have reached an outside contractor. Firms should check what sensitive details staff enter into AI assistants.",
+      "baslik": "Anthropic reports Claude user data sent to fraud vendor",
+      "metin": "Anthropic disclosed that it unintentionally sent Claude chat titles, webpage addresses, and mobile device locations to fraud prevention partner Sift. The data sharing affected users across all plans between June 2024 and December 2026. Anthropic stated that Sift assured it the titles were not used to train models. The company said it is working with Sift to delete the records from vendor systems.",
+      "neden": "Confidential project titles typed into chatbots can reach external vendors. Business owners may want to scrub proprietary names from their daily prompt histories.",
       "kaynak": {
         "ad": "Engadget",
         "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
@@ -491,9 +488,9 @@
     {
       "bolge": "North America",
       "etiket": "AI",
-      "baslik": "Hackers Breach Voice Recordings at AI Device Maker Plaud",
-      "metin": "AI notetaking company Plaud announced a cybersecurity breach discovered on December 15. An unauthorized actor accessed cloud storage containing customer recordings, transcriptions, and summaries. Plaud said it fixed the storage flaw and notified affected customers by email. The company is offering affected users 90 days of free service. Plaud has not disclosed how many users were impacted.",
-      "neden": "Confidential client meetings and internal discussions may have been exposed. Business owners should review employee use of portable AI recorders.",
+      "baslik": "Hacker accesses voice recordings and summaries at Plaud",
+      "metin": "Hardware startup Plaud announced that an unauthorized actor gained access to certain customer recordings, transcriptions, and summaries. The breach was detected on December 15 and involved cloud storage files. Plaud claims more than 3 million users worldwide and sells pocket recording devices and earbuds. The firm said the security hole was closed and that affected customers are being notified.",
+      "neden": "Audio notes recorded during private client meetings can end up in exposed cloud buckets. Leaked recordings could put confidential trade plans in front of strangers.",
       "kaynak": {
         "ad": "The Verge AI",
         "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
@@ -506,9 +503,9 @@
     {
       "bolge": "North America",
       "etiket": "AI",
-      "baslik": "FAA Secures Right to Take 10% Stake in AI Traffic Startup",
-      "metin": "The Federal Aviation Administration finalized an agreement with Air Space Intelligence. The startup develops artificial intelligence software to manage air traffic. Under the deal, the FAA holds a warrant to acquire up to 10% of the company. The warrant cost the agency nothing up front. The FAA said the pact gives the government priority access to critical modernization tools.",
-      "neden": "The federal government is expanding direct equity stakes in private tech suppliers. Federal ownership positions could influence future commercial contracts.",
+      "baslik": "Federal Aviation Administration secures warrant in AI startup",
+      "metin": "The Federal Aviation Administration completed an agreement to take a warrant for up to 10% of Air Space Intelligence. The Boston startup builds artificial intelligence software designed to help manage flight flows and cut travel delays. The agency awarded the firm a 12-year contract worth roughly $875 million in June. Agency leadership stated that the equity stake lets taxpayers share in the future value of the software.",
+      "neden": "Equity ties between government agencies and software suppliers can change procurement. Smaller contractors may find themselves bidding against state-backed rivals.",
       "kaynak": {
         "ad": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
@@ -520,25 +517,10 @@
     },
     {
       "bolge": "North America",
-      "etiket": "AI",
-      "baslik": "Federal Agencies Urge Faster Shift to Post-Quantum Encryption",
-      "metin": "The National Security Agency and NIST warned that rapid AI advancements are weakening standard digital encryption. Officials identified specific mathematical algorithms that need accelerated replacement with post-quantum cryptography. NIST plans to disallow certain older elliptic curve algorithms after December 31, 2027. Officials urged businesses to upgrade systems promptly to prevent data leaks.",
-      "neden": "Corporate data protection standards are becoming obsolete sooner than planned. Companies will need to budget for software and security updates.",
-      "kaynak": {
-        "ad": "The Register",
-        "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
-      },
-      "ikinciKaynak": {
-        "ad": "The National, UAE",
-        "url": "https://www.thenationalnews.com/future/technology/2026/12/31/post-quantum-encryption-cryptography-nsa/"
-      }
-    },
-    {
-      "bolge": "North America",
       "etiket": "Cybersecurity",
-      "baslik": "Virginia Declares Emergency After AI-Assisted Cyberattacks",
-      "metin": "Virginia Governor Abigail Spanberger declared a state of emergency following cyberattacks on state agencies. The governor activated the Virginia National Guard to support cybersecurity defenses. Multiple state systems were targeted in recent weeks, including social services and wildlife departments. Officials noted that artificial intelligence is increasing the speed and scale of these attacks. Virginia is the fifth state to declare an emergency over cyber incidents this month.",
-      "neden": "State administrative systems may face processing delays or temporary shutdowns. Companies awaiting state permits or payments should plan for slower service.",
+      "baslik": "Virginia declares emergency over surge in cyberattacks",
+      "metin": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday following cyberattacks across state government networks. Virginia is the fifth state to make such a declaration this month, alongside Maryland, Missouri, Kansas, and Wyoming. The governor activated the Virginia National Guard to assist digital defense operations. State officials warned that artificial intelligence tools have increased the speed and scale of incoming attacks.",
+      "neden": "Attacks on state agencies can disrupt public processing portals. Businesses waiting on state permits, tax filings, or vendor checks could face unexpected processing halts.",
       "kaynak": {
         "ad": "Mint",
         "url": "https://www.livemint.com/news/us-news/virginia-becomes-5th-us-state-to-declare-emergency-after-cyberattacks-what-does-it-mean-11798864003713.html"
@@ -547,154 +529,155 @@
         "ad": "Channel NewsAsia Business",
         "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
       }
+    },
+    {
+      "bolge": "North America",
+      "etiket": "Cybersecurity",
+      "baslik": "Federal agencies urge rapid shift to post-quantum cryptography",
+      "metin": "The National Security Agency and peer federal agencies warned that advances in artificial intelligence and quantum computing threaten common cryptographic standards. Officials published four vulnerable algorithm groups, including the Digital Signature Algorithm and certain elliptic curves. The government urged private companies to move toward post-quantum encryption on an accelerated timeline. More than 10 billion digital certificates currently rely on the flagged elliptic curve methods.",
+      "neden": "Replacing deprecated encryption keys requires engineering time and new software licenses. Early upgrades could add unplanned expenses to commercial tech budgets.",
+      "kaynak": {
+        "ad": "The Register",
+        "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+      },
+      "ikinciKaynak": {
+        "ad": "The National, UAE",
+        "url": "https://www.thenationalnews.com/future/technology/2026/12/31/post-quantum-encryption-cryptography-nsa/"
+      }
     }
   ],
   "ders": {
     "no": 11,
     "id": "income-is-not-wealth",
     "seviye": 1,
-    "baslik": "Lesson 11: Income Is Not Wealth",
-    "ozet": "High monthly earnings do not guarantee financial stability if spending matches cash flow.",
+    "baslik": "Income is not wealth",
+    "ozet": "A large paycheck can vanish every month, while steady savings quietly turn into real freedom.",
     "paragraflar": [
-      "Income is the cash that enters your accounts each month. Wealth is what stays there and grows. Many business owners confuse the two ideas. A high monthly revenue can hide an empty balance sheet.",
-      "A person who brings in large sums may spend just as quickly on lifestyle and overhead. If income pauses, trouble arrives immediately. Meanwhile, someone with modest earnings who spends conservatively builds true independence.",
-      "Wealth gives you resilience during unexpected downturns. Tax rules and retirement account allowances differ by country and state. Check your local regulations when structuring your personal savings."
+      "Many people mistake a high salary for financial security. Earning substantial money each month only means funds pass through your hands. If those dollars leave as quickly as they arrive, zero durable strength remains behind. A high earner who buys expensive cars and maintains costly memberships can find themselves one missed paycheck away from trouble.",
+      "Real wealth is not what flows in, but what stays. It consists of the assets you keep, like cash reserves and paid-up property, which generate stability on their own. Someone with a modest income who consistently lives below their means builds quiet resilience. When emergencies strike, saved reserves protect your family far better than an impressive title ever can.",
+      "Rules on taxes, pensions, and retirement accounts vary depending on where you reside. Make sure to review your own local regulations when setting money aside for the future."
     ],
     "ornek": {
       "baslik": "An example",
-      "metin": "Say you take home $10,000 each month. Your household expenses reach $9,200. You keep $800 at month end. A neighbor takes home $5,000 each month. That household spends $3,500. They keep $1,500 each month. Your neighbor saves $700 more than you every month."
+      "metin": "Say you run a contracting firm and take home $15,000 every month. If personal bills, luxury leases, and club dues take $15,000, your monthly savings balance is exactly $0. Now consider your site manager who earns $5,000 each month. She spends $4,200 on all family necessities and leaves $800 in the bank. After 12 months, your savings remain $0, while her accumulated cash reserve reaches $9,600. Even with three times her earnings, you have built no wealth."
     },
-    "bugun": "Review your bank statements from the past three months and calculate what portion of your income actually stayed in your accounts.",
+    "bugun": "List your monthly take-home pay alongside your fixed spending to see what actually stays.",
     "kaynak": {
       "ad": "US Consumer Financial Protection Bureau",
       "url": "https://www.consumerfinance.gov/consumer-tools/"
     }
   },
-  "karikatur": {
-    "baslik": "Pulling Up the Ladder",
-    "altyazi": "Anyone can climb it. I did.",
-    "dayanak": "United States initial jobless claims rose slightly to 188,000 as employers keep staff amid steady labor demand.",
-    "cizim": "Mr. Ashford sits on top of a high wall and pulls the ladder up after him. Nora stands below and looks up.",
-    "karakterler": [
-      "ashford",
-      "nora"
-    ],
-    "gorsel": "karikatur/the-ladder.webp"
-  },
   "koseYazilari": [
     {
       "kose": "The Morning Note",
       "imza": "The Editors",
-      "baslik": "Security Before Speed in Artificial Intelligence",
+      "baslik": "When borrowed resilience runs thin",
       "ilham": {
-        "kisi": "Dario Amodei",
-        "kim": "Chief Executive Officer of Anthropic",
-        "ne": "in a public post on social media platform X, reported by CBC News",
+        "kisi": "Mohamed El-Erian",
+        "kim": "professor at the University of Pennsylvania",
+        "ne": "on BBC Radio 4's Today program",
         "kaynak": {
-          "ad": "CBC Business",
-          "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss"
+          "ad": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
         }
       },
       "paragraflar": [
-        "Dario Amodei argues that artificial intelligence labs must place cybersecurity ahead of pure model speed. The Anthropic chief executive stated that security will be his company's top priority this year. He is willing to slow down product development to prevent digital theft.",
-        "Amodei emphasized that democratic nations must stay ahead in frontier technology. However, he warned that technological leadership is meaningless if competitors can steal proprietary code. His firm has reassigned experienced technical personnel to bolster security defenses.",
-        "The chief executive also voiced support for clear regulatory standards. He backs proposals that tie computing power access to verified corporate protection standards. In his view, the broader industry must participate in a collective push toward stronger digital safeguards."
+        "Escalating conflict in the Middle East brings real economic threats back to family balance sheets. Professor Mohamed El-Erian warned that continued clashes between the United States, Israel, and Iran make higher energy costs, rising inflation, and higher mortgage rates almost inevitable. This confrontation marks a third energy shock within six years, arriving right as businesses already navigate interest rate and tariff pressures.",
+        "While global markets showed resilience following strikes last year, El-Erian points out that much of that strength was borrowed. Economies ran down stored energy inventories and took on additional debt to keep moving forward. Tapping those buffers worked for a time, but drawing down reserves leaves less room to absorb new shocks.",
+        "For ordinary households, the economic fallout lands unevenly. Affordability pressures mount fastest on families with tight cash flow. If high inflation persists while economic growth slows toward recession, carrying heavy debt becomes substantially more expensive."
       ]
     },
     {
-      "kose": "The Market Compass",
-      "imza": "The Markets Desk",
-      "baslik": "Higher Productivity and the Future Workweek",
+      "kose": "Money at Home",
+      "imza": "The Personal Finance Desk",
+      "baslik": "Counting on the three-day week",
       "ilham": {
         "kisi": "Jeff Bezos",
-        "kim": "Founder of Amazon",
-        "ne": "in an interview with Fox News, reported by Fortune",
+        "kim": "founder of Amazon",
+        "ne": "in an interview on Fox News in October 2026",
         "kaynak": {
           "ad": "Fortune",
           "url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/"
         }
       },
       "paragraflar": [
-        "Jeff Bezos believes that artificial intelligence will transform household employment patterns. The Amazon founder stated that higher economic productivity could allow many individuals to support families while working three days a week. In his assessment, automation will grant households greater flexibility.",
-        "Bezos also expects many families to return to single-income arrangements. If one earner brings in sufficient resources, a partner may choose not to seek employment. That voluntary reduction could create labor shortages for companies looking to hire staff.",
-        "For investors, Bezos noted that the ongoing technology transition involves uncertainty. Capital is currently flowing into both viable business plans and unworkable concepts. Telling sound commercial ideas from flawed experiments remains difficult in the early stages."
+        "Technological shifts frequently prompt bold promises about the future of daily labor. Amazon founder Jeff Bezos outlined a vision where artificial intelligence raises economic productivity so significantly that fewer working hours will be necessary. In his view, some workers will eventually support a household on a three-day workweek, while many families may no longer require two earners.",
+        "A sharp leap in workplace efficiency sounds appealing to anyone juggling family duties and long office hours. Yet even Bezos conceded that navigating the boom poses practical puzzles for investors and businesses. Strong ideas receive capital alongside weak experiments, making it difficult to discern which operational shifts will truly endure.",
+        "Planning personal household finances around shorter workweeks remains premature. Productivity gains do not distribute themselves evenly or overnight. Until operational changes reliably reduce living costs, maintaining steady work habits and dependable emergency savings remains the safest foundation for any family."
       ]
     }
   ],
   "senaryolar": {
     "olumlu": [
-      "Replacement demand from European buyers after the ban on Russian fuel could support American natural gas exporters.",
-      "Steady hiring and benefit claims near multi-decade lows may sustain consumer spending across domestic businesses."
+      "Diplomatic talks could restore naval escorts through the Persian Gulf and steady maritime fuel flows.",
+      "Easing mortgage rates toward 6.8% could lower monthly loan payments for prospective home buyers."
     ],
     "olumsuz": [
-      "Protracted shipping halts through the Strait of Hormuz could lift crude prices toward $100 and raise pump costs.",
-      "New tariffs on refined copper could raise raw material expenses for electrical work, builders, and manufacturers."
+      "Prolonged closure of the Strait of Hormuz could push crude prices toward $130 and lift gas prices.",
+      "New tariffs on refined copper could raise estimates for home remodeling and electrical work."
     ],
-    "riskler": "Military escalation in the Gulf and broader trade duties could add to corporate operating costs and keep borrowing rates high.",
+    "riskler": "A widening confrontation in the Middle East poses the main risk to energy prices and shipping routes. If Gulf export terminals stay shut, higher oil and gas expenses could spread through transport networks and consumer utility bills.",
     "uyari": "These are scenarios, not predictions. This is not investment advice."
   },
   "ajanda": [
     {
       "gun": "Thursday, 7 Jan",
-      "olay": "U.S. Bureau of Economic Analysis releases November 2026 international trade data.",
+      "olay": "U.S. International Trade in Goods and Services for November 2026",
       "onem": "orta"
     },
     {
       "gun": "Friday, 22 Jan",
-      "olay": "Bank of Japan concludes monetary policy meeting and releases Outlook Report.",
-      "onem": "orta"
+      "olay": "Bank of Japan Monetary Policy Meeting decision and Outlook Report release",
+      "onem": "yuksek"
     },
     {
       "gun": "Wednesday, 27 Jan",
-      "olay": "Federal Reserve concludes two-day FOMC meeting and announces interest rate decision.",
+      "olay": "U.S. Federal Reserve FOMC interest rate decision",
       "onem": "yuksek"
     },
     {
       "gun": "Thursday, 28 Jan",
-      "olay": "U.S. Bureau of Economic Analysis releases fourth-quarter 2026 advance GDP estimate.",
+      "olay": "U.S. GDP Advance Estimate for fourth quarter and full-year 2026",
       "onem": "yuksek"
     },
     {
       "gun": "Thursday, 4 Feb",
-      "olay": "Bank of England Monetary Policy Committee announces Bank Rate decision.",
+      "olay": "Bank of England Monetary Policy Committee Bank Rate decision and Monetary Policy Report",
       "onem": "yuksek"
     }
   ],
   "sozluk": [
     {
       "terim": "warrant",
-      "aciklama": "A financial contract issued by a company that gives the holder the legal right to purchase shares at a fixed price before an agreed expiration date."
+      "aciklama": "A legal contract issued by a company that gives the holder the right to buy its stock at a set price before a specific date."
     },
     {
-      "terim": "airspace",
-      "aciklama": "The portion of the sky controlled by a country above its land territory and coastal waters, governed by national and international aviation laws."
+      "terim": "duty-free",
+      "aciklama": "Goods that are permitted to enter a country without paying customs taxes or import tariffs."
     },
     {
-      "terim": "direct debit",
-      "aciklama": "An automatic banking arrangement where a business is authorized to withdraw recurring bill payments directly from a customer's checking account."
+      "terim": "goods and services tax",
+      "aciklama": "A broad consumption tax added to the price of products and services at each stage of production and sale."
     },
     {
-      "terim": "unemployment benefits",
-      "aciklama": "Regular payments provided by government agencies to eligible workers who lost their jobs without fault while they look for new work."
+      "terim": "disinflation",
+      "aciklama": "A period where prices continue to increase, but at a noticeably slower pace than before."
     }
   ],
   "teyitNotlari": [
-    "Initial police reports from Kashmir indicated that 72 people died in the avalanches, while later updates from local authorities confirmed at least 74 fatalities.",
+    "Saudi military officials said the Riyadh embassy was struck by two drones launched from Iran, whereas early Associated Press accounts cited in news reports stated the perpetrator was not immediately clear.",
+    "ABC News reported President Trump signed the Connected Vehicle Security Act on Wednesday, whereas CBS News reported the signing occurred on Thursday.",
     "This issue was written by Google's Gemini, an AI, from public news pages and official data. A program checked figures, quotations and links against the sources. No person read it before publication.",
     "Google's Gemini wrote this issue and Anthropic's Claude helped to build the paper. We treat both companies like any other."
   ],
   "kaynaklar": [
     {
+      "baslik": "Iran International: Iran war disrupts oil and gas shipments on both sides of Hormuz",
+      "url": "https://www.iranintl.com/en/202701021584"
+    },
+    {
       "baslik": "Japan Times: Hormuz shipping halts again as attacks on Iran reignite risk",
       "url": "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/"
-    },
-    {
-      "baslik": "Japan Times: U.S. and Israel reignite Iran conflict with wave of attacks",
-      "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
-    },
-    {
-      "baslik": "Iraqi News: Gulf energy shipping disrupted as US suspends Hormuz transit support and ports restrict operations",
-      "url": "https://www.iraqinews.com/business/gulf-energy-shipping-disrupted-as-us-suspends-hormuz-transit-support-and-ports-restrict-operations/"
     },
     {
       "baslik": "The National, UAE: QatarEnergy suspends port operations after Iran threatens oil tankers",
@@ -705,8 +688,8 @@
       "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
     },
     {
-      "baslik": "ZDNET: New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+      "baslik": "Channel NewsAsia Business: New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791"
     },
     {
       "baslik": "FRED, Federal Reserve Bank of St. Louis: S&P 500",
@@ -753,32 +736,40 @@
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
     },
     {
-      "baslik": "Daily Sabah Business: US-Israeli fresh strikes on Iran fuel fears of $100 oil",
-      "url": "https://www.dailysabah.com/business/energy/us-israeli-fresh-strikes-on-iran-fuel-fears-of-100-oil"
+      "baslik": "CNBC Top News: Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
     },
     {
-      "baslik": "Anadolu Agency Economy: UK households face higher energy bills as new price cap takes effect",
-      "url": "https://www.aa.com.tr/en/europe/uk-households-face-higher-energy-bills-as-new-price-cap-takes-effect/4177619"
+      "baslik": "CNBC Top News: 2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
     },
     {
-      "baslik": "CNBC Top News: Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
-    },
-    {
-      "baslik": "RTE Business, Ireland: Most Fed members see US inflation progress as 'stalled'",
-      "url": "https://www.rte.ie/news/business/2026/1231/1604407-most-fed-members-see-us-inflation-progress-as-stalled/"
+      "baslik": "CNBC Top News: The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
     },
     {
       "baslik": "European Central Bank: European Central Bank: staff projections",
       "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
     },
     {
-      "baslik": "CNBC Top News: Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+      "baslik": "CNBC Top News: Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
     },
     {
-      "baslik": "CBC Business: Trump imposes 15% tariff on refined copper, starting Jan. 1",
-      "url": "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981?cmp=rss"
+      "baslik": "South China Morning Post Tech: Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027?",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+    },
+    {
+      "baslik": "Arab News: Saudi Arabia says US Embassy in Riyadh attacked by drones launched from Iran",
+      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-says-us-embassy-in-riyadh-attacked-by-drones-launched-from-iran-3018571"
+    },
+    {
+      "baslik": "Iran International: US embassy in Riyadh hit at least twice as Iran war spreads across region",
+      "url": "https://www.iranintl.com/en/202701025167"
+    },
+    {
+      "baslik": "BBC Business: Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "baslik": "Sky News Business: Energy price cap jumps 26% - and may not fall for some time yet",
@@ -801,28 +792,32 @@
       "url": "https://www.dailymaverick.co.za/article/2026-12-31-sa-loses-its-agoa-benefits-in-2027-but-the-trade-door-is-still-open/"
     },
     {
-      "baslik": "BBC Asia: Kashmir avalanches kill at least 72 people",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+      "baslik": "The Hindu Business: Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+      "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
     },
     {
-      "baslik": "Punch Business, Nigeria: Indian troops search for survivors after deadly avalanches",
-      "url": "https://punchng.com/indian-troops-search-for-survivors-after-deadly-avalanches/?utm_source=rss.punchng.com&utm_medium=web"
+      "baslik": "Business Standard Economy: Gross GST collections rise 24% to over ₹2.16 trillion in December",
+      "url": "https://www.business-standard.com/economy/news/gross-gst-collections-rises-24-to-over-2-16-trillion-in-december-127010100362_1.html"
     },
     {
-      "baslik": "Anadolu Agency Economy: US jobless claims rise by 6,000 to 188,000",
-      "url": "https://www.aa.com.tr/en/americas/us-jobless-claims-rise-by-6-000-to-188-000/4177259"
+      "baslik": "Sydney Morning Herald Business: Chemist Warehouse confirms 4300 customers impacted by breach",
+      "url": "https://www.smh.com.au/business/companies/chemist-warehouse-confirms-4300-customers-impacted-by-breach-20270101-p61pnt.html?ref=rss&utm_medium=rss&utm_source=rss_business"
     },
     {
-      "baslik": "ABC News Business: Unemployment benefit applications rise slightly, yet remain near historic lows",
-      "url": "https://abcnews.com/Business/wireStory/unemployment-benefit-applications-rise-slightly-remain-historic-lows-139281208"
+      "baslik": "ABC Australia Business: Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+      "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
     },
     {
-      "baslik": "CNBC Top News: Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+      "baslik": "CBS MoneyWatch: China vows to retaliate after U.S. bans Chinese cars until 2042",
+      "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/"
     },
     {
-      "baslik": "Daily Sabah Business: Middle East air travel hit by fresh wave of flight cancellations",
-      "url": "https://www.dailysabah.com/world/mid-east/middle-east-air-travel-hit-by-fresh-wave-of-flight-cancellations"
+      "baslik": "ABC News Business: Trump signs bill banning Chinese autos from US for at least 15 years",
+      "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+    },
+    {
+      "baslik": "ABC News Business: Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
+      "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
     },
     {
       "baslik": "Engadget: Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
@@ -849,14 +844,6 @@
       "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
     },
     {
-      "baslik": "The Register: NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
-    },
-    {
-      "baslik": "The National, UAE: What is post-quantum cryptography and why has the US issued 'urgent' new guidelines?",
-      "url": "https://www.thenationalnews.com/future/technology/2026/12/31/post-quantum-encryption-cryptography-nsa/"
-    },
-    {
       "baslik": "Mint: Virginia becomes 5th US state to declare emergency after cyberattacks: What does it mean?",
       "url": "https://www.livemint.com/news/us-news/virginia-becomes-5th-us-state-to-declare-emergency-after-cyberattacks-what-does-it-mean-11798864003713.html"
     },
@@ -865,8 +852,16 @@
       "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
     },
     {
-      "baslik": "CBC Business: Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
-      "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194?cmp=rss"
+      "baslik": "The Register: NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+    },
+    {
+      "baslik": "The National, UAE: What is post-quantum cryptography and why has the US issued 'urgent' new guidelines?",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/31/post-quantum-encryption-cryptography-nsa/"
+    },
+    {
+      "baslik": "BBC Business: Middle East conflict could tip world closer to recession, economist warns",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
     },
     {
       "baslik": "Fortune: Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI: ‘It’s going to be difficult to hire",
