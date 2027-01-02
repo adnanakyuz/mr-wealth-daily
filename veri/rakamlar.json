@@ -1,7 +1,91 @@
 {
-  "olusturma": "2027-01-01T17:37:29.963Z",
+  "olusturma": "2027-01-02T10:02:49.482Z",
   "not": "Automatic. 'degisim' is against the previous business day where 'oncekiGun' is given, otherwise against the previous run or 24 hours; see 'degisimTuru'.",
   "kalemler": {
+    "nasdaq": {
+      "ad": "Nasdaq",
+      "deger": 24493.17,
+      "birim": "",
+      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
+      "gun": "2026-12-31",
+      "oncekiGun": "2026-12-30",
+      "degisim": -0.96,
+      "degisimTuru": "% vs previous business day"
+    },
+    "sp500": {
+      "ad": "S&P 500",
+      "deger": 7331.44,
+      "birim": "",
+      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "gun": "2026-12-30",
+      "oncekiGun": "2026-12-29",
+      "degisim": -0.84,
+      "degisimTuru": "% vs previous business day"
+    },
+    "btc": {
+      "ad": "Bitcoin",
+      "deger": 46890,
+      "birim": "$",
+      "kaynak": "CoinGecko",
+      "url": "https://www.coingecko.com/en/coins/bitcoin",
+      "zaman": "2027-01-02T10:02:49.482Z",
+      "degisim": -5.21,
+      "degisimTuru": "% over 24 hours",
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/bitcoin",
+        "deger": 46911.8,
+        "farkYuzde": 0.05
+      }
+    },
+    "eth": {
+      "ad": "Ethereum",
+      "deger": 1519.97,
+      "birim": "$",
+      "kaynak": "CoinGecko",
+      "url": "https://www.coingecko.com/en/coins/ethereum",
+      "zaman": "2027-01-02T10:02:49.482Z",
+      "degisim": -5.63,
+      "degisimTuru": "% over 24 hours",
+      "ikinciKaynak": {
+        "ad": "Coinbase",
+        "url": "https://www.coinbase.com/price/ethereum",
+        "deger": 1520.51,
+        "farkYuzde": 0.04
+      }
+    },
+    "nikkei": {
+      "ad": "Nikkei 225, Japan",
+      "deger": 61060.46,
+      "birim": "",
+      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/series/NIKKEI225",
+      "gun": "2026-12-30",
+      "oncekiGun": "2026-12-29",
+      "degisim": 0.5,
+      "degisimTuru": "% vs previous business day"
+    },
+    "dow": {
+      "ad": "Dow Jones",
+      "deger": 49520.78,
+      "birim": "",
+      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
+      "url": "https://fred.stlouisfed.org/series/DJIA",
+      "gun": "2026-12-31",
+      "oncekiGun": "2026-12-30",
+      "degisim": -0.88,
+      "degisimTuru": "% vs previous business day"
+    },
+    "boc_faiz": {
+      "ad": "Overnight rate target",
+      "deger": 2.75,
+      "birim": "%",
+      "kaynak": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+      "gun": "2026-12-30"
+    },
     "eurusd": {
       "ad": "Euro in dollars",
       "deger": 1.0585,
@@ -77,57 +161,6 @@
       "gun": "2026-12-30",
       "hedefAralik": "4.00–4.25%"
     },
-    "btc": {
-      "ad": "Bitcoin",
-      "deger": 49243,
-      "birim": "$",
-      "kaynak": "CoinGecko",
-      "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "zaman": "2027-01-01T17:37:29.963Z",
-      "degisim": 0.15,
-      "degisimTuru": "% over 24 hours",
-      "ikinciKaynak": {
-        "ad": "Coinbase",
-        "url": "https://www.coinbase.com/price/bitcoin",
-        "deger": 49219.26,
-        "farkYuzde": -0.05
-      }
-    },
-    "eth": {
-      "ad": "Ethereum",
-      "deger": 1622.34,
-      "birim": "$",
-      "kaynak": "CoinGecko",
-      "url": "https://www.coingecko.com/en/coins/ethereum",
-      "zaman": "2027-01-01T17:37:29.963Z",
-      "degisim": 2.5,
-      "degisimTuru": "% over 24 hours",
-      "ikinciKaynak": {
-        "ad": "Coinbase",
-        "url": "https://www.coinbase.com/price/ethereum",
-        "deger": 1621.09,
-        "farkYuzde": -0.08
-      }
-    },
-    "sp500": {
-      "ad": "S&P 500",
-      "deger": 7331.44,
-      "birim": "",
-      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
-      "url": "https://fred.stlouisfed.org/series/SP500",
-      "gun": "2026-12-30",
-      "oncekiGun": "2026-12-29",
-      "degisim": -0.84,
-      "degisimTuru": "% vs previous business day"
-    },
-    "boc_faiz": {
-      "ad": "Overnight rate target",
-      "deger": 2.75,
-      "birim": "%",
-      "kaynak": "Bank of Canada",
-      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
-      "gun": "2026-12-30"
-    },
     "us_enflasyon": {
       "ad": "US inflation, 12 months (CPI)",
       "deger": 3.7,
@@ -136,15 +169,15 @@
       "url": "https://www.bls.gov/cpi/",
       "donem": "November 2026"
     },
-    "nikkei": {
-      "ad": "Nikkei 225, Japan",
-      "deger": 61060.46,
-      "birim": "",
+    "brent": {
+      "ad": "Brent crude, per barrel",
+      "deger": 88.09,
+      "birim": "$",
       "kaynak": "FRED, Federal Reserve Bank of St. Louis",
-      "url": "https://fred.stlouisfed.org/series/NIKKEI225",
-      "gun": "2026-12-30",
-      "oncekiGun": "2026-12-29",
-      "degisim": 0.5,
+      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "gun": "2026-12-29",
+      "oncekiGun": "2026-12-24",
+      "degisim": -2.24,
       "degisimTuru": "% vs previous business day"
     },
     "gold": {
@@ -153,22 +186,10 @@
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2027-01-01T17:37:29Z",
-      "degisim": 0.06,
+      "zaman": "2027-01-02T10:02:31Z",
+      "degisim": 0,
       "degisimTuru": "% over about 24 hours",
       "izler": [
-        {
-          "zaman": "2026-12-31T11:57:57Z",
-          "deger": 3558.379883
-        },
-        {
-          "zaman": "2026-12-31T12:41:27Z",
-          "deger": 3556.429932
-        },
-        {
-          "zaman": "2026-12-31T17:23:57Z",
-          "deger": 3575.5
-        },
         {
           "zaman": "2027-01-01T10:02:29Z",
           "deger": 3577.629883
@@ -184,14 +205,26 @@
         {
           "zaman": "2027-01-01T17:37:29Z",
           "deger": 3577.629883
+        },
+        {
+          "zaman": "2027-01-02T10:02:31Z",
+          "deger": 3577.629883
         }
       ],
       "ikinciKaynak": {
         "ad": "CoinGecko (PAX Gold, one token per ounce)",
         "url": "https://www.coingecko.com/en/coins/pax-gold",
-        "deger": 3553.55,
-        "farkYuzde": -0.67
+        "deger": 3531.16,
+        "farkYuzde": -1.3
       }
+    },
+    "us_issizlik": {
+      "ad": "US unemployment rate",
+      "deger": 4,
+      "birim": "%",
+      "kaynak": "US Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/cps/",
+      "donem": "November 2026"
     },
     "silver": {
       "ad": "Silver, per ounce",
@@ -199,22 +232,10 @@
       "birim": "$",
       "kaynak": "gold-api.com",
       "url": "https://gold-api.com",
-      "zaman": "2027-01-01T17:37:29Z",
-      "degisim": -0.16,
+      "zaman": "2027-01-02T10:02:30Z",
+      "degisim": 0,
       "degisimTuru": "% over about 24 hours",
       "izler": [
-        {
-          "zaman": "2026-12-31T11:57:56Z",
-          "deger": 42.092499
-        },
-        {
-          "zaman": "2026-12-31T12:41:26Z",
-          "deger": 41.960999
-        },
-        {
-          "zaman": "2026-12-31T17:23:57Z",
-          "deger": 42.327999
-        },
         {
           "zaman": "2027-01-01T10:02:28Z",
           "deger": 42.261501
@@ -230,38 +251,20 @@
         {
           "zaman": "2027-01-01T17:37:29Z",
           "deger": 42.261501
+        },
+        {
+          "zaman": "2027-01-02T10:02:30Z",
+          "deger": 42.261501
         }
       ]
     },
-    "nasdaq": {
-      "ad": "Nasdaq",
-      "deger": 24493.17,
-      "birim": "",
-      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
-      "url": "https://fred.stlouisfed.org/series/NASDAQCOM",
-      "gun": "2026-12-31",
-      "oncekiGun": "2026-12-30",
-      "degisim": -0.96,
-      "degisimTuru": "% vs previous business day"
-    },
-    "brent": {
-      "ad": "Brent crude, per barrel",
-      "deger": 88.09,
-      "birim": "$",
-      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "gun": "2026-12-29",
-      "oncekiGun": "2026-12-24",
-      "degisim": -2.24,
-      "degisimTuru": "% vs previous business day"
-    },
-    "us_issizlik": {
-      "ad": "US unemployment rate",
-      "deger": 4,
+    "ecb_faiz": {
+      "ad": "ECB deposit facility rate",
+      "deger": 2.75,
       "birim": "%",
-      "kaynak": "US Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/cps/",
-      "donem": "November 2026"
+      "kaynak": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "gun": "2027-01-02"
     },
     "boe_faiz": {
       "ad": "Bank Rate",
@@ -270,25 +273,6 @@
       "kaynak": "Bank of England",
       "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
       "gun": "2026-12-30"
-    },
-    "dow": {
-      "ad": "Dow Jones",
-      "deger": 49520.78,
-      "birim": "",
-      "kaynak": "FRED, Federal Reserve Bank of St. Louis",
-      "url": "https://fred.stlouisfed.org/series/DJIA",
-      "gun": "2026-12-31",
-      "oncekiGun": "2026-12-30",
-      "degisim": -0.88,
-      "degisimTuru": "% vs previous business day"
-    },
-    "ecb_faiz": {
-      "ad": "ECB deposit facility rate",
-      "deger": 2.75,
-      "birim": "%",
-      "kaynak": "European Central Bank",
-      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
-      "gun": "2027-01-01"
     }
   },
   "hatalar": [
